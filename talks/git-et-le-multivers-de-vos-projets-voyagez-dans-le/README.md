@@ -1,0 +1,6 @@
+# Git et le multivers de vos projets : voyagez dans le temps avec vos agents IA
+
+**Speaker :** Renaud Dumont  
+**Parcours :** AI Builders · **Langue :** FR
+
+Déposez ici votre présentation (PDF + fichier source `.pptx`/`.key`) et tout contenu partageable (liens, code, ressources).
