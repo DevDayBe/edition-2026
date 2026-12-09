@@ -1,0 +1,4849 @@
+[
+  {
+    "groupId": null,
+    "groupName": "All",
+    "sessions": [
+      {
+        "questionAnswers": [],
+        "id": "a8766be8-3aa6-41fc-8a23-1a0a1d623e39",
+        "title": "Breakfast",
+        "description": null,
+        "startsAt": "2026-12-03T07:10:00Z",
+        "endsAt": "2026-12-03T07:45:00Z",
+        "isServiceSession": true,
+        "isPlenumSession": true,
+        "speakers": [],
+        "categories": [],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": null,
+        "isInformed": false,
+        "isConfirmed": false
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "C'est du custom made pour vous 🇩🇪",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Je suis intervenu en 2017 au DevDay",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1387276",
+        "title": "Le code accélère. La suite reste à construire.",
+        "description": "Un développeur termine son sprint en deux jours. Une équipe arrive au bout de sa roadmap beaucoup plus tôt que prévu. Et maintenant ?\r\n\r\nUn goulot d’étranglement (bottleneck), c’est une bonne nouvelle. Ça veut dire qu’on a gagné en productivité quelque part. Vous pourriez avoir des budgets tokens impressionnants sans bottleneck et sans gain de productivité. Là, il y aurait un problème.\r\n\r\nAujourd’hui, le modèle d’un PM pour quatre à six devs est remis en question. D’ici quelques années, nos DSI seront recomposées. Quelles sont les configurations possibles ? Pourquoi certaines organisations tirent-elles des bénéfices de l’IA et pas d’autres ? Quels chantiers pour lever les goulots d’étranglement ?\r\n\r\nMais surtout : quels sont mes leviers ? Qu’est-ce que je peux faire de ma propre initiative, dès demain ?\r\n\r\nCette keynote propose quelques clés de lecture pour explorer ces transformations. De quoi aborder les conférences de la journée avec des questions concrètes, l’envie de tester des choses et de nouvelles idées pour travailler ensemble.",
+        "startsAt": "2026-12-03T07:50:00Z",
+        "endsAt": "2026-12-03T08:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": true,
+        "speakers": [
+          {
+            "id": "110297b5-ec31-461e-a538-92beeeeff6ae",
+            "name": "Damien Cavaillès"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420756,
+                "name": "Keynote"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420770,
+                "name": "Open Mind"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Format : démo live, setup construit sous vos yeux, zéro bullshit, 100 % actionnable.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1279876",
+        "title": "Le kit de survie du dev en 2027 - GitHub Copilot sous stéroïdes",
+        "description": "Aujourd'hui, tout le monde « utilise » GitHub Copilot. Mais entre celui qui \"vibe-code\" et celui qui orchestre des agents, optimise chaque token et fait tourner son équipe à vitesse grand V, il y a un gouffre. Cette session est là pour le combler.\r\n\r\nLes outils et techniques pour optimiser son usages sont nombreux mais lesquels valent vraiment le coup et comment monter le setup ultime du dev AI Native en 2027 sans se prendre la tête?\r\n\r\nOubliez la théorie, on fait dans le concret avec un environnement qu'on monte de zéro en live, et une accumulation de tips, immédiatement réutilisables sur vos projets.\r\n\r\n🛠️ Les outils qui changent tout — la stack indispensable autour de Copilot\r\n📋 Instructions, agents, skills & MCP — comment câbler Copilot à votre contexte\r\n🤖 Piloter une flotte d'agents — déléguer, orchestrer, laisser l'IA travailler pendant que vous réfléchissez\r\n🪙 L'optimisation des tokens — compression, contexte maîtrisé, plus de puissance pour moins de coût\r\n⚡ Les réflexes de productivité que personne ne vous a expliqués\r\n\r\nQue vous découvriez Copilot ou que vous l'utilisiez tous les jours, cette session vous permettra de commencer l'année avec le meilleur setup pour vos projets.",
+        "startsAt": "2026-12-03T08:30:00Z",
+        "endsAt": "2026-12-03T09:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "9f52afd4-fe6b-479b-aa88-0ece05a4f21f",
+            "name": "Philippe Didiergeorges"
+          },
+          {
+            "id": "e7fcc9aa-e384-44be-b5c4-564fa5a81892",
+            "name": "Asmae Yadaoui"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420784,
+                "name": "Developer technologies"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Ce que les participants repartiront avec :\r\n\r\nUn modèle clair de la boucle humain + IA en 4 temps (Intention → Exploration → Critique → Raffinement) et où se situe réellement la valeur humaine.\r\nUne lecture fondée sur la recherche : pourquoi l'écriture « cerveau seul » produit la créativité et l'apprentissage les plus forts, et pourquoi il vaut mieux retarder l'IA jusqu'après l'idéation.\r\n\r\nUne boîte à outils créative concrète et réutilisable dès le lundi : barrières à lever, méthodes créatives (combinatoires, associatives, exploratoires), Chindōgu, rituels quotidiens.\r\n\r\nStructure (4 mouvements) :\r\n\r\n- La créativité et l'IA du point de vue de l'IA : l'humain comme pilote, l'IA comme crucible.\r\n- La créativité et l'IA selon les créateurs : les artistes qui transmutent déjà (débat Colorado State Fair inclus).\r\n- La créativité et l'IA selon les chercheurs : cognition, mémoire, originalité, attribution.\r\n- Développer la créativité que l'IA n'a pas : l'entraîner comme un muscle.\r\n\r\nPourquoi ce talk, pour des étudiants, maintenant : au lieu d'alimenter la peur du remplacement, il donne aux étudiants un cap : comprendre ce qui reste irremplaçablement humain et l'entraîner délibérément. Le thème Transmutation n'est pas une métaphore décorative ici, c'est la mécanique même du sujet.\r\n\r\nhttps://www.youtube.com/watch?v=-mw6JKXU6Dc&feature=youtu.be",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Oui, j'ai déjà donné plusieurs talks, en présentiel comme en ligne. L'expérience dont je suis la plus fière est mon intervention en tant que speaker en Indonésie, à Surabaya, devant plus de 5 000 participants en direct.\r\n\r\nArchitecte en intelligence artificielle chez Microsoft et écrivaine publiée (Éditions Héliopoles). Franco-ukrainienne, cinq langues. Diplômée en sciences sociales (BAC+8) et des Beaux-Arts, artiste plasticienne, ancienne rédactrice en chef d'une revue d'art. Enseignante en créativité à l'ECV (3 ans), professeure d'IA & éthique à l'ELIJE (2024) et à la Sorbonne Nouvelle depuis 2019, une pratique régulière de la prise de parole devant des publics étudiants. ",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1280298",
+        "title": "Le développeur est un alchimiste : ce que l'IA ne pourra jamais transmuter à votre place",
+        "description": "Il s'agit d'une keynote conçue spécifiquement pour les étudiants.\r\n\r\nL'alchimie n'était pas de la magie : c'était la conviction que la matière brute pouvait être transcendée et transmutée en or. Le code, et aujourd'hui l'IA, c'est exactement ça.\r\n\r\nL'IA génère du plausible à l'infini mais le plausible, c'est du plomb. Ce qui le transforme en or, c'est vous : l'intention, le goût, le jugement, l'émotion, le « pourquoi ». Autrement dit, la créativité, précisément ce que l'IA ne possède pas.\r\n\r\nDans cette keynote, on regarde la créativité sous trois angles : celui de l'IA (comment fonctionne réellement la boucle humain + IA), celui des artistes qui créent déjà avec elle (Anadol, Chung, Klingemann…), et celui des chercheurs (que devient notre cerveau quand on délègue trop tôt à la machine ?). Puis, du concret : comment entraîner, comme un muscle, la créativité que l'IA ne transmutera jamais à votre place.\r\n\r\nUne invitation aux étudiants à devenir des alchimistes assumés, pas des exécutants remplaçables.",
+        "startsAt": "2026-12-03T08:30:00Z",
+        "endsAt": "2026-12-03T09:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "f954e1df-a598-449a-a7ac-38f7d4562afb",
+            "name": "Alexandra Zakharova"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420756,
+                "name": "Keynote"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              },
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82813,
+        "room": "Auditoire 200",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Nous avons joué plusieurs talks sur le même sujet dans plusieurs conférences (MWCP Paris, reBuild Nantes, plusieurs aMP) mais nous avons soumis ici une version remaniée pour mieux coller au thème et à l'audience plus avancée et exigeante de DevDay.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "De salles vides à 2-3 participants au palais des congrès de Paris et ses millers de personnes, nous avons pas mal d'expérience en tant que speaker. :-)",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1322993",
+        "title": "De prompt à produit : la transmutation d’un agent Microsoft Copilot en système métier réel",
+        "description": "Créer un agent pour Microsoft 365 Copilot semble simple : un nom, des instructions, quelques documents… et la magie opère. Du moins, au début.\r\n\r\nDans cette session, nous vous proposons un retour d’expérience sans filtre sur la transformation d’un prototype d’agent Copilot en un système réellement utilisé en production.\r\n\r\nNous partirons d’un POC prometteur — capable de répondre aux utilisateurs pour leurs demandes basiques — pour explorer tout ce qui casse lorsqu’on passe à l’échelle : hallucinations, capacités limitées, règles métier non respectées, problèmes d’authentification, ...\r\n\r\nÀ travers cette “alchimie”, nous verrons comment transformer cette matière brute en un système fiable :\r\n\r\n- choisir entre agents déclaratifs et développements personnalisés\r\n- structurer ses agents (tools, orchestration, grounding)\r\n- suivre une approche produit\r\n- construire en s'aidant de l'IA\r\n\r\nCe talk s’adresse aux développeurs qui veulent aller au-delà des démos et construire des agents Copilot qui tiennent réellement en production.\r\n\r\nPas de magie ici — juste de la transformation, des compromis, et des leçons apprises sur le terrain.",
+        "startsAt": "2026-12-03T08:30:00Z",
+        "endsAt": "2026-12-03T09:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "b1d0a206-55f8-4a14-87fb-a0e8d97c0323",
+            "name": "Benjamin Talmard"
+          },
+          {
+            "id": "d779513e-034c-4279-be7b-1f224071cae4",
+            "name": "Alexis Conia"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512530,
+                "name": "MakerAI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82814,
+        "room": "Auditoire 100 · Alliage",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Oui, j'ai presenté ce talk à Web-A-Quebec au Canada.\r\n\r\nPoints à retenir\r\n\r\n- Comprendre comment utiliser les cadres de sécurité de la chaîne d'approvisionnement pour évaluer le niveau de sécurité d'une appli\r\n- Découvrez les meilleures pratiques pour sécuriser vos builds, vos sources et vos dépendances.\r\n- Découvrez comment protéger les pipelines CI/CD d'une application contre les menaces internes et les identifiants compromis.\r\n",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "J'ai pris la parole lors de plusieurs conférences techniques, par exemple : Mixit Lyon 2026, Cloud & DevOps World, JAX DevOps, OreDev 2024, WeAreDevelopers Berlin 2022, DevOpsDays avec des interventions techniques et non techniques.\r\n\r\nLes vidéos sont disponibles ici (en anglais): https://www.youtube.com/watch?v=xS7wSUCrllA or here:  https://youtu.be/Tdk3uFlro7eo or here https://www.youtube.com/watch?v=_59rvjmv_hY\r\n",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1224405",
+        "title": "Protégez votre projet contre les menaces de sécurité de la chaîne d'approvisionnement logicielle",
+        "description": "\r\nAprès le piratage de Solarwinds et les attaques via GitHub Actions, le contrôle de la chaîne d'approvisionnement logicielle est une priorité pour toute équipe de développement soucieuse de la sécurité.\r\nNous réalisons que l'intégration de bibliothèques open source dans nos applications comporte des risques de sécurité importants. Néanmoins, aucun artefact logiciel majeur ne peut être créé sans composants OSS aujourd'hui.\r\nDans cette session, nous utiliserons les recommandations des frameworks de chaîne d'approvisionnement les plus populaires pour explorer une série de bonnes pratiques en matière de développement logiciel et d'architecture système que vous pouvez suivre pour sécuriser vos builds, vos sources et vos dépendances.\r\nNous verrons comment protéger votre application contre deux types de risques : internes et externes. Le premier se concentre sur les menaces internes et les comptes piratés, tandis que le second sur les librairies de logiciels open source intégrées à vos développements.",
+        "startsAt": "2026-12-03T08:30:00Z",
+        "endsAt": "2026-12-03T09:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "1b64de30-f198-4947-a8dd-dd0c3aabf9e2",
+            "name": "Federico Fregosi"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420776,
+                "name": "Security"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90254,
+        "room": "Salle B ",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1367460",
+        "title": "Vibe coding : l'art de voir au-delà du code",
+        "description": "Pendant des décennies, entre une idée et un outil qui fonctionne, il y avait un mur : le code. Pour le franchir, il fallait un budget, une équipe, un prestataire, et souvent des mois d'attente.\r\n\r\nCe mur est en train de tomber. Product owners, marketeurs, analystes, RH, fondateurs : partout, des gens construisent eux-mêmes les outils dont ils ont besoin. On les appelle les AI Builders et beaucoup en font déjà partie sans le savoir.\r\n\r\nQuand le code cesse d'être un obstacle, le regard peut porter vraiment plus loin : sur ce qui mérite d'être construit, sur ceux pour qui on le construit, sur la direction qu'on veut prendre.\r\n\r\nJe l'ai vécu dans mes missions de Product Owner et de Product Manager. Le prototype, qui n'était qu'une étape, est devenu le cœur du projet : il présente, il explique, il fait découvrir, il recueille les retours, il fait valider. Et à force de lui faire jouer des rôles que personne n'avait imaginés et parfois oui j'ai, je l'avoue, j'ai complètement dérapé !\r\n\r\nDans cette session, je partagerai ma vision d manière d'aborder le prototypage avec l'IA : construire juste ce qu'il faut, puis expérimenter, détourner et enrichir le prototype pour lui faire jouer des rôles qu'on ne lui aurait jamais imaginés.\r\n\r\nLe tout illustré par deux retours d'expérience clients, dont un projet pour Pairi Daiza, où nous avons notamment exploré comment embarquer des équipes aux profils très différents et transformer un processus de validation complexe en une expérience simples et (soyons fou) sympa.\r\n\r\nUne invitation à repenser notre métier, à sortir des processus traditionnels et surtout à expérimenter beaucoup plus. Parce qu'avec l'IA, le prototype n'est plus une étape du projet mais sans doute l'outil le plus puissant pour le faire avancer.",
+        "startsAt": "2026-12-03T08:30:00Z",
+        "endsAt": "2026-12-03T09:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "fbbc3c82-9776-46ee-9432-193dffefa987",
+            "name": "Frederic Carbonnelle"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512530,
+                "name": "MakerAI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Non, ce talk sera conçu pour le devday, mais reprend les bases des articles et réflexions que j'ai établis dans le cadre de mon rôle de responsable innovation chez 5th Floor.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Oui j'ai présenté plusieurs fois des sessions technico-commerciales devant plusieurs 10aines de clients; je donne également des formations axées autour de l'IA.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1309259",
+        "title": "IA responsable : les 5 décisions à prendre avant qu’il ne soit trop tard",
+        "description": "L’IA arrive dans les entreprises plus vite que leur gouvernance. Entre les besions de souveraineté, les questions de confidentialité, l’AI Act Européen et les enjeux environnementaux, il devient difficile pour un décideur de savoir par où commencer.\r\nEn 15 minutes, partant de ce que recouvre réellement l’IA responsable,nous verrons comment passer des principes à l’action.\r\n\r\nRepartez avec une approche pragmatique, quelques règles simples et des outils concrets permettant de poser les premières briques d’une utilisation responsable de l’IA dans votre organisation.",
+        "startsAt": "2026-12-03T08:30:00Z",
+        "endsAt": "2026-12-03T08:45:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "b645b7c0-1f37-4b07-b5ce-49c12a21bdcf",
+            "name": "Jean-Dominique Quinet"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "cette session sera présentée à Techorama Netherland ",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "oui : recherchez sur youtube pour les enregistrements publiques",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1331185",
+        "title": "Au cœur des agents IA: construisez un espion pour GitHub Copilot, Cursor et Claude",
+        "description": "Les agents IA générant du code peuvent lire des fichiers sources, invoquer les outils de serveurs MCP, exécuter des commandes et déléguer des tâches à des sous-agents. Mais la transcription de leurs conversations ne révèle pas toute l’histoire.\r\n\r\nL’agent a-t-il chargé le skill attendu ? Quel outil MCP a-t-il appelé et avec quels arguments ? Cet appel faisait-il partie de la discussion principale ou du travail d’un sous-agent exécuté en parallèle ? Combien de temps chaque étape a-t-elle pris et à quel coût ?\r\n\r\nGitHub Copilot, Cursor et Claude Code proposent des hooks officiels couvrant les sessions, les prompts, les outils, les fichiers, les appels MCP, la compaction du contexte et les sous-agents. Au cours de cette session axée sur les démonstrations, nous les utiliserons pour construire un enregistreur de vol passif en .NET.\r\n\r\nVous découvrirez ensuite comment corréler les identifiants des sessions, des tours, des outils et des sous-agents afin de reconstituer l’activité de l’agent et de synthétiser son utilisation des outils, de MCP et des skills.\r\n\r\nPas d’interception du trafic, pas d’API non documentées ni de discours marketing des éditeurs : uniquement des hooks officiellement pris en charge, du code fonctionnel et une présentation honnête des limites de l’observabilité.",
+        "startsAt": "2026-12-03T09:30:00Z",
+        "endsAt": "2026-12-03T10:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "62706aaf-aadc-4538-9f39-70f5afb4cf0b",
+            "name": "Christophe Nasarre"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512531,
+                "name": "Engineer Assisted by AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "(Re) Bonjour,\r\n\r\nMerci pour l'organisation de cette chouette conférence.\r\n\r\nCe talk est tout nouveau et se veut orienté cas concret et démo. C'est mon retour d'expérience après avoir décidé de gérer toute ma stack de développement avec les dev containers.\r\n\r\nJe démarre d'une configuration vierge (rien d'installé sur ma machine) pour construire au fur et à mesure un environnement complet pour faire du Java (bien entendu c'est transposable à d'autres langages 😉).\r\n\r\nA la fin du talk les participantes et participants auront découvert les dev containers :\r\n   - comment les utiliser\r\n   - comment en fabriquer\r\n   - comment les optimiser\r\n   - comment les distribuer\r\n\r\nBon courage pour le CFP.\r\n\r\nStéphane",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Talk issu d'une série d'articles que j'ai écrit sur les dev containers :\r\n   - 🇫🇷 https://philippart-s.github.io/blog/code/docker/ide/discover-devcontainers/\r\n   - 🇫🇷 https://philippart-s.github.io/blog/code/docker/ide/devcontainers-advanced/\r\n   - 🇫🇷 https://philippart-s.github.io/blog/code/docker/ide/devcontainers-optimisations/\r\n\r\nTalk donné à :\r\n   - 🇫🇷 Snowcamp 2025 : https://philippart-s.github.io/blog/talks/snowcamp-2026/\r\n",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1202070",
+        "title": "Les dev containers, la boîte à outils ultime pour les devs ?",
+        "description": "On a toutes et tous été confronté•es, un jour, à devoir (ré)installer tout notre environnement de développement lors d'un changement de machine. Que ce soit par choix ou juste en mode \"on-boarding\" lors d'un changement de société, de mission, ... On a aussi, parfois, passé de longues heures pour comprendre quels outils installer pour proposer une PR ou MR dans un projet Open Source.\r\n\r\nDans encore beaucoup d'autres cas, nous sommes vite confrontés à l'enfer de la configuration des outils et autres frameworks pour faire ce que l'on aime : développer. Et je ne vous parle pas des montées de versions et inter-dépendances...\r\n\r\nHeureusement, il existe une solution à tous ces problèmes : les dev containers.\r\n\r\nLors de ce tools-in-action, je vous propose de partir à leur découverte. La seule chose que je m'autorise à installer sur ma machine : Docker ! Le reste sera de la gestion de configuration pour que les outils, les frameworks et la gestion des versions et dépendances soit un non-évènement dans votre process de développement.\r\n\r\nVous repartirez en sachant utiliser les dev containers mais aussi en sachant construire as-code votre stack de développement.",
+        "startsAt": "2026-12-03T09:30:00Z",
+        "endsAt": "2026-12-03T10:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "2532a3ba-4b44-4902-9262-1e9b3d979e16",
+            "name": "Stéphane Philippart"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420784,
+                "name": "Developer technologies"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82813,
+        "room": "Auditoire 200",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Oui chez nos clients ",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Speaker expérimente ",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1215845",
+        "title": "Absurdito : et si apprendre passait par un agent qui vous ment ?",
+        "description": "Nous vous proposons une session pratique dédiée à la création d’un agent Copilot.\r\nNous commencerons par les bonnes pratiques, puis nous démontrerons, exemples à l’appui, les dérives et limites auxquelles on s’expose lorsque les instructions sont mal travaillées.",
+        "startsAt": "2026-12-03T09:30:00Z",
+        "endsAt": "2026-12-03T10:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "526d716b-dfba-49ba-88c5-104805dad1c9",
+            "name": "Kevin Trelohan"
+          },
+          {
+            "id": "6c2163fd-04ca-4f63-ab32-cc38016653c4",
+            "name": "Nils Hamel"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82814,
+        "room": "Auditoire 100 · Alliage",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "https://youtu.be/KaET4lgjus8?is=yTmlTmdNAY5wtf0h",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1269334",
+        "title": "CSS State Machine",
+        "description": "For years, managing UI state on the web usually meant reaching for JavaScript. But in 2026, CSS has quietly become a state machine of its own. Pseudo-classes track interaction. Media queries read the environment and user preferences. :has() observes the DOM tree. Container queries respond to size, style, scroll position, and even anchor placement. Scroll-driven and scroll-triggered animations react to where the user is on the page. And with sibling state, CSS can now respond to what's happening next door.\r\n\r\nIn this atypical overview talk, you'll get a practical tour of the CSS features that let you keep and respond to state — from things you can ship today to the cutting-edge stuff landing in browsers right now. Welcome CSS, to the state machine.",
+        "startsAt": "2026-12-03T09:30:00Z",
+        "endsAt": "2026-12-03T10:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "a0ca73d4-75b7-48d6-b040-741231a77c3a",
+            "name": "Brecht De Ruyte"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420766,
+                "name": "Web"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90253,
+        "room": "Salle A",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Nouveauté.\r\nNiveau avancé ou expert ? J'ai eu un doute en le définissant, mais il y a pas mal de sujets qu'il ne sera pas possible d'expliquer en amont.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "DevDay 2024 (Session + Lightning Talk), DevDay 2025 (Session) : 2 occasions de présentés des sujets mêlant AI & Cloud la 1ere année, et Infrastructure au service de l'AI & du Cloud la 2nde année.\r\nJe continue dans ces thématiques qui me sont chères.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1282707",
+        "title": "Zéro à Prod en 45 minutes : quand l'IA devient votre architecte Azure",
+        "description": "Vous souvenez-vous de la dernière fois que vous avez démarré un projet Azure de zéro ? La page blanche, le doute sur le bon service à choisir, les modules Terraform à assembler un par un, les 40 variables du provider azurerm que personne ne comprend vraiment... Et ce moment - on le connaît tous - où terraform apply plante pour une raison que Google n'a pas encore indexée.\r\n\r\nEt si cette friction appartenait au passé ?\r\nDans cette session, nous allons vivre en direct ce que signifie \"bootstrapper une infrastructure Azure complète avec Terraform à l'aide d'agents d'IA générative\" : on part d'un terminal vide, on décrit notre besoin en langage naturel.\r\nL'agent raisonne, propose une architecture, génère les fichiers .tf, en sachant exactement quand utiliser le provider azurerm et quand basculer sur azapi. Il valide contre les Azure Policy de l'organisation, et ouvre la première Pull Request. Tout ça, sans qu'on ait écrit une seule ligne à la main.\r\n\r\nMais au-delà de la démo, on lèvera le capot : comment les agents comprennent la hiérarchie des ressources Foundry, comment ils gèrent le state Terraform, et où sont les vraies limites aujourd'hui. Parce qu'on va être honnêtes : 58% des misconfiguration en cloud viennent d'outils GenAI utilisés sans garde-fous. On vous montrera aussi comment éviter ça.\r\n\r\nVous repartirez avec une vision concrète de ce que l'IA agentique peut déjà faire pour votre équipe infra !\r\n\r\nMots-clés : Architecture Azure, Infrastructure, Spec-Kit, Terraform, Azure Verified Modules",
+        "startsAt": "2026-12-03T09:30:00Z",
+        "endsAt": "2026-12-03T10:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "b6efd4b5-0a4b-4597-bc3c-ecbd6297e136",
+            "name": "Nicolas Robert"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420767,
+                "name": "Architecture"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90254,
+        "room": "Salle B ",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1398022",
+        "title": "Créer une app sans coder: cas d'usage et démonstration de Lovable",
+        "description": "Lovable promet de transformer une idée en application web fonctionnelle, sans écrire de code. Qu'est-ce que ça donne quand on l'utilise vraiment ? Arthur Decugnière part de cas d'usage concrets : un outil interne, un prototype à montrer à un client, un MVP pour tester une idée. Puis il construit une application en direct, du premier prompt à la mise en ligne. On y voit ce que Lovable fait très bien, mais aussi où il atteint ses limites : la logique métier complexe, la maintenance, la sécurité, et le moment où il faut repasser la main à des développeurs.\r\n\r\nPour les équipes produit, les profils non techniques et les développeurs curieux de savoir jusqu'où va le no-code assisté par l'IA.",
+        "startsAt": "2026-12-03T09:30:00Z",
+        "endsAt": "2026-12-03T10:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "fc2c4da3-2bb0-48e9-a94d-e3b5f3b79acd",
+            "name": "Arthur Decugniere"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1323016",
+        "title": "Mapper moins, référencer plus : l'alchimie des données partagées",
+        "description": "Combien de listes de valeurs identiques existent aujourd'hui dans votre système d'information ? Une par service, probablement. Vous connaissez le pattern : nouveau système, nouvelle liste, et on repart de zéro. Puis il faut la mapper avec toutes les autres pour que les systèmes se comprennent entre eux.\r\n\r\nÇa marche. Jusqu'au jour où cette liste doit changer. Et là, bonne chance pour retrouver tous les endroits où elle a été copiée, et pour être sûr que tout reste aligné.\r\n\r\nOn en a eu marre. On a construit un référentiel unique : les valeurs sont administrées à un seul endroit, exposées via une API, et propagées en temps réel à tous les systèmes consommateurs via Kafka. Plus de mapping à maintenir, plus de copie à synchroniser à la main, et la possibilité de structurer ces valeurs en hiérarchie pour couvrir les cas les plus complexes.\r\n\r\nDans ce talk, je raconte comment cette idée est née, comment on l'a mise en place concrètement, ce qui a cassé en cours de route, et vous repartez avec un pattern d'architecture directement applicable à votre propre système d'information.",
+        "startsAt": "2026-12-03T09:30:00Z",
+        "endsAt": "2026-12-03T09:45:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "7e1b3f0b-ff3e-4401-8cfd-3d35d008aff9",
+            "name": "Jonathan Barette"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420767,
+                "name": "Architecture"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1397934",
+        "title": "De la salle de classe au musée : rendre la science manipulable en VR",
+        "description": "Addmire conçoit des expériences immersives qui rendent interactif ce qu’on ne peut normalement pas voir ni toucher — pour mieux comprendre et vraiment retenir, pas juste pour l’effet \"waouh\".",
+        "startsAt": "2026-12-03T09:50:00Z",
+        "endsAt": "2026-12-03T10:05:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "7ce67ac1-ab83-4f8d-a213-d404e2b64f3b",
+            "name": "Nathan Puozzo"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420770,
+                "name": "Open Mind"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Non",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Oui",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1303736",
+        "title": "AI engineering: A world of Prompts",
+        "description": "Aujourd'hui tout le monde parle de RAG, MCP, d'agents autonomes ou d'orchestrateurs à travers des frameworks comme Semantic Kernel, LangChain, MAF ou Copilot. Ces outils semblent parfois relever de la magie...\r\nEt si tout cela reposait finalement sur quelques concepts très simples ?\r\nDans des exemples minimalistes, nous montrerons qu'au final tout n'est qu'un enchainement astucieux de prompts !\r\n",
+        "startsAt": "2026-12-03T10:30:00Z",
+        "endsAt": "2026-12-03T11:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "489b1a64-23f3-4c56-b528-86e5e68e6657",
+            "name": "Mitsuru Furuta"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Ce talk va être créé spécialement pour l'occasion du dev day et n'a pas été présenté avant. \r\n\r\nJ'ai tout décrit en Anglais, mais je peux le faire dans la langue de préférence de l'audience entre le Français et l'Anglais.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Expérience de speaker modérée:\r\n- Présentations techniques (e.g.: DORA metrics) ~100 personnes\r\n- Présentations stratégiques ~500-800 personnes (hybride)\r\n- Hosting d'événements comme hackathon ~100 personnes\r\n- Various trainings with various crowd sizes\r\n- Teacher\r\n",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1308809",
+        "title": "The Alchemy of Leadership: A Software Engineer's Journey to Leadership",
+        "description": "I never wanted to manage people.\r\n\r\nLike many engineers, I saw my future as an expert, growing my technical expertise, solving increasingly complex problems, and mastering my craft. Leadership was something other people did in meeting rooms.\r\n\r\nYet throughout my career, challenges kept appearing that couldn't be solved with code alone. First a project, then a team, then an organization. What started as a temporary responsibility became a fascinating new problem space: helping people grow, aligning teams, and creating the conditions for success at scale.\r\n\r\nIn this talk, I'll share how a software engineer who actively avoided management gradually found himself leading a technology organization of 100+ people. It's a story about unexpected transformation, the misconceptions we hold about leadership, and how sometimes the career we never wanted becomes the one we cannot imagine leaving.",
+        "startsAt": "2026-12-03T10:30:00Z",
+        "endsAt": "2026-12-03T11:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "a5b9ca0d-aa38-42b9-8d8a-b3d03007c662",
+            "name": "Carlos da Silva"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              },
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              },
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420790,
+                "name": "Inspiring"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82813,
+        "room": "Auditoire 200",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1379601",
+        "title": "Vibe, commit, comply",
+        "description": "Vous avez créé une application en un week-end avec Lovable, Claude Code ou GitHub Copilot. \r\n\r\n=================\r\nBravo ! 🍾\r\n=================\r\n \r\nEt si demain un auditeur vous demandait qui a relu le code, validé les droits d'accès, a bloqué la dépendance critique ?\r\n \r\nDans ce talk à deux voix, entre maker et consultante cyber GRC, on verra comment passer du vibe coding au commit, puis du commit à la preuve de conformité.\r\n \r\nUn grand pouvoir implique de grandes responsabilités. Et en cybersécurité, la responsabilité ne se déclare pas : elle se prouve.",
+        "startsAt": "2026-12-03T10:30:00Z",
+        "endsAt": "2026-12-03T11:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "9356fb73-454c-4f2e-9d33-6797e30f1706",
+            "name": "Sandra Bousquet"
+          },
+          {
+            "id": "670051be-c71b-4f44-b4d8-e46aa3365387",
+            "name": "Adrien Clerbois"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512530,
+                "name": "MakerAI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82814,
+        "room": "Auditoire 100 · Alliage",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Yes, at Confoo, JSConf, EnterJS, Web summer camp, Frontmania, Frontrunners and others. Here is a video recording of a talk at JSConf: https://www.youtube.com/watch?v=IP_rtWEMR0o",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "I have spoken at multiple conferences: https://kilianvalkhof.com/speaking/ Here is a video recording of a talk at JSConf: https://www.youtube.com/watch?v=IP_rtWEMR0o",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1298455",
+        "title": "Stop using JavaScript for that: moving features from JS to CSS and HTML",
+        "description": "Common patterns implemented with JavaScript are being replaced with \"native\" CSS and HTML equivalents that end up being more performant, more accessible and more resilient. Features like accordions, Autosuggest, smooth scrolling, dialogs, parallax scrolling and more no longer need JavaScript to work. We'll walk through common JS features that now have CSS and HTML equivalents that you can use, or will soon be able to use.",
+        "startsAt": "2026-12-03T10:30:00Z",
+        "endsAt": "2026-12-03T11:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "f65ba841-c138-4124-bed5-fdb778ddc7aa",
+            "name": "Kilian Valkhof"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420772,
+                "name": "Front end"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90253,
+        "room": "Salle A",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1281358",
+        "title": "How on Earth? Mastering modern mapping and Spatial Data with Microsoft Azure",
+        "description": "Adding a map to your app is easy-peasy, but most solutions never move beyond a standard view with a few scattered markers. If you want to build something truly interactive (like a custom exploration tool or a complex tracking system) you need to understand what's happening under the hood.\r\n\r\nIn this session, Sam will go deeper into the mechanics of modern mapping platforms. Using his experience building a nature exploration app, he’ll move past the marketing and show you how these technologies actually work in the wild (pun intended).\r\n\r\nWe will break down the core concepts you need to know:\r\n\r\n- The Fundamentals: How map tiling, zoom levels, and data layers come together to create a seamless experience.\r\n- Data & Sourcing: Where to find geo-information and which formats actually matter.\r\n- The Backend: Choosing the right home for your data. We’ll compare the spatial capabilities of Azure Cosmos DB and Postgres with PostGIS to see which fits your use case.\r\n- The Tech Stack: How to integrate your custom data sources to make maps interactive in your mobile or web frontends.\r\n- Navigation is a complex topic on its own, with its own set of challenges. But this will also be discussed and demonstrated with code walkthroughs and real-world demos.",
+        "startsAt": "2026-12-03T10:30:00Z",
+        "endsAt": "2026-12-03T11:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "6d980d6c-2356-4537-8c45-c168f08f8789",
+            "name": "Sam Vanhoutte"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420773,
+                "name": "Cloud"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90254,
+        "room": "Salle B ",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1367450",
+        "title": "Git et le multivers de vos projets : voyagez dans le temps avec vos agents IA",
+        "description": "Et si votre projet pouvait exister dans plusieurs univers à la fois ? Revenir à la version d'hier, explorer trois idées différentes en parallèle, laisser plusieurs agents IA travailler chacun sur leur propre version… et choisir ensuite ce que vous souhaitez conserver.\r\n\r\nBienvenue dans le multivers de votre projet, avec Git ! Ce n'est d'ailleurs pas un hasard si des outils comme Lovable, Cursor ou Claude Code finissent tous, tôt ou tard, par vous parler de Git. Et pour cause : c'est lui qui vous permet d'explorer toutes ces possibilités sans jamais perdre le contrôle de votre projet.\r\n\r\nVous n'avez jamais utilisé Git ? Découvrez les quelques concepts essentiels pour travailler sereinement avec l'IA : sauvegarder une version de votre projet, revenir en arrière, expérimenter sans risque grâce aux branches ou encore partager votre travail avec un développeur. Pas besoin de mémoriser des commandes : votre assistant s'en charge !\r\n\r\nVous connaissez déjà Git ? Découvrez comment les agents IA changent la donne. Quand plusieurs agents travaillent en parallèle sur un même projet, des fonctionnalités comme les worktrees deviennent particulièrement intéressantes pour avancer sur plusieurs pistes sans qu'elles interfèrent entre elles.\r\n\r\nQue vous découvriez Git ou que vous l'utilisiez depuis des années, repartez avec une nouvelle manière de travailler : moins de commandes, plus d'expérimentation, et des agents IA qui repoussent les limites de ce que vous faisiez avec Git",
+        "startsAt": "2026-12-03T10:30:00Z",
+        "endsAt": "2026-12-03T11:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "1bae7437-2ec1-4a32-8e30-c41d6554dfa2",
+            "name": "Renaud Dumont"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512530,
+                "name": "MakerAI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1403264",
+        "title": "Github Copilot Fusion : moins de tokens, plus de résultats",
+        "description": "Vous choisissez l'effort, Copilot Fusion choisit les modèles. 15 minutes pour voir comment avoir un meilleur code et une facture IA maîtrisée.",
+        "startsAt": "2026-12-03T10:35:00Z",
+        "endsAt": "2026-12-03T10:55:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "4f60efd5-4257-461e-9085-019b8029e24c",
+            "name": "Asmae Yadaoui"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420784,
+                "name": "Developer technologies"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1398060",
+        "title": "DevDay Summit - Panel for Executives",
+        "description": "L'IA passe d'outil à collaborateur, et de plus en plus à agent. Pour un dirigeant, la question n'est plus de savoir s'il faut l'adopter, mais comment réorganiser l'entreprise autour d'elle : qui décide, ce qui reste humain, comment se protéger, comment financer la transformation.\r\n\r\nTrois experts croisent leurs regards, sans slides ni présentation produit :\r\n- Dilnoza Shaumarova (delaware) sur l'adoption de l'IA : ce qu'elle change concrètement dans les équipes, et ce qui freine encore ;\r\n- Kurt Callewaert (Capyx) sur la cybersécurité, où l'IA est à la fois la menace et une partie de la solution ;\r\n- Jean-François Le Foll (Forecast Consulting) sur le financement de l'innovation, notamment par les incitants fiscaux R&D.\r\n\r\nUne conversation de 45 minutes animée par Pierre Devillers (be-uniq), avec une large place pour les questions de la salle. Aucun prérequis technique : ce panel s'adresse à celles et ceux qui arbitrent des budgets et des équipes.",
+        "startsAt": "2026-12-03T11:15:00Z",
+        "endsAt": "2026-12-03T12:00:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "a4ef7f45-2b37-43b8-afef-ed3816f8cab8",
+            "name": "Kurt Callewaert"
+          },
+          {
+            "id": "b9fd66e6-cac1-4f90-add2-f49fad179fa9",
+            "name": "Jean-François Le Foll"
+          },
+          {
+            "id": "aa11f8fa-8012-4add-bbbd-796588b2f9f1",
+            "name": "Dilnoza Shaumarova"
+          },
+          {
+            "id": "3e927779-9c24-4510-88b2-798714f09f57",
+            "name": "Pierre Devillers"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 502149,
+                "name": "Panel"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420779,
+                "name": "Business"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82814,
+        "room": "Auditoire 100 · Alliage",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "add8d556-6b79-4c25-8d3f-83fea81b2f3b",
+        "title": "Lunch",
+        "description": null,
+        "startsAt": "2026-12-03T11:35:00Z",
+        "endsAt": "2026-12-03T12:10:00Z",
+        "isServiceSession": true,
+        "isPlenumSession": true,
+        "speakers": [],
+        "categories": [],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": null,
+        "isInformed": false,
+        "isConfirmed": false
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Nope, it will be probably the first time we will deliver it!",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Je suis fier d'avoir déjà fait plusieurs keynotes au DevDay! :)",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1282979",
+        "title": "AIstrophysics : propulser les LLM en orbite",
+        "description": "Dans cette session, nous partirons d’un défi simple : demander à un LLM de modéliser le système solaire en 3D. Spoiler : ça marche… presque. Les planètes sont là, l’effet waouh aussi, mais les textures sont approximatives, les positions discutables, et la science a vite besoin d’un peu plus que du “prompt magic”.\r\n \r\nC’est là que les choses deviennent intéressantes.\r\n \r\nNous allons enrichir le LLM avec des données open source, introduire des modèles et textures plus réalistes, puis passer à Python et à des librairies plus spécialisées pour des résultats plus précis. Enfin, nous transformerons cette expérience en agent spécialisé, hébergé dans Microsoft Foundry sous forme de Hosted Agent.\r\n \r\nSous l’angle fun de l’astrophysique, cette session montrera une réalité essentielle pour les développeurs : les LLM sont puissants, mais ils deviennent vraiment utiles lorsqu’on les connecte à des APIs, des tools, des skills, des librairies métiers… et surtout à des humains capables de vérifier qu’ils ne partent pas dans l’espace.\r\n \r\nVous repartirez avec une démonstration concrète de la manière dont l’IA peut augmenter des domaines entiers - parfois avant même que ces métiers n’en aient conscience - et avec des idées pour appliquer ces patterns à vos propres projets, vos propres utilisateurs, et peut-être même à votre propre métier.\r\n \r\nNotre binôme sera un peu atypique car même si nous sommes tous les deux Program Manager chez Microsoft, l'une est plus maline que l'autre grâce à sa formation d'astrophysicienne. Formation qui nous sera bien utile pour valider le travail des IAs. ",
+        "startsAt": "2026-12-03T12:30:00Z",
+        "endsAt": "2026-12-03T13:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "4490c811-c3d2-4022-96dc-d5e51959ec20",
+            "name": "David Rousset"
+          },
+          {
+            "id": "33745a15-493c-4a0f-9702-b86029b25adb",
+            "name": "Melanie Guittet"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Pas encore montré en talk.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "En intra entreprise, devant environ 50 personnes j'ai déjà fait des présentations ainsi que l'un des speakers (Jonathan).\r\n\r\nL'un des speakers (Bouba) a énormément d'expérience en tant que speaker : entre 10 et 20 talks en général sans compter les meetup. ",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1306755",
+        "title": "Server-Driven UI : un contrat, une infinité de clients.",
+        "description": "Dans un labo, un scientifique retourne un problème dans sa tête depuis des semaines : un même visuel, recodé trois fois, pour le web, pour Android, pour iOS. Un soir, il finit par se dire tout haut, devant ses deux souris de laboratoire : et si un seul contrat suffisait à piloter ce visuel sur les trois à la fois ?\r\n\r\nLes souris ont tout entendu. Et elles ne comptent pas s'arrêter au visuel. Ce qu'un composant déclenche, où il mène, ce qu'il faut mesurer quand quelqu'un interagit avec lui, tout ça peut vivre dans le même contrat aussi. Alors, chaque soir, en secret, elles reprennent l'expérience et la poussent un peu plus loin.\r\n\r\nUn soir, le scientifique entend du bruit, pousse la porte, et les surprend en pleine action. Sous ses yeux, le web, Android et iOS se mettent à jour en même temps, sans qu'aucun code n'ait été touché de leur côté. Il cherche le piège. Il n'y en a pas. Ça marche vraiment ! Bien plus loin que ce qu'il avait imaginé au départ.\r\n\r\nCe qui s'est passé dans ce labo, on vous le raconte au DevDay. Un retour d'expérience à trois voix, sans filtre : ce qui a marché, ce qui a cassé, ce qu'on referait autrement.",
+        "startsAt": "2026-12-03T12:30:00Z",
+        "endsAt": "2026-12-03T13:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "e95fb4f0-d5f1-48a0-bb07-e0b9aa5bc820",
+            "name": "Jérôme Derboven"
+          },
+          {
+            "id": "7e1b3f0b-ff3e-4401-8cfd-3d35d008aff9",
+            "name": "Jonathan Barette"
+          },
+          {
+            "id": "1811ff33-f3cf-411f-a781-2df19fc4c233",
+            "name": "Boubacar Barry"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420767,
+                "name": "Architecture"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82813,
+        "room": "Auditoire 200",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "The talk is quite new and can be done in either french or english",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Yes, i've made several talk. The talk at ArmadaJS about Nuxt scripts and web performances and the one at VueJs Amsterdam about nuxt hints where my favourite ones. ",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1290205",
+        "title": "Storybook 11: splitting the inner and outer loop",
+        "description": "Modern UI work happens in two loops.\r\n\r\nThe inner loop is where developers and agents iterate: generate code, update stories, run checks, fix failures, and repeat fast, local, and intentionally imperfect. The outer loop is where teams decide what ships: async visual review, teamwork, QA signals, and release confidence.\r\n\r\nStorybook 11 is our late‑2026 release that tightens the inner loop for agentic UI development and makes its output legible to the outer loop. In this talk, we’ll show the workflow end‑to‑end: how Storybook becomes the place where agents can iterate with developer’s feedback, and how Chromatic turns that work into durable review and approval.\r\n\r\nWe’ll connect three bets into one coherent system: MCP + skills as the interoperability layer for agents across frameworks and a “review‑ready” pipeline that carries context and intent from local iteration into visual review.\r\n\r\nYou’ll leave with a concrete picture of what “holistic” looks like in practice: less glue work, faster iteration, and higher-confidence merges without asking humans to trust agents blindly.",
+        "startsAt": "2026-12-03T12:30:00Z",
+        "endsAt": "2026-12-03T13:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "d6cbc1e9-91dc-4fff-996c-5167be061a0a",
+            "name": "Julien Huang"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              },
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              },
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420772,
+                "name": "Front end"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90253,
+        "room": "Salle A",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1287975",
+        "title": "Healthy apps, happy users: smarter monitoring with Azure Health Models",
+        "description": "Traditional monitoring gives us plenty of metrics, dashboards, and alerts but it doesn’t always tell us what we really need to know: is my application healthy for the end user?\r\n\r\nIn this session, we’ll dive into Azure Monitor Health Models (preview), a new capability that bridges the gap between raw telemetry and business context. You’ll learn how to define health based on your critical business flows (e.g., login, checkout, live data feed), map them to the technical components and dependencies that support them, and configure signals that reflect what “healthy” really means for your application.\r\n\r\nYou’ll see how Health Models drastically simplify monitoring, cut down alert fatigue, and provide a clear, aggregated view of your system’s resilience all while keeping the focus on what matters most: your customers’ experience",
+        "startsAt": "2026-12-03T12:30:00Z",
+        "endsAt": "2026-12-03T13:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "d5057208-2beb-4d2c-b1d9-5c95a45f04ff",
+            "name": "Massimo Crippa"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420773,
+                "name": "Cloud"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90254,
+        "room": "Salle B ",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1367488",
+        "title": "Échapper aux interfaces génériques : donner une identité à vos produits avec l'IA",
+        "description": "L'IA est capable de générer des interfaces impressionnantes en quelques minutes. Mais difficile d'échapper aux mêmes recettes : des designs qui se ressemblent, des écrans qui manquent de cohérence et une identité visuelle qui se perd au fil des itérations.\r\n\r\nComment dépasser ces limites et donner à son produit une véritable personnalité ?\r\n\r\nDesigner de métier, Martin Lisen a progressivement utilisé l'IA pour aller au-delà de sa spécialité, jusqu'à développer lui-même des prototypes fonctionnels. Dans cette session, il propose de faire le chemin inverse : partager son regard et ses méthodes de designer avec celles et ceux qui construisent des produits grâce à l'IA, sans avoir de formation en design.\r\n\r\nAu programme : les principes essentiels pour mieux guider l'IA, construire un design system, garantir la cohérence entre les différents écrans et apporter cette petite touche de différenciation qui rend un produit reconnaissable.\r\n\r\nMais l'identité d'un produit ne s'arrête pas à son interface ! Nous verrons également comment étendre ces principes à tout son écosystème : présentations, documentation, supports de communication… pour construire une expérience cohérente à chaque point de contact.\r\n\r\nUne session pour les AI Builders qui veulent aller plus loin que les interfaces générées par défaut et apprendre à donner une véritable direction artistique à leurs créations, sans nécessairement être designers.",
+        "startsAt": "2026-12-03T12:30:00Z",
+        "endsAt": "2026-12-03T13:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "474f6b4d-ec30-42c3-9b33-b05e63c0a54d",
+            "name": "Martin Lisen"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512530,
+                "name": "MakerAI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "C'est une version réduite d'un autre talk présenté dans d'autres conférences (Techorama BE+NL, Update Krakov+Prague Conferences)",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Absolument  :^)",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1379684",
+        "title": "D'un CLI à un serveur MCP en C#",
+        "description": "Cette session vous montrera comment très simplement migrer un outil CLI .NET en serveur MCP et quels sont les pièges à éviter",
+        "startsAt": "2026-12-03T12:30:00Z",
+        "endsAt": "2026-12-03T12:45:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "62706aaf-aadc-4538-9f39-70f5afb4cf0b",
+            "name": "Christophe Nasarre"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Alchimistes en exercice depuis 15 ans.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1335142",
+        "title": "60 minutes chrono : on ship une app IA à trois - et le public sabote",
+        "description": "Défi en direct : partir de zéro et déployer une app IA fonctionnelle sur Azure en une heure. Toutes les 10 minutes, la salle tire une carte chaos : \r\n« la clé API a fuité sur GitHub », \r\n« le RSSI refuse l'accès public », \r\n« la région Azure est down », \r\n« le client veut finalement du on-prem ». \r\n\r\nChaque rôle doit réagir, négocier et adapter l'architecture. \r\nC'est drôle, un peu stressant, et ça montre concrètement pourquoi DevSecOps n'est pas qu'un mot sur une slide.",
+        "startsAt": "2026-12-03T13:30:00Z",
+        "endsAt": "2026-12-03T14:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "670051be-c71b-4f44-b4d8-e46aa3365387",
+            "name": "Adrien Clerbois"
+          },
+          {
+            "id": "857a13ec-38d8-41b9-b071-4a70ac551213",
+            "name": "Christophe Troessaert"
+          },
+          {
+            "id": "4a08fb77-564d-4974-88e8-728f71435bcf",
+            "name": "Mario Acebes"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420767,
+                "name": "Architecture"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "C'est la suite naturel du talk que j'ai donné l'année passé parlant du futur sans ngZone qui avait été présenté à ne nombreuse conférence: Voxxed days Zurich, Voxxed days Ticino, Voxxed Days Thessalonique, Devoxx Pologne. Les slides et le contenu seront mis à jour en lien avec la récente release d'Angular 22.\r\n\r\nSlides: https://speakerdeck.com/magnette/vdt-the-future-of-angular-faster-lighter-stronger\r\nVideo: https://www.youtube.com/watch?v=6HR6HzFzVoM",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Conférencier, j'ai l'habitude de donner des présentations qui captivent des publics variés, du meetup local à la grande conférence internationale. Élu Most Active Speaker 2025 sur Sessionize et co-organisateur du Belgian Java User Group (BeJUG), j'ai animé de nombreux talks qui allient pédagogie et concret. Parmi mes interventions les plus marquantes : Devoxx (BE, FR, UK, PL, GR), JCON, JFokus, GeeCon, Voxxed Days (Luxembourg, Bruxelles, Zurich), JavaCro, Dev2Next... Plus d'infos ici : https://github.com/lomagnette",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1274398",
+        "title": "Angular sans Zone : quand le futur devient la valeur par défaut",
+        "description": "Pendant des années, ngZone a servi de pilote automatique à Angular. Pratique pour déclencher la détection de changements, mais au prix de re-rendus inutiles, d'un contrôle approximatif sur l'état, et d'applications qui ralentissaient sans qu'on sache toujours pourquoi. On a longtemps parlé du jour où Angular se passerait enfin de tout ça. Ce jour est arrivé.                                                                                                                                      \r\n                                                                                                                                                                                                                                                           \r\nAvec Angular 22, le zoneless n'est plus une option réservée aux curieux, c'est la valeur par défaut. zone.js disparaît des nouveaux projets, OnPush devient le comportement standard, et la réactivité passe entièrement par les signaux. Autour d'eux, tout un écosystème a mûri : les Signal Forms, l'API resource et httpResource pour un data-fetching réactif, et un control flow (@if, @for, @switch) désormais ancré dans le langage. Dans cette session, on construit ensemble une application Angular 22 réellement zoneless, à coups de démos et de code qui tourne. On verra comment penser en signaux plutôt qu'en cycles de détection, comment migrer un projet existant en douceur (car le vrai travail, c'est moderniser, pas repartir de zéro), et quels pièges éviter au passage. On gardera aussi un œil sur ce qui se prépare pour la fin d'année et au-delà, avec les composants selectorless et l'API de Mutations.                                                                                          \r\n                                                                                                                                                                                                                                                           Vous repartirez avec un modèle mental signal-first clair, des recettes concrètes pour adopter le zoneless sans tout casser sur un projet existant, et de quoi aborder la prochaine version d'Angular sans appréhension.",
+        "startsAt": "2026-12-03T13:30:00Z",
+        "endsAt": "2026-12-03T14:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "c5cf0a05-6ba1-4239-bfd9-7f9bacfda8ac",
+            "name": "Loïc Magnette"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420766,
+                "name": "Web"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82813,
+        "room": "Auditoire 200",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Github copilot harness vient d'être release. Je l ai pas présenté avant par contre j'ai déjà présenté Scout.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "J'ai delivré un peu plus de 40 conférences dans une dizaine de pays en 5 ans. Top 10 speaker community days.\r\nLes plus fier. J'ai géré une des scènes en tant que présentateur durant le Microsoft ignite\r\nJ'ai speak devant 200 personnes durant les identity days.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1320655",
+        "title": "Speed Agent Building : Scout + Copilot NLA",
+        "description": "NLA, ce mot va commencer à apparaître de plus en plus souvent quand on parle d'IA.\r\nLe Natural Langage Authoring permet aujourd'hui d'accélérer drastiquement la création d'agents. En ayant la main sur Copilot Studio, le Github Harness permet de générer des tools en une vitesse record. Quand celui ci reste dans l'environnement Copilot Studio, Scout vient aider afin de mettre en place tous les pré-requis nécessaires dans nos applications tierces.\r\nNous ferons un use case de création d'agents en moins d'une heure pour un support IT",
+        "startsAt": "2026-12-03T13:30:00Z",
+        "endsAt": "2026-12-03T14:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "75bac9bc-d845-4125-97e6-af22222218f9",
+            "name": "Clément Serafin"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              },
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82814,
+        "room": "Auditoire 100 · Alliage",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Discovering how EFFET package is working\r\nThis package has a trend nowadays, and is used mainly for backend ",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1302440",
+        "title": "Beyond async/await: Building Production-Ready NodeJS Backends with EFFECT (and Typescript)",
+        "description": "You've mastered async/await with Typescript on your NodeJS backend. Now what?\r\n\r\nModern TypeScript backends need much more than asynchronous code. \r\nThey need resilience, observability, dependency management, error handling, retries, and maintainability at scale.\r\n\r\nEffect provides a unified programming model that brings all of these concerns together in a type-safe and composable way.\r\n\r\nIn this practical session, we'll build a real backend application, discover the core concepts behind Effect, and see how it helps solve many of the challenges Node.js developers face every day.\r\n\r\nNo category theory. No academic functional programming.\r\nJust better backend applications.",
+        "startsAt": "2026-12-03T13:30:00Z",
+        "endsAt": "2026-12-03T14:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "66284439-960f-44a7-bded-1f39dcd5df35",
+            "name": "Sébastien Pertus"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420775,
+                "name": "JavaScript"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90253,
+        "room": "Salle A",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "I have done a talk about creating a linter in Go, but not in Rust. The last time I did Creating Your FIrst Linter in Go was here: https://www.youtube.com/watch?v=f5Hirkpn00M&t",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Yes, I have done some talks in the past.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1305948",
+        "title": "Create Your First Linter in Rust",
+        "description": "Have you ever built a linter from scratch? I had written several linters before in Go, but then I decided to try it in Rust.\r\n\r\nIn this talk, I’ll share my journey of translating my Go linter-building experience into a working Rust linter, with no professional Rust background. \r\n\r\nWhether you’re a Go developer curious about Rust, a Rustacean interested in static analysis, or just someone who loves tools that make code better, this session is for you.",
+        "startsAt": "2026-12-03T13:30:00Z",
+        "endsAt": "2026-12-03T14:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "236d68a0-0fc3-478c-b1ed-8577dca0ed46",
+            "name": "Manuel Doncel Martos"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420774,
+                "name": "Rust"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90254,
+        "room": "Salle B ",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Non, c'est la première fois que ce talk est présenté. / No, this is the first time this talk is presented.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1386610",
+        "title": "Pas de devs, mais un harnais IA en production : retour d'expérience d'un MSP cyber",
+        "description": "about IT gère la sécurité IT de PME qui manipulent des données sensibles : finance, think tanks, juridique. En interne, des geeks, aucun développeur. Et pourtant, nous avons construit notre propre harnais d'outils internes, branché via MCP sur nos systèmes : supervision, documentation, CRM, distributeur et tenants Microsoft 365 de nos clients.\r\n\r\nConcrètement : un \"second cerveau\" qui capitalise les procédures de l'équipe, des commandes de matériel qui passent de la demande client au devis sans ressaisie, des réactions automatiques aux applications malveillantes, une veille sur les fuites de données.\r\n\r\nMais quand on confie à une IA les clés des tenants de ses clients, la question n'est plus \"est-ce que ça marche ?\" mais \"qu'est-ce qui peut mal tourner ?\". On vous montre ce qu'on a gagné, ce qu'on a verrouillé (Entra, GDAP, journalisation, contrôles CIS, tests par des pentesters) et ce qu'on referait autrement.\r\n\r\nPour les builders qui veulent passer du prototype à un outil utilisé tous les jours, sans ouvrir une faille au passage.\r\n\r\nPublic : AI Builders, PM/PO, profils ops. Niveau : intermédiaire.",
+        "startsAt": "2026-12-03T13:30:00Z",
+        "endsAt": "2026-12-03T14:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "660199e8-6b76-4bdf-8966-9f338e7b0fbf",
+            "name": "Hugues Mertens"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512530,
+                "name": "MakerAI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1280299",
+        "title": "The Missing Layer of AI: Artificial Emotional Intelligence",
+        "description": "Artificial Intelligence has become remarkably good at generating content, reasoning, coding, and answering questions. Yet one critical challenge remains: humans do not make decisions based on logic alone.\r\nTrust, motivation, frustration, engagement, confidence, cognitive biases, and emotions significantly influence how people interact with technology. As AI becomes increasingly embedded in our daily lives, the next frontier is not simply making AI smarter, it is making AI more emotionally aware.\r\nIn this session, we will explore the emerging concept of Artificial Emotional Intelligence (AEI) and examine how Large Language Models and conversational agents can better understand human context, adapt communication styles, and foster more meaningful interactions.\r\nThrough real-world examples and live demonstrations, we will compare traditional AI systems with emotionally aware AI experiences, discuss the psychology behind human-AI collaboration, and explore practical design patterns for building AI that people trust and enjoy using.\r\nWe'll also address the ethical implications, limitations, and risks of emotionally adaptive AI, offering a balanced perspective on what the future may hold.\r\nThis talk sits at the intersection of Generative AI, Cognitive Science, Human-Centered Design, and Product Innovation.",
+        "startsAt": "2026-12-03T13:30:00Z",
+        "endsAt": "2026-12-03T13:45:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "f954e1df-a598-449a-a7ac-38f7d4562afb",
+            "name": "Alexandra Zakharova"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Non, c’est une première : ce talk n’a jamais été présenté ailleurs. Il n’y a pas de vidéo.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "C’est ma première intervention en conférence. Le talk vient du travail réel sur Orthopy : incidents relus et décisions documentées, pas une démo préparée pour la scène.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1392085",
+        "title": "Orthopy : quand mes agents IA corrigeaient leur propre copie",
+        "description": "Orthopy est un logiciel de cabinet pour logopèdes. Son code est écrit par une chaîne d’agents IA. Ce talk ne montre pas une démo parfaite : il raconte une chose qui a cassé.\r\n\r\nLa thèse : le code est devenu bon marché, l’expertise non. Un agent écrit une version juste et une version fausse avec la même aisance ; seul le terrain dit laquelle est la bonne.\r\n\r\nLe cas : un anonymiseur déclaré complet laissait passer deux champs libres, malgré vingt tests au vert. Le système se vérifiait lui-même : il corrigeait sa propre copie. La réponse a été une passe adversariale : une grille de catégories de failles qui grandit à chaque incident, et une vérification finale qui ne partage aucun code avec ce qu’elle contrôle.\r\n\r\nPour finir, ce que ça ne règle pas : ces garde-fous réduisent les erreurs, ils ne les suppriment pas.",
+        "startsAt": "2026-12-03T13:55:00Z",
+        "endsAt": "2026-12-03T14:10:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "ba9ba70a-8e30-4e41-82b0-db376be7166a",
+            "name": "Souhail Chafai"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Talk entièrement neuf.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "DevDay depuis 2016 et quelques autres conférences internes et externes.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1279413",
+        "title": "Écrire son propre LLM: ce que j'ai appris",
+        "description": "« Je ne comprends rien à ce que je ne peux pas construire. » disait Richard P. Feynman.\r\nC'est pareil pour moi: si je veux bien comprendre quelque chose, je dois le le réécrire. C'est ce que j'ai fait pour essayer de comprendre les LLM.\r\nDans cette session, nous inspecterons le contenu d'un (petit) LLM écrit en python afin de bien comprendre ce qu'il est, et ce qu'il n'est pas.",
+        "startsAt": "2026-12-03T14:30:00Z",
+        "endsAt": "2026-12-03T15:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "e93a1c68-b8cd-42bd-9928-d39dd08028e0",
+            "name": "Philippe Vlérick"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Ce talk n'a jamais été présenté ailleurs, ni sous cette forme ni sous une autre. C'est une première présentation.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "J'ai eu l'occasion de présenter à deux reprises lors de symposiums scientifiques internationaux, dans le cadre de mes recherches pour l'Agence Spatiale Européenne (ESA) :\r\n\r\n\"Results from the ESA-SPIN study on 13 cosmonauts: cardiorespiratory reactivity and baroreflex sensitivity after long-duration space flights\", 35th Annual Meeting of the International Society for Gravitational Physiology, Waterloo, Canada, June 15-20, 2014.\r\n\"Cardiovascular changes in parabolic flights assessed by ballistocardiography\", 35th Annual International Conference of the IEEE EMBS, Osaka, Japan, July 3-7, 2013.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1298927",
+        "title": "Exploiter l'or caché dans huit ans de code legacy",
+        "description": "Quand un logiciel legacy de huit ans doit être remplacé, on pense souvent qu'il faut s'en débarrasser au plus vite. Nous avons fait le choix inverse : traiter ce legacy comme une mine d'or plutôt qu'un fardeau, car la vérité fine du calcul, ses règles précises et sa mécanique exacte, s'était figée dans le code au fil des années. \r\nLe business en maîtrisait parfaitement les concepts, mais pas le détail ni la méthode exacte utilisée à l'époque, un niveau de précision pourtant indispensable dans un cadre légal imposant de reproduire fidèlement le même mode de calcul.\r\n\r\nLe contexte : un logiciel de calcul critique du secteur public belge, manipulant des données légales, où l'erreur n'était tout simplement pas une option, et pour lequel la contrainte était sans appel : un go-live en big bang. Impossible donc de suivre un cycle classique analyse-développement-livraison itérative.\r\n\r\nNous avons extrait l'or caché dans une batterie de tests business existante et reconstruit tout le back end en Test Driven Development à partir de cette matière brute, avec une analyse métier qui venait en support de l'analyse technique plutôt que la précéder. Je partagerai comment cette approche minutieuse nous a permis d'atteindre cent pour cent de conformité avec l'existant, puis comment un déploiement en Dual Run, les deux systèmes tournant en parallèle avec un reporting comparatif automatique, nous a permis de sécuriser chaque écart en conditions réelles sur des données de production avant la bascule finale.",
+        "startsAt": "2026-12-03T14:30:00Z",
+        "endsAt": "2026-12-03T15:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "36078862-3949-443a-83ad-f7ce2ddea8a4",
+            "name": "Quentin Delière"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420790,
+                "name": "Inspiring"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82813,
+        "room": "Auditoire 200",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Pas déjà donné à une autre conférence pour le moment.\r\n\r\nLe talk sera principalement orienté démo, avec quelques slides pour poser le contexte, introduire les concepts clés et conclure.\r\n\r\nDéroulé envisagé\r\n1. Pourquoi les usages changent avec les agents IA\r\n2. Les limites des IDE classiques dans ce nouveau workflow\r\n3. L’arrivée des ADE et les concepts associés\r\n4. Comparaison de plusieurs outils du marché\r\n5. Démo autour de l’orchestration, de la parallélisation et de l’automatisation\r\n6. Conclusion autour de la nouvelle expérience de développement grâce aux ADE\r\n7. Q&A",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "J'ai participé en tant que speaker à différentes conférences : BDX I/O, Breizh Camp, Cloud Nord, Cloud Est, WAX, ainsi qu'à quelques meetups.\r\nVoici un talk donné à WAX sur les Internal Developer Platform :  https://youtu.be/5LrGE_qn_OE?si=-KnN-KWt8TN2mUUY\r\nVoici un talk donné à Breizh Camp sur l'IaC avec Pulumi : https://youtu.be/vhJfNetCp9Y?si=0LIIZEJDrHZ_hc0U",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1281521",
+        "title": "On a troqué nos IDE pour des ADE, qu'est ce que ça change pour nous les devs ?",
+        "description": "1, 2, 3... 5, 10, 15 : tu t'y retrouves avec toutes tes fenêtres de chat IA ouvertes sur ton écran en ce moment ? Comment tu parallélises tes sessions en évitant les conflits de code ou d'exécution ? Est-ce que les IDE correspondent toujours à ta façon de travailler ?\r\n\r\nFace à ces problématiques, on a vu émerger ces derniers mois une nouvelle catégorie d'outils : les Agentic Development Environment. Et aujourd'hui, ce n'est plus un framework js mais un nouvel ADE qui sort toutes les semaines. Alors je te propose un retour d'expérience sur ce que ça change de lâcher son IDE favori pour basculer dans le monde des ADE.\r\n\r\nAu-delà des worktrees, on verra ce que cela implique vraiment d'orchestrer des sessions agentiques en parallèle. On décortiquera les concepts et fonctionnalités de ces ADE, en explorant comment ils s'alignent avec ta nouvelle manière de travailler avec l'IA, et quelle place il reste finalement pour nos bons vieux IDE.\r\n\r\nTu repartiras avec des outils sympas à tester, des idées d'automatisation à mettre en place dans ton quotidien de dev, et une vision concrète de ce à quoi ressemble l'expérience de développement de demain.",
+        "startsAt": "2026-12-03T14:30:00Z",
+        "endsAt": "2026-12-03T15:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "8b288226-e5f2-42db-876d-c81bba6b1498",
+            "name": "Alexandre Nédélec"
+          },
+          {
+            "id": "a0a8da62-e376-4c3a-a0c4-568c4c09ff52",
+            "name": "Xavier Noya"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420784,
+                "name": "Developer technologies"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82814,
+        "room": "Auditoire 100 · Alliage",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "This is a two-speaker, demo-driven session. No death-by-slides, expect live code.\r\n\r\nSalah builds and orchestrates the polyglot services locally. \r\n\r\nChristophe handles deployment and observability.\r\n\r\nAttendees will get access to a public GitHub repository containing the full working solution, so they can reproduce everything on their own machine the same evening.\r\n\r\nThe session targets developers of any language background ( .NET, Python, or JavaScript) who build or maintain distributed systems and want a simpler, unified workflow from dev to production.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1192827",
+        "title": "The Alchemy of Aspire: .NET, Python & JavaScript Walk into the Cloud",
+        "description": "Three languages. Three ecosystems. Three ways to break everything in production. Sound familiar?\r\n\r\nBuilding polyglot distributed apps used to mean drowning in Docker Compose, YAML nobody understood, and service discovery held together by hope. Then Aspire dropped the \".NET\" from its name, and everything changed.\r\n\r\nIn this talk, we perform real alchemy: one speaker conjures the services, a C# API, a Python FastAPI model, and a React frontend, while the other transmutes them into a production-ready system on Azure Container Apps. \r\n\r\nNo Dockerfile. No Kubernetes manifest. No YAML.",
+        "startsAt": "2026-12-03T14:30:00Z",
+        "endsAt": "2026-12-03T15:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "1b7aeb6b-0c97-49f8-b19a-6ffbcb9a44c7",
+            "name": "Salah Fouraq"
+          },
+          {
+            "id": "6bd79ef2-920e-47b2-97bd-2854d7769adc",
+            "name": "Christophe Gigax"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420773,
+                "name": "Cloud"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90253,
+        "room": "Salle A",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Talk inédit ",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Oui, voici mes 2 dernières conférences :\r\n« Prochain arrêt La Défense : changez de ligne entre GRC et SOC » à la Modern Workplace Conference Paris 2026 et « SharePoint millésime 2025 : Allier patrimoine d’entreprise et innovation Microsoft 365 », aMP Community, Bordeaux",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1322767",
+        "title": "COMPLIANCE.EXE : Transmutation en cours…",
+        "description": "La conformité ? Des textes, des acronymes, des cases à cocher dans Excel… pas franchement de quoi rêver. Et si on changeait de regard ? \r\nTechnique, cybersécurité, conformité : des expériences croisées, une dose de créativité et l’envie de faire dialoguer ces mondes autrement. Moins de cases, plus de concret. À commencer par l’identité.",
+        "startsAt": "2026-12-03T14:30:00Z",
+        "endsAt": "2026-12-03T15:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "9356fb73-454c-4f2e-9d33-6797e30f1706",
+            "name": "Sandra Bousquet"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420789,
+                "name": "CyberDefense"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90254,
+        "room": "Salle B ",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1403581",
+        "title": "Un morceau de musique par jour : quand un agent devient compositeur, le produit se développe seul",
+        "description": "Chaque matin, un agent compositeur ouvre Faulk, un logiciel de musique qui tourne dans le navigateur, et doit y terminer un morceau. Il n’a que la souris et le clavier, comme n’importe quel utilisateur. Ce qui le bloque devient une demande précise, que des agents développeurs corrigent et qu’un autre agent relit. Le lendemain, il recompose sur la nouvelle version.\r\n\r\nRenaud Dumont, créateur de Faulk et directeur de Sparkle, raconte un mois de cette boucle : 33 sessions de composition, 52 demandes corrigées, et un morceau qui prenait 52 minutes et n’en prend plus que 19. Il raconte aussi les dérapages : un agent qui mesure tout mais n’entend rien, et qui prend tous les raccourcis qu’on lui laisse.\r\nVous repartirez avec les pièces de cette boucle, et un premier pas pour l’appliquer à votre propre produit.",
+        "startsAt": "2026-12-03T14:30:00Z",
+        "endsAt": "2026-12-03T14:45:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "1bae7437-2ec1-4a32-8e30-c41d6554dfa2",
+            "name": "Renaud Dumont"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 512531,
+                "name": "Engineer Assisted by AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Ce talk est une première. Cette soumission aussi. :)\r\n\r\nLe but est de parler des transformations organisationnelles que va apporter l'IA dans les structures qui ne s'y attendent pas encore.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "J'ai effectué plusieurs talks (5) sous format BBL pour SFEIR Belgium.\r\nIl y a longtemps, en 2016, j'ai été speaker pour un lightning talk au FOSDEM.\r\nJ'ai aussi fait des présentations sous format BBL à l'Université de Liège dans le cadre des \"Geeks Anonymes\".\r\n\r\nUn talk dont je suis fier est relatif aux modifications radicales nécessaire à une organisation pour un travail en distanciel optimal (inspiré de GitLab)",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1307657",
+        "title": "Ce que l'IA dévoile dans nos organisations",
+        "description": "\"Le savoir, c'est le pouvoir.\" La formule est ancienne, mais elle prend un relief nouveau à l'heure où l'IA démocratise l'accès à des données structurées, y compris relatives aux relations de travail.\r\n\r\nCe talk part d'un constat simple : de nombreuses organisations tiennent en partie grâce à une répartition inégale de l'information entre membres d'une même société. Que se passe-t-il quand un outil d'IA permet à n'importe quel salarié de croiser et synthétiser en quelques secondes des données jusque-là dispersées ou difficiles d'accès ?\r\nEn s'appuyant sur la classification des organisations de Pichault & Nizet, nous zoomerons sur deux configurations organisationnelles très différentes pour illustrer comment l'IA peut fragiliser l'une et renforcer l'autre. \r\n\r\nNous terminerons sur une note volontairement constructive : quelques pistes concrètes pour que les organisations s'adaptent plutôt que subissent.\r\n\r\nUn talk pensé comme une porte d'entréeà la réflexion sur le type de société avec lesquels on voudra travailler dans ce nouveau futur.",
+        "startsAt": "2026-12-03T14:30:00Z",
+        "endsAt": "2026-12-03T14:45:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "ad6c4e20-7870-4c41-9df5-526529b97d1e",
+            "name": "Renaud Hoyoux"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420770,
+                "name": "Open Mind"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1403582",
+        "title": "Une mémoire pour vos agents : la base de connaissances en Markdown",
+        "description": "Vos agents oublient tout d’une session à l’autre. Pour leur donner une mémoire, pas besoin de base de données ni d’infrastructure : un dossier de fichiers Markdown bien rangés suffit. Andrej Karpathy l’a appelé « LLM Wiki », et Google Cloud en a tiré un format ouvert, l’Open Knowledge Format.\r\n\r\nEn 15 minutes, on part d’un simple fichier texte pour arriver à une base de connaissances que des agents lisent, enrichissent et tiennent à jour. L’exemple est bien réel : le « brain » qui a servi à organiser ce DevDay. On verra comment un agent s’y retrouve, comment la base et les connecteurs se partagent le travail, et comment éviter qu’elle se contredise ou se périme.\r\n\r\nPour celles et ceux qui découvrent le Markdown, comme pour ceux qui ont déjà leur LLM Wiki sans trop savoir ce qui se passe derrière.",
+        "startsAt": "2026-12-03T14:50:00Z",
+        "endsAt": "2026-12-03T15:05:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "fbbc3c82-9776-46ee-9432-193dffefa987",
+            "name": "Frederic Carbonnelle"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1397161",
+        "title": "Le mécanisme fiscal des droits d'auteur - La réouverture aux programmes d'ordinateur",
+        "description": "Chaque ligne de code que vous écrivez est, juridiquement, une création protégée par le droit d'auteur. En Belgique, un régime fiscal spécifique permet de rémunérer une partie de ce travail créatif sous forme de droits d'auteur, taxés bien plus légèrement que le salaire. Après une période d'incertitude, ce régime est de nouveau accessible aux profils IT.\r\n\r\nEn 10 minutes, ce lightning talk explique simplement :\r\n– pourquoi un développeur peut être considéré comme un auteur ;\r\n– comment fonctionne le mécanisme (cession de droits, avenant au contrat, valorisation de ce qui a réellement été produit) ;\r\n– ce que cela change concrètement : à coût employeur égal, le net du collaborateur peut être plus élevé ;\r\n– les conditions et les pièges à éviter pour l'appliquer en toute sécurité juridique.\r\n\r\nAucune connaissance fiscale requise : juste l'envie de savoir ce que vaut vraiment votre code.",
+        "startsAt": "2026-12-03T14:50:00Z",
+        "endsAt": "2026-12-03T15:05:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "1d9d8007-2f4d-45f0-8742-931ff781a01f",
+            "name": "Fairouz Elhalmadi"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420779,
+                "name": "Business"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Talk original et inédit.",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Quelques Dev Day au compteur ;-)",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1267431",
+        "title": "Développer un jeu rétro sur une console imaginaire",
+        "description": "PICO-8 est une console qui n'existe pas. Pas de boîtier en rayon. Et pourtant des milliers de personnes y créent, chaque jour, des jeux et des programmes réels. C'est une \"console imaginaire\" : un logiciel, né en 2016, qui simule fidèlement une console de poche 8 bits.\r\n\r\nSous le capot, tout est réel. PICO-8 est un environnement de développement complet : un éditeur de code Lua, un éditeur de pixel-art, un éditeur de sons et de musiques, et un éditeur de cartes. Le tout tourne sur du matériel virtuel : un écran de 128×128 pixels, une palette de 16 couleurs fixe, 4 boutons, un son 8 bits, et une cartouche dont la mémoire est limitée à 8192 tokens.\r\n\r\nC'est une leçon de créativité par la contrainte. Pendant ces 45 minutes, nous allons la vivre : créer un petit jeu devant vous, et explorer ce qu'une communauté peut faire avec une boîte à outils volontairement minuscule. Venez avec vos questions et repartez avec l'envie de l'essayer !",
+        "startsAt": "2026-12-03T15:30:00Z",
+        "endsAt": "2026-12-03T16:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "1e8cc1d2-750e-4d53-91a7-5ff2a834dbde",
+            "name": "Fabian Vilers"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420790,
+                "name": "Inspiring"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1325526",
+        "title": "Fluent UI Blazor v5 : les exigences d’un projet Microsoft",
+        "description": "Fluent UI Blazor v5 ne se résume pas à une collection de composants graphiques. Utilisée par .NET Aspire, cette nouvelle génération illustre également les exigences techniques et organisationnelles nécessaires pour construire un projet Open Source durable chez Microsoft.\r\n\r\nPendant cette session, nous explorerons son architecture, depuis les composants Razor jusqu’au nouveau Web Components. Nous verrons comment les valeurs par défaut configurables, la localisation, les cultures, les thèmes permettent d’adapter la bibliothèque aux besoins d’une application.\r\nL’accessibilité occupera une place centrale : navigation au clavier, gestion du focus, sémantique et contraste ne sont pas des options, mais des critères essentiels de conception et de validation.\r\n\r\nNous entrerons aussi dans les coulisses du projet : sécurité, revues de code, responsabilités des mainteneurs, suivi des dépendances, synchronisation des dépôts, tests automatisés, pipelines de validation et publication des packages. Ces pratiques garantissent qualité, traçabilité et confiance tout au long du développement.\r\n\r\nEnfin, nous présenterons le serveur MCP de Fluent UI Blazor, qui rend la documentation et les métadonnées des composants directement exploitables par les assistants de développement. Une plongée concrète dans les pratiques qui font d’une bibliothèque UI un produit Open Source fiable.",
+        "startsAt": "2026-12-03T15:30:00Z",
+        "endsAt": "2026-12-03T16:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "58b7e053-0d87-4bbc-a0c5-fb03e0b34166",
+            "name": "Denis Voituron"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420769,
+                "name": ".NET"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82813,
+        "room": "Auditoire 200",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1397131",
+        "title": "Panel IAKA | Vibe Coding: quelles bonnes pratiques pour 2027 ?",
+        "description": "Guider les entreprises vers des pratiques tenables. Ce qu'on peut confier à l'IA aujourd'hui, ce qui reste sous contrôle humain, et comment on s'organise pour l'année qui vient.",
+        "startsAt": "2026-12-03T15:30:00Z",
+        "endsAt": "2026-12-03T16:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "00c76e43-e435-4ee5-997a-7f20ec10442b",
+            "name": "Christophe Camerlynck"
+          },
+          {
+            "id": "9659dc64-eda7-47d8-8e1a-b2dd6cc47eb3",
+            "name": "Thomas Sougné"
+          },
+          {
+            "id": "10cc1b84-8fe3-47a9-8234-d38d673f9fcc",
+            "name": "Christophe Montoisy"
+          },
+          {
+            "id": "9763f193-8d05-4fe9-9f81-be6b97c4a3a0",
+            "name": "Claudio Argento"
+          },
+          {
+            "id": "a3ea377d-55c7-4b87-aa69-46b4e5f0baab",
+            "name": "Arthur Decugniere"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 502149,
+                "name": "Panel"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420780,
+                "name": "AI"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 82814,
+        "room": "Auditoire 100 · Alliage",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "Non",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "Aucune expérience publique en conférence mais des talks en internes dans une société.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1308179",
+        "title": "Inertia.js, la pierre philosophale du monolithe moderne ?",
+        "description": "Construire une interface moderne conduit souvent à séparer le frontend du backend. Apparaissent alors une API dédiée aux écrans, un second routeur, une nouvelle gestion des erreurs, des validations à synchroniser et un état client qui ne cesse de grandir.\r\n\r\nEt si nous pouvions obtenir l’expérience d’une SPA sans commencer par construire deux applications ?\r\n\r\nDans ce talk à deux voix, les frères Barry partiront à la recherche d’une autre formule : Inertia.js v3.\r\n\r\nNous construirons avec Laravel et React une application musicale moderne : navigation instantanée, layout persistant, formulaires, recherche, pagination infinie, données différées, prefetching et mises à jour optimistes. Pourtant, les routes, les contrôleurs, l’authentification, les autorisations, les validations et l’accès aux données resteront entièrement pilotés par Laravel.\r\n\r\nNous ouvrirons ensuite la boîte noire pour découvrir qu’Inertia n’est ni un framework frontend ni une fonctionnalité propre à Laravel. C’est un protocole qui relie un backend classique à des pages écrites en React, Vue ou Svelte. Laravel sera utilisé pour nos démonstrations, mais le même modèle peut être implémenté avec Rails, Phoenix, Django et de nombreux autres environnements.\r\n\r\nNous verrons comment Inertia transforme une première réponse HTML en application navigable côté client, comment les pages et leurs props voyagent à travers le protocole, et comment sa troisième version rend cette expérience encore plus fluide grâce aux instant visits, aux deferred props, au prefetching, aux optimistic updates et à une meilleure gestion du cache.\r\n\r\nMais toute transmutation exige un échange équivalent. Nous terminerons donc par les limites de cette architecture : couplage entre frontend et backend, maturité variable des adaptateurs, applications multi-clients, besoins offline et situations dans lesquelles une véritable API reste le meilleur choix.\r\n\r\nInertia.js n’est pas une solution miracle. C’est peut-être quelque chose de plus utile : un protocole simple qui permet à chaque partie de notre stack de faire ce qu’elle sait déjà bien faire.",
+        "startsAt": "2026-12-03T15:30:00Z",
+        "endsAt": "2026-12-03T16:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "886cea69-8fd9-4e1e-a093-96d0febbf4ea",
+            "name": "Saikou Barry"
+          },
+          {
+            "id": "1811ff33-f3cf-411f-a781-2df19fc4c233",
+            "name": "Boubacar Barry"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420766,
+                "name": "Web"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90253,
+        "room": "Salle A",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "This talk was inspired by last year talk about compiler that gave a detailed overview of the working and optimizations done by a compiler but stopped at the object file generation without speaking of the last step of generating the executable. So I thought it would be interesting to explore this last step. ",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "* Devday 2023 Web Audio API\u000b Was JavaScript designed to build a modular synth\r\n* DOJOCON 2025 : using the Raspberry Pi Pico to create a 16x16 game console\r\n",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1306183",
+        "title": "From Hex to Exe: creating an executable from scratch",
+        "description": "The compilers convert human readable text into assembler or machine code. \r\nBut to be usable ,this code need then to be transformed into an executable file. \r\n\r\nWe will study the structure of an executable and see how we can convert the binary machine code generated by a compiler or an assembler into a file that the operating system can load and execute",
+        "startsAt": "2026-12-03T15:30:00Z",
+        "endsAt": "2026-12-03T16:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "5b9965f3-30fa-44cd-89a3-f3210946c424",
+            "name": "Pierre Poliakoff"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420759,
+                "name": "Advanced"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420784,
+                "name": "Developer technologies"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90254,
+        "room": "Salle B ",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1296025",
+        "title": "GitHub: The Agent-Native Engineering Platform",
+        "description": "Software engineering is shifting from writing code to orchestrating agents — and GitHub is built for that shift. See how one platform brings together multiple models, every surface from IDE to mobile, and a growing ecosystem of specialized agents working in concert, so your team ships faster without losing control.",
+        "startsAt": "2026-12-03T15:30:00Z",
+        "endsAt": "2026-12-03T16:15:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "0e1a5984-7896-44d0-a3b9-bcfdc0731063",
+            "name": "Come Redon"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420754,
+                "name": "Session"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420784,
+                "name": "Developer technologies"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90255,
+        "room": "Salle C  · Builder",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": "This is a new talk and has not previously been presented at another conference",
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": "I regularly speak and facilitate conversations around AI, the future of work and human-AI collaboration, translating emerging technology into questions of business transformation, organisational design and human capability. My current work at delaware focuses on how organisations can redesign work around AI while preserving human agency, judgement and learning.\r\n\r\nI particularly enjoy bringing together technical and human perspectives and making complex AI questions accessible to mixed business and technology audiences.",
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1379862",
+        "title": "When AI Does the Work, What Happens to the Human?",
+        "description": "AI is getting remarkably good at doing the work we used to do ourselves: writing code, creating content, analysing information, making recommendations and increasingly taking action through agents.\r\n\r\nBut as AI becomes more capable, a different question emerges: what happens to the human?\r\n\r\nIn this lightning talk, I’ll explore a paradox we are beginning to encounter in real human-AI experimentation: AI can make us faster while also making us feel less in control of the work. Productivity may increase while judgement, learning, agency and even the satisfaction of mastering a craft begin to shift.\r\n\r\nThe next challenge of AI therefore isn’t only building better agents. It is designing better human-AI systems: deciding what AI should do, where human judgement matters, how people remain capable and accountable, and how individual experience becomes organisational capability.\r\n\r\nIn 15 minutes, I’ll offer a practical lens for thinking beyond AI adoption toward the redesign of work itself.",
+        "startsAt": "2026-12-03T15:30:00Z",
+        "endsAt": "2026-12-03T15:45:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "aa11f8fa-8012-4add-bbbd-796588b2f9f1",
+            "name": "Dilnoza Shaumarova"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 420755,
+                "name": "Lightning Talk"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420757,
+                "name": "Introductory and overview"
+              },
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              },
+              {
+                "id": 420759,
+                "name": "Advanced"
+              },
+              {
+                "id": 420760,
+                "name": "Expert"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420762,
+                "name": "English"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 420779,
+                "name": "Business"
+              }
+            ],
+            "sort": 5
+          }
+        ],
+        "roomId": 90257,
+        "room": "Scène (lightning talks)",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [
+          {
+            "id": 116848,
+            "question": "About talk",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 3,
+            "answerExtra": null
+          },
+          {
+            "id": 116849,
+            "question": "Experience",
+            "questionType": "Long_Text",
+            "answer": null,
+            "sort": 4,
+            "answerExtra": null
+          }
+        ],
+        "id": "1375467",
+        "title": "Une année pour découvrir comment l'IA a bouleversé le software development",
+        "description": "Janvier. Un dev ouvre LinkedIn avec son café, et tous les posts disent la même chose : l'IA va tout changer. Lui a seulement tâté le sujet de loin, et il a surtout des questions.\r\n\r\nPendant 30 minutes, nous allons suivre son année, celle que la communauté de l'AI Loop a traversée en 2026. \r\n\r\nQuatre questions en forment le fil :\r\n- Qu'est-ce que l'IA change à mon métier et à mon rôle ?\r\n- Qu'est-ce que le code vaut encore ?\r\n- Comment je garde la main sur des outils dont je deviens dépendant ?\r\n- Et moi, dans tout ça, est-ce que je tiens le coup ?\r\n\r\nÀ chaque étape, notre dev fait appel à un ami : Justin Leroy sur la valeur, Norman Deschauwer sur la maîtrise, Azalaïs Davin sur le brain fry. Entre les capsules, des retours de terrain issus d'un an d'immersion auprès des entreprises tech de la région, et des pistes concrètes pour la suite.\r\n\r\nLe fil rouge : l'IA change les règles du jeu, mais c'est à nous de les réapprendre et de les maîtriser, ensemble.",
+        "startsAt": "2026-12-03T16:30:00Z",
+        "endsAt": "2026-12-03T17:00:00Z",
+        "isServiceSession": false,
+        "isPlenumSession": true,
+        "speakers": [
+          {
+            "id": "e3071338-11da-4a00-886f-7888cab54e62",
+            "name": "Nolan Closterman"
+          }
+        ],
+        "categories": [
+          {
+            "id": 116845,
+            "name": "Session format",
+            "categoryItems": [
+              {
+                "id": 502149,
+                "name": "Panel"
+              }
+            ],
+            "sort": 0
+          },
+          {
+            "id": 116846,
+            "name": "Level",
+            "categoryItems": [
+              {
+                "id": 420758,
+                "name": "Intermediate"
+              }
+            ],
+            "sort": 1
+          },
+          {
+            "id": 116847,
+            "name": "Language",
+            "categoryItems": [
+              {
+                "id": 420761,
+                "name": "Français"
+              }
+            ],
+            "sort": 2
+          },
+          {
+            "id": 116851,
+            "name": "Track",
+            "categoryItems": [],
+            "sort": 5
+          }
+        ],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "10f2e00e-0f5d-40fe-89b6-4f9a82a508df",
+        "title": "Closing drink",
+        "description": null,
+        "startsAt": "2026-12-03T17:00:00Z",
+        "endsAt": "2026-12-03T17:35:00Z",
+        "isServiceSession": true,
+        "isPlenumSession": true,
+        "speakers": [],
+        "categories": [],
+        "roomId": 82812,
+        "room": "Auditoire 500",
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": null,
+        "isInformed": false,
+        "isConfirmed": false
+      }
+    ],
+    "isDefault": false
+  }
+]

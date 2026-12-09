@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Adrien Clerbois",
+    "role": "Founder",
+    "company": "Sense of Tech",
+    "companyUrl": "https://www.senseof.tech",
+    "linkedin": "https://www.linkedin.com/in/aclerbois",
+    "portraitUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aabe404f9f27534fcdb905f_Adrien-Clerbois%201.avif",
+    "portrait": "/img/organisateurs/adrien-clerbois.avif"
+  },
+  {
+    "name": "Christophe Peugnet",
+    "role": "Founder",
+    "company": "Sodeasoft",
+    "companyUrl": "",
+    "linkedin": "",
+    "portraitUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aabe3fd53475bdb5fa1eec5_Christophe%20Peugnet.avif",
+    "portrait": "/img/organisateurs/christophe-peugnet.avif"
+  },
+  {
+    "name": "Flora Dequenne",
+    "role": "Event manager",
+    "company": "DevDay",
+    "companyUrl": "https://www.devday.be",
+    "linkedin": "",
+    "portraitUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aabe3ea662c7a150384bd27_Flora%20Dequenne.avif",
+    "portrait": "/img/organisateurs/flora-dequenne.avif"
+  },
+  {
+    "name": "Frederic Carbonelle",
+    "role": "Project & Operation Manager",
+    "company": "sparkle.tech",
+    "companyUrl": "https://www.sparkle.tech",
+    "linkedin": "",
+    "portraitUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aabe3e08c8ea2ac887262fc_Frederic%20Carbonelle.avif",
+    "portrait": "/img/organisateurs/frederic-carbonelle.avif"
+  },
+  {
+    "name": "Kevin Rapaille",
+    "role": "Founder",
+    "company": "Witty Wolf",
+    "companyUrl": "https://www.linkedin.com/in/kevinrapaille/",
+    "linkedin": "https://www.linkedin.com/in/kevinrapaille/",
+    "portraitUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aabe3d36a079466cbb25069_Kevin%20Rapaille.avif",
+    "portrait": "/img/organisateurs/kevin-rapaille.avif"
+  },
+  {
+    "name": "Matthieu Vandenhende",
+    "role": "Founder",
+    "company": "Birdit",
+    "companyUrl": "https://www.birdit.eu/",
+    "linkedin": "",
+    "portraitUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aabe3c820b3ce7d50fa4900_Matthieu%20Vandenhende.avif",
+    "portrait": "/img/organisateurs/matthieu-vandenhende.avif"
+  },
+  {
+    "name": "Renaud Dumont",
+    "role": "Founder",
+    "company": "sparkle.tech",
+    "companyUrl": "https://www.sparkle.tech",
+    "linkedin": "",
+    "portraitUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aabe34235e9271008cecb0b_Renaud%20Dumont.avif",
+    "portrait": "/img/organisateurs/renaud-dumont.avif"
+  }
+]

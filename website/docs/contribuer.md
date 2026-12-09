@@ -1,0 +1,37 @@
+---
+title: Déposer vos slides
+sidebar_position: 6
+description: Comment ajouter vos slides, votre code et vos ressources au dépôt de l’édition 2026.
+---
+
+Vous avez donné un talk au DevDay 2026 ? Merci ! Voici comment partager vos slides et ressources avec les participants. Tout ce qui est déposé dans le dépôt apparaît automatiquement sur ce site, sur la page de votre talk.
+
+## Ce que vous pouvez déposer
+
+- votre présentation en **PDF** (le format que tout le monde peut ouvrir) ;
+- le **fichier source** (`.pptx`, `.key`, `.odp`…) si vous le souhaitez ;
+- du **code d’exemple**, un lien vers votre dépôt, des ressources complémentaires (articles, outils, lectures) ;
+- un `README.md` personnalisé dans votre dossier si vous voulez ajouter du contexte, des liens ou un résumé.
+
+Évitez les fichiers très volumineux (vidéos de plusieurs centaines de Mo) : préférez un lien vers YouTube, Vimeo ou votre hébergement.
+
+## Option 1 — Pull request (recommandé)
+
+1. Ouvrez le dépôt [DevDayBe/edition-2026](https://github.com/DevDayBe/edition-2026) et **forkez-le**.
+2. Dans `talks/`, trouvez le dossier de votre talk (le nom reprend le titre de votre session).
+3. Ajoutez-y vos fichiers — directement depuis l’interface GitHub (*Add file → Upload files*) ou en local avec git.
+4. Ouvrez une **pull request** vers `main`. Nous la fusionnons rapidement et votre page est mise à jour à la publication suivante.
+
+Vous ne trouvez pas votre dossier ? Ouvrez la PR en créant le dossier vous-même, ou écrivez-nous.
+
+## Option 2 — Par e-mail
+
+Envoyez simplement vos fichiers (ou un lien de téléchargement) à **[speaker@devday.be](mailto:speaker@devday.be)** : nous les déposons pour vous dans le dossier de votre talk, en votre nom.
+
+## Et ensuite ?
+
+- Le site est reconstruit automatiquement à chaque modification du dépôt (GitHub Actions → GitHub Pages).
+- Votre talk passe de « en attente des slides » à la liste de vos fichiers, avec un lien de consultation et de téléchargement pour chacun.
+- Les participants retrouvent tout depuis la page [Talks](/docs/talks) ou l’[Agenda](/docs/agenda).
+
+Merci de faire vivre le DevDay après le 3 décembre — et rendez-vous le **jeudi 25 novembre 2027** à Mons.

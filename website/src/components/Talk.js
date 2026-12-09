@@ -1,0 +1,109 @@
+import React from 'react';
+import Link from '@docusaurus/Link';
+import talks from '@site/src/data/talks.json';
+import styles from './ui.module.css';
+import {Avatar, Chip, ParcoursChip, fileKind, formatLabel, formatSize} from './common';
+
+export default function Talk({id}) {
+  const t = talks.find((x) => x.id === id);
+  if (!t) return <p>Talk introuvable.</p>;
+  const plural = t.speakers.length > 1;
+
+  return (
+    <article>
+      <header className={styles.talkHead}>
+        <div className={styles.chips}>
+          <ParcoursChip parcours={t.parcours} />
+          {t.format && <Chip>{formatLabel(t.format)}</Chip>}
+          {t.level && <Chip>{t.level}</Chip>}
+          <Chip>{t.lang}</Chip>
+        </div>
+        {t.startsAt && (
+          <div className={styles.talkWhen}>
+            Jeudi 3 décembre 2026 · {t.startsAt}–{t.endsAt} · {t.room}
+          </div>
+        )}
+      </header>
+
+      <h2>{plural ? 'Speakers' : 'Speaker'}</h2>
+      <div className={styles.speakers}>
+        {t.speakers.map((s) => (
+          <Link key={s.id} to={`/docs/speakers#${s.id}`} className={styles.speaker}>
+            <Avatar photo={s.photo} name={s.name} />
+            <span>
+              <span className={styles.speakerName}>{s.name}</span>
+              {s.tagline && (
+                <>
+                  <br />
+                  <span className={styles.speakerTag}>{s.tagline}</span>
+                </>
+              )}
+            </span>
+          </Link>
+        ))}
+      </div>
+
+      {t.description && (
+        <>
+          <h2>Le talk</h2>
+          <p className={styles.description}>{t.description}</p>
+        </>
+      )}
+
+      <h2>Slides &amp; ressources</h2>
+      {t.files.length ? (
+        <>
+          <ul className={styles.files}>
+            {t.files.map((f) => {
+              const dir = f.path.includes('/') ? f.path.slice(0, f.path.lastIndexOf('/')) : null;
+              return (
+                <li key={f.path} className={styles.file}>
+                  <span className={styles.fileIcon}>{fileKind(f.name)}</span>
+                  <span className={styles.fileName}>
+                    {f.name}
+                    {dir && <span className={styles.fileDir}>{dir}/</span>}
+                  </span>
+                  <span className={styles.fileSize}>{formatSize(f.size)}</span>
+                  <span className={styles.fileActions}>
+                    <a href={f.url}>Voir</a>
+                    <a href={f.rawUrl} download>
+                      Télécharger
+                    </a>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+          <p className={styles.talkCardMeta}>
+            Ces fichiers sont ceux déposés par {plural ? 'les speakers' : 'le speaker'} dans{' '}
+            <a href={t.folderUrl}>le dossier du talk sur GitHub</a>.
+          </p>
+        </>
+      ) : (
+        <div className={styles.empty}>
+          <p>
+            <strong>Pas encore de fichiers pour ce talk.</strong> {plural ? 'Les speakers n’ont' : 'Le speaker n’a'} pas encore déposé
+            {plural ? ' leurs' : ' ses'} slides — elles apparaîtront ici automatiquement dès qu’elles seront dans le dépôt.
+          </p>
+          <div className={styles.links}>
+            <a className="button button--primary button--sm" href={t.folderUrl}>
+              Ouvrir le dossier du talk
+            </a>
+            <Link className="button button--outline button--secondary button--sm" to="/docs/contribuer">
+              Comment déposer vos slides
+            </Link>
+          </div>
+        </div>
+      )}
+
+      <div className={styles.links}>
+        <a className="button button--outline button--secondary button--sm" href={t.folderUrl}>
+          Dossier GitHub
+        </a>
+        <a className="button button--outline button--secondary button--sm" href={t.feedbackUrl}>
+          Feedback OpenFeedback
+        </a>
+      </div>
+    </article>
+  );
+}

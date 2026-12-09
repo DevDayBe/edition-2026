@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Sparkle.tech",
+    "tier": "Platinum",
+    "url": "https://www.sparkle.tech",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6ab5031cd299dff7ab383307_sparkle-logo.svg",
+    "logo": "/img/sponsors/sparkle-tech.svg"
+  },
+  {
+    "name": "Capyx",
+    "tier": "Gold",
+    "url": "https://www.capyx.be/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6af5b4a4eeead51dae156ea7_Logo-Capyx.svg",
+    "logo": "/img/sponsors/capyx.svg"
+  },
+  {
+    "name": "Forecast Consulting",
+    "tier": "Gold",
+    "url": "https://www.forecast-consulting.com/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6ae4756407fe50d81eea5c0e_logo-forecast-consulting.avif",
+    "logo": "/img/sponsors/forecast-consulting.avif"
+  },
+  {
+    "name": "Smals",
+    "tier": "Gold",
+    "url": "https://www.smals.be/fr",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6ab5037341edd97f349d3ffb_logo-smals.svg",
+    "logo": "/img/sponsors/smals.svg"
+  },
+  {
+    "name": "ClearMedia",
+    "tier": "Silver",
+    "url": "https://www.clearmedia.be/fr/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6af5b47ed85a421e727a8abc_Logo-ClearMedia.svg",
+    "logo": "/img/sponsors/clearmedia.svg"
+  },
+  {
+    "name": "aMP",
+    "tier": "Community",
+    "url": "https://ampcommunity.org",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6b06a522f8f310050628c147_aMP%20logo%20PNG.png",
+    "logo": "/img/sponsors/amp.png"
+  },
+  {
+    "name": "MTG",
+    "tier": "Community",
+    "url": "https://www.mtg-france.org",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6b040c7317e7383e8281a1af_Logo_MTG_Noir.svg",
+    "logo": "/img/sponsors/mtg.svg"
+  },
+  {
+    "name": "AI Loop",
+    "tier": "Community",
+    "url": "https://ai-loop.dev/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aeb2df45fa95a3b27b5c5e1_ailoop_logo_primary_black.png",
+    "logo": "/img/sponsors/ai-loop.png"
+  },
+  {
+    "name": "The POD",
+    "tier": "Community",
+    "url": "https://podbw.be/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aeb229de4e3968fe3e71dcd_thepod_rbg_pos.png",
+    "logo": "/img/sponsors/the-pod.png"
+  },
+  {
+    "name": "IAKA",
+    "tier": "Community",
+    "url": "https://www.iaka.io/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6aeb2f3684c1735f389c86ac_Capture%20d%E2%80%99e%CC%81cran%202026-11-04%20a%CC%80%2014.08.20.png",
+    "logo": "/img/sponsors/iaka.png"
+  },
+  {
+    "name": "Birdit",
+    "tier": "Community",
+    "url": "https://www.birdit.eu/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6ab6897c06a80c65b7e3eaee_birdit-dark-retina-logo.avif",
+    "logo": "/img/sponsors/birdit.avif"
+  },
+  {
+    "name": "WittyWolf",
+    "tier": "Community",
+    "url": "https://www.linkedin.com/in/kevinrapaille/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6ab68a20691a6b3aea3da477_wittywolf_Logo_Final-06.avif",
+    "logo": "/img/sponsors/wittywolf.avif"
+  },
+  {
+    "name": "Sense of Tech",
+    "tier": "Community",
+    "url": "https://www.senseof.tech/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6ab68970f527b07878dffd87_Logo-Sensoftech.avif",
+    "logo": "/img/sponsors/sense-of-tech.avif"
+  },
+  {
+    "name": "Journée Agile",
+    "tier": "Community",
+    "url": "https://www.journeeagile.be",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6ab689690e83684b83f86adc_JA_LOGO_2026_B-R-300x150.avif",
+    "logo": "/img/sponsors/journee-agile.avif"
+  },
+  {
+    "name": "LesJeudis",
+    "tier": "Média",
+    "url": "https://lesjeudis.com/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6af5d2bb214f62222e8b7cf9_LesJeudis-Logo-Horizontal-OnLight%20(1).avif",
+    "logo": "/img/sponsors/lesjeudis.avif"
+  },
+  {
+    "name": "Wallia",
+    "tier": "Innovation",
+    "url": "https://www.wallia.be/",
+    "logoUrl": "https://cdn.prod.website-files.com/6a354f68857eaf9234f48a4b/6b0817ae8233d5d6a3a1838c_Logo%20WALLIA%20format%20SVG%20avec%20fond%20transparent.svg",
+    "logo": "/img/sponsors/wallia.svg"
+  }
+]

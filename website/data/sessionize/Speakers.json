@@ -1,0 +1,2734 @@
+[
+  {
+    "id": "670051be-c71b-4f44-b4d8-e46aa3365387",
+    "firstName": "Adrien",
+    "lastName": "Clerbois",
+    "fullName": "Adrien Clerbois",
+    "bio": "I have been passionate about computers since I was 12 years old, I wrote my first website with a lot of nested tables at 13 years old and that's when I discovered that computers are within everyone's reach. Since then I have evolved well and I am now Microsoft MVP. \r\n\r\nI was interested in what is really interesting: \"Programming\"!\r\n\r\nI was a consultant at Trasys (now called NRB) where I had fun in the industrial field with renowned companies such as Audi, myShopi, etc... \r\n\r\nI was an Enterprise Lead Designer at Ingenico and I customize the ePayment platform for international customers requirements such as Carrefour.\r\n\r\nI'm now at my own and built up my company named Sense of Tech.\r\n\r\nI love to share, so if you see me, don't hesitate to discuss, as they say: \"we learn something new every day\".",
+    "tagLine": "Principal Technical Frontier Architect @ Sense of Tech",
+    "profilePicture": "https://cdn.sessionize.com/image/31e1-400o400o1-SrXpCdfe3G5Sdj5gWkNgpD.jpg",
+    "sessions": [
+      {
+        "id": 1379601,
+        "name": "Vibe, commit, comply"
+      },
+      {
+        "id": 1335142,
+        "name": "60 minutes chrono : on ship une app IA à trois - et le public sabote"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "http://www.twitter.com/aclerbois",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/aclerbois",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://blog.senseof.tech",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.senseof.tech",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/adrien-clerbois",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Sense of Tech",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "f954e1df-a598-449a-a7ac-38f7d4562afb",
+    "firstName": "Alexandra",
+    "lastName": "Zakharova",
+    "fullName": "Alexandra Zakharova",
+    "bio": "Alexandra Zakharova is a Senior Partner Solution Architect AI and Apps at Microsoft working closely with partners on AI adoption across the Microsoft Data and AI Platform. She has more than ten years of experience at the intersection of data artificial intelligence and human skills.\r\nShe has delivered over three hundred talks and training sessions worldwide and teaches at Sorbonne Nouvelle University. She is also a published author and frequently speaks about how data and AI professionals can remain relevant creative and irreplaceable in an AI driven world.",
+    "tagLine": "Senior Partner Solution Architect AI and Apps at Microsoft, Author, and University Professor",
+    "profilePicture": "https://cdn.sessionize.com/image/02d4-400o400o1-XLuzwBZzwJCTmteXX5RBAD.jpg",
+    "sessions": [
+      {
+        "id": 1280298,
+        "name": "Le développeur est un alchimiste : ce que l'IA ne pourra jamais transmuter à votre place"
+      },
+      {
+        "id": 1280299,
+        "name": "The Missing Layer of AI: Artificial Emotional Intelligence"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/alexandraoza/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://www.linkedin.com/in/alexandraoza/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/alexandraoza",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "8b288226-e5f2-42db-876d-c81bba6b1498",
+    "firstName": "Alexandre",
+    "lastName": "Nédélec",
+    "fullName": "Alexandre Nédélec",
+    "bio": "Développeur chez Avanade Bordeaux, je suis passionné par la technique. Même si le .NET et Azure sont mes technologies de prédilection, je m’intéresse un peu à tout, de l'écosystème Vue.js aux sujets DevOps. Je suis Microsoft MVP Azure, Puluminary, et co-organisateur de la communauté Microsoft Tech Group Bordeaux. J’aime apprendre de nouvelles technos et pratiques que je partage régulièrement sur mon blog ou les réseaux.",
+    "tagLine": "Développeur @ Avanade",
+    "profilePicture": "https://cdn.sessionize.com/image/8f98-400o400o1-GMFhxjV9K5r9u8YYAdNDkS.jpg",
+    "sessions": [
+      {
+        "id": 1281521,
+        "name": "On a troqué nos IDE pour des ADE, qu'est ce que ça change pour nous les devs ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/TechWatching",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/alexandre-n%C3%A9d%C3%A9lec-24565549/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://www.techwatching.dev/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.avanade.com/",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Bluesky",
+        "url": "https://bsky.app/profile/techwatching.bsky.social",
+        "linkType": "Other"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/alexandre-nedelec",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Avanade",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "d779513e-034c-4279-be7b-1f224071cae4",
+    "firstName": "Alexis",
+    "lastName": "Conia",
+    "fullName": "Alexis Conia",
+    "bio": "I’m a software developer and entrepreneur. I consider myself a technology enthusiast: I love to discover and learn about new technologies. I buy more books and devices than I have time to use.\r\n\r\nI started my career as an IT guy on Microsoft UC technologies (OCS, Lync and Exchange). I switched to development some years after. I founded my company four years ago to build software using these technologies.\r\n\r\nI’m really passionate about building real-time applications to help people communicate and collaborate better. I’m always impressed by what we can build around audio and video!\r\n\r\nI’m also a Microsoft MVP. Community is very important to me. The sharing of knowledge and experiences helps me on a daily basis. I’m trying to be involved in the community as much as I can!",
+    "tagLine": "Microsoft Teams App Developer - MVP M365 Apps and Services",
+    "profilePicture": "https://cdn.sessionize.com/image/7241-400o400o1-UB7X6kqySQuEA7ekMusBaQ.png",
+    "sessions": [
+      {
+        "id": 1322993,
+        "name": "De prompt à produit : la transmutation d’un agent Microsoft Copilot en système métier réel"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/alexis_conia",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/alexisconia/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Facebook",
+        "url": "https://www.facebook.com/alexis.conia",
+        "linkType": "Facebook"
+      },
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/alexisconia/",
+        "linkType": "Instagram"
+      },
+      {
+        "title": "Blog",
+        "url": "https://www.alexisconia.com",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.conexiiv.com",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/alexis-conia",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Conexiiv",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "fc2c4da3-2bb0-48e9-a94d-e3b5f3b79acd",
+    "firstName": "Arthur",
+    "lastName": "Decugniere",
+    "fullName": "Arthur Decugniere",
+    "bio": null,
+    "tagLine": "Freelance Senior IT & AI Project Manager",
+    "profilePicture": "https://cdn.sessionize.com/image/25d7-400o400o1-B3ZAyE54sKbp3R5b74yqx.jpg",
+    "sessions": [
+      {
+        "id": 1398022,
+        "name": "Créer une app sans coder: cas d'usage et démonstration de Lovable"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Superfastcoders",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "a3ea377d-55c7-4b87-aa69-46b4e5f0baab",
+    "firstName": "Arthur",
+    "lastName": "Decugniere",
+    "fullName": "Arthur Decugniere",
+    "bio": "As founder of SuperFast Coders, he helps Belgian SMEs adopt AI in a structured way and ship business applications fast through vibe coding. ",
+    "tagLine": "Freelance Senior IT & AI Project Manager",
+    "profilePicture": "https://cdn.sessionize.com/image/1aac-400o400o1-Ec7ko7zmufeQmCjDWtorbC.png",
+    "sessions": [
+      {
+        "id": 1397131,
+        "name": "Panel IAKA | Vibe Coding: quelles bonnes pratiques pour 2027 ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/adecugniere/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://superfastcoders.be/",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "LinkedIn Company page",
+        "url": "https://www.linkedin.com/company/superfastcoders",
+        "linkType": "Other"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Superfastcoders",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "4f60efd5-4257-461e-9085-019b8029e24c",
+    "firstName": "Asmae",
+    "lastName": "Yadaoui",
+    "fullName": "Asmae Yadaoui",
+    "bio": "Solution engineer specialized in developer productivity",
+    "tagLine": "Solution Engineer @Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/bf98-400o400o1-PDhrhrnoE9xzQ6xWCWiAFx.jpg",
+    "sessions": [
+      {
+        "id": 1403264,
+        "name": "Github Copilot Fusion : moins de tokens, plus de résultats"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "e7fcc9aa-e384-44be-b5c4-564fa5a81892",
+    "firstName": "Asmae",
+    "lastName": "Yadaoui",
+    "fullName": "Asmae Yadaoui",
+    "bio": "Hi, I'm Asmae, solution engineer specialized in Github technologies at Microsoft. I help companies adopt AI-powered development with GitHub and GitHub Copilot. I love turning buzzwords into real-world solutions, running workshops, and showing that AI is most useful when humans stay in the driver's seat. Bonus skill: I can talk about GitHub Copilot for hours if nobody stops me. ",
+    "tagLine": "Solution Engineer Dev Productivity @Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/f213-400o400o1-E8ZCtKgxJFxZ3JPfbVi5Tf.jpg",
+    "sessions": [
+      {
+        "id": 1279876,
+        "name": "Le kit de survie du dev en 2027 - GitHub Copilot sous stéroïdes"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/asmae-yadaoui/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "b1d0a206-55f8-4a14-87fb-a0e8d97c0323",
+    "firstName": "Benjamin",
+    "lastName": "Talmard",
+    "fullName": "Benjamin Talmard",
+    "bio": "Après une quinzaine d'années chez Microsoft France pour accompagner les développeurs, startups et éditeurs de logiciels français, je mets aujourd'hui mon expérience technique et produit à disposition d'éditeurs de logiciels et startups B2B souhaitant adopter les plateformes Cloud de Microsoft dont particulièrement Microsoft Teams, Microsoft Copilot et la Microsoft Commercial Marketplace.",
+    "tagLine": "Microsoft Cloud Platforms Consultant",
+    "profilePicture": "https://cdn.sessionize.com/image/8165-400o400o1-WkWcYz7Tyak3z53e8NC9ky.jpg",
+    "sessions": [
+      {
+        "id": 1322993,
+        "name": "De prompt à produit : la transmutation d’un agent Microsoft Copilot en système métier réel"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/benjiiim",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/benjamintalmard/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/benjamintalmard",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Consultant",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "1811ff33-f3cf-411f-a781-2df19fc4c233",
+    "firstName": "Boubacar",
+    "lastName": "Barry",
+    "fullName": "Boubacar Barry",
+    "bio": "Boubacar “Bouba” Barry is a technology entrepreneur, software architect, and software engineering consultant based in Brussels. With experience designing and delivering scalable software platforms, cloud infrastructure, and enterprise systems, he helps organizations build reliable products and engineering teams. He also teaches software engineering and enjoys sharing practical insights on architecture, product development, entrepreneurship, and the evolving role of AI in modern software.",
+    "tagLine": "Building Software that survives the Hype",
+    "profilePicture": "https://cdn.sessionize.com/image/4d24-400o400o1-6dGGsXEqtRoxvjQr6pEpN.jpg",
+    "sessions": [
+      {
+        "id": 1306755,
+        "name": "Server-Driven UI : un contrat, une infinité de clients."
+      },
+      {
+        "id": 1308179,
+        "name": "Inertia.js, la pierre philosophale du monolithe moderne ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/b_b4rry",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/%F0%9F%8D%80-boubacar-siddighi-514b7890/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Styrva Group",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "a0ca73d4-75b7-48d6-b040-741231a77c3a",
+    "firstName": "Brecht",
+    "lastName": "De Ruyte",
+    "fullName": "Brecht De Ruyte",
+    "bio": "Brecht De Ruyte is a self-taught front-end developer located in Belgium with a passion for UX and Design. During the day you can find him working at iO, a full service agency. Besides that, he is also a Google Developer Expert, Smashing Magazine writer and blog owner of utilitybend.com. He also participates in the W3C communities: Open UI, CSS-next, and WHATNOT",
+    "tagLine": "DevRel at iO, Google Dev Expert, Writer",
+    "profilePicture": "https://cdn.sessionize.com/image/91dd-400o400o1-hE5MgJQDCzPTAb7qK8T67S.jpg",
+    "sessions": [
+      {
+        "id": 1269334,
+        "name": "CSS State Machine"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/utilitybend",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/utilitybend/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://utilitybend.com/blog",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.iodigital.com",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/brecht-de-ruyte",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "iO",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "a5b9ca0d-aa38-42b9-8d8a-b3d03007c662",
+    "firstName": "Carlos",
+    "lastName": "da Silva",
+    "fullName": "Carlos da Silva",
+    "bio": "Carlos was born in Portugal and moved to Belgium at the age of ten. Initially pursuing an electrical engineering degree, he discovered a passion for software development and made the pivotal decision to leave electrical engineering behind to study programming.\r\n\r\nHe began his career as a software engineer in the consulting world, gaining exposure to a wide range of industries, technologies, and business challenges. This experience laid the foundation for a successful career in technology, including a significant chapter at Ingenico and later Worldline, where he spent many years helping shape solutions in the eCommerce and payments space.\r\n\r\nToday, Carlos is Head of Product Delivery at itsme®, Belgium's leading digital identity platform. Leading multidisciplinary teams across product and technology, he combines his engineering background with a passion for building organizations, delivering impactful products, and helping people and teams grow.",
+    "tagLine": "itsme - Head of Product Delivery",
+    "profilePicture": "https://cdn.sessionize.com/image/6407-400o400o1-LBxH86CZFVWHwYxkboJMyT.jpg",
+    "sessions": [
+      {
+        "id": 1308809,
+        "name": "The Alchemy of Leadership: A Software Engineer's Journey to Leadership"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/carlosfilipedasilvaoliveira/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "itsme",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "00c76e43-e435-4ee5-997a-7f20ec10442b",
+    "firstName": "Christophe",
+    "lastName": "Camerlynck",
+    "fullName": "Christophe Camerlynck",
+    "bio": null,
+    "tagLine": "Co-founder & Managing Director chez AgiNtech et OpSee",
+    "profilePicture": "https://cdn.sessionize.com/image/8417-400o400o1-LLJdY2mkhc9DcR5ZNXj1n5.jpg",
+    "sessions": [
+      {
+        "id": 1397131,
+        "name": "Panel IAKA | Vibe Coding: quelles bonnes pratiques pour 2027 ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "OpSee",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "6bd79ef2-920e-47b2-97bd-2854d7769adc",
+    "firstName": "Christophe",
+    "lastName": "Gigax",
+    "fullName": "Christophe Gigax",
+    "bio": "Passionate about computers for several years now, I decided to do more than just a hobby: my job. After a 5-year course at the Exia.cesi in Strasbourg allowing me to access a diploma in Information Systems Manager, I am now a Cloud Solution Architect within Hager Group, industrial specialist in electrical protection for individuals and homes.\r\n\r\nThis privileged framework allows me to apply my knowledge of analysis, design and development in Microsoft technologies for which I have a great preference. The web and mobility are topics that I particularly like (ASP.NET, AngularJS, Azure, Web API, Universal Windows App, Windows Phone ...), but I also strive to stay in touch with new technologies (IoT , Xamarin, Cordova, virtual reality / augmented ...) and constantly upgrade myself regarding the latest development techniques.",
+    "tagLine": "Solution Engineer",
+    "profilePicture": "https://cdn.sessionize.com/image/079d-400o400o1-Vx7K98haoGqR4cVoRkk3xx.jpg",
+    "sessions": [
+      {
+        "id": 1192827,
+        "name": "The Alchemy of Aspire: .NET, Python & JavaScript Walk into the Cloud"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/ChristopheGigax",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/christophegigax/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://christophe.gigax.fr/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://christophe.gigax.fr/",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/christophe-gigax",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "10cc1b84-8fe3-47a9-8234-d38d673f9fcc",
+    "firstName": "Christophe",
+    "lastName": "Montoisy",
+    "fullName": "Christophe Montoisy",
+    "bio": "12 ans de RD dans l'agro-industrie et le pharma\r\n13 ans à la direction d'un bureau d'étude en développement de produits (électronique et informatique) \r\nInitiateur Réseau IA, salon IAKA\r\n5 ans Directeur innovation et créativité chez MecaTech\r\n",
+    "tagLine": "Dir Innovation",
+    "profilePicture": "https://cdn.sessionize.com/image/cc7a-400o400o1-nNpJKBAUsF8QfCV7iY2wVs.jpg",
+    "sessions": [
+      {
+        "id": 1397131,
+        "name": "Panel IAKA | Vibe Coding: quelles bonnes pratiques pour 2027 ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/christophe-montoisy/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Mecatech",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "62706aaf-aadc-4538-9f39-70f5afb4cf0b",
+    "firstName": "Christophe",
+    "lastName": "Nasarre",
+    "fullName": "Christophe Nasarre",
+    "bio": "In addition to developing and shipping software on Microsoft stacks for 30+ years, Christophe has been working as a Technical Reviewer for MSPress, Addison-Wesley and other publishing companies since 1996 on books such as \"CLR via C#\" and the last editions of Windows Internals. He has also wrote the second edition of Pro .NET Memory Management with Konrad Kokosa and Kevin Gosse.\r\n\r\nHe is providing tools and insights on .NET/Windows development and troubleshooting via https://chrisnas.github.io/. \r\nLook for his open source projects on https://github.com/chrisnas/\r\n\r\nChristophe also presented technical sessions on stage both internally at Microsoft or for ISVs and customers at public event such as Microsoft TechDays, NDC Oslo, DotNext, .NET Dev Days, Azure Dev Summit or Techorama.",
+    "tagLine": "Senior Software Engineer @ Datadog (Microsoft MVP Developer Technologies)",
+    "profilePicture": "https://cdn.sessionize.com/image/6027-400o400o1-BLBZVFsHbJKdqEo5zm7QTw.jpg",
+    "sessions": [
+      {
+        "id": 1331185,
+        "name": "Au cœur des agents IA: construisez un espion pour GitHub Copilot, Cursor et Claude"
+      },
+      {
+        "id": 1379684,
+        "name": "D'un CLI à un serveur MCP en C#"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/chnasarre",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/christophe-nasarre-11517a/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Facebook",
+        "url": "https://www.facebook.com/le.christophe.nasarre/",
+        "linkType": "Facebook"
+      },
+      {
+        "title": "Blog",
+        "url": "https://chnasarre.medium.com/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.datadoghq.com/",
+        "linkType": "Company_Website"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Datadog",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "857a13ec-38d8-41b9-b071-4a70ac551213",
+    "firstName": "Christophe",
+    "lastName": "Troessaert",
+    "fullName": "Christophe Troessaert",
+    "bio": "Christophe Troessaert est consultant IT indépendant et fondateur de Sparkx IT, spécialisé en architecture Azure, gestion des identités et sécurité cloud.\r\n\r\nQuinze ans de terrain, dont quatre chez Microsoft comme Premier Field Engineer. Dans la défense, il intervient pour l'OTAN depuis dix ans — quartier général, DIANA, NAEW, CSO, SHAPE. Dans le pharmaceutique, pour UCB. Et aujourd'hui pour ORES, gestionnaire de réseau d'énergie, sur les volets IAM et sécurité cloud. Depuis 2025, il est sous-officier de réserve à la Défense belge, comme Azure Solution Architect.",
+    "tagLine": "Architecte Azure & sécurité cloud — Sparkx IT | Sous-officier de réserve, Azure Solution Architect à la Défense belge",
+    "profilePicture": "https://cdn.sessionize.com/image/a0ea-400o400o1-Qfrqns3kzym8NsNNmF361K.jpg",
+    "sessions": [
+      {
+        "id": 1335142,
+        "name": "60 minutes chrono : on ship une app IA à trois - et le public sabote"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ctroessaert/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/christophe-troessaert",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Sparkx IT",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "9763f193-8d05-4fe9-9f81-be6b97c4a3a0",
+    "firstName": "Claudio",
+    "lastName": "Argento",
+    "fullName": "Claudio Argento",
+    "bio": "Claudio Argento est expert-comptable certifié ITAA et ingénieur de gestion (HEC-ULiège). Après une dizaine d'années comme directeur financier, il cofonde LaFirme.finance, cabinet d'expertise comptable, spécialiste Odoo.",
+    "tagLine": "Associé, Business Partner",
+    "profilePicture": "https://cdn.sessionize.com/image/a5cd-400o400o1-Vh6WZ8SaCJWmCZgN8sUjh.jpg",
+    "sessions": [
+      {
+        "id": 1397131,
+        "name": "Panel IAKA | Vibe Coding: quelles bonnes pratiques pour 2027 ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "LaFirme.Finance",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "75bac9bc-d845-4125-97e6-af22222218f9",
+    "firstName": "Clément",
+    "lastName": "Serafin",
+    "fullName": "Clément Serafin",
+    "bio": "I am Clément SERAFIN, Global Solution Architect AI.\r\nSpecialized in tenant 365 migrations during merge & acquisitions, I advised multiple companies on several areas of Microsoft 365:\r\n– Entra ID (Security, IAM)\r\n– Teams (Call center, Teams Premium, Mesh)\r\n– Exchange Online / Hybrid (Migration, Security)\r\n– Copilot 365\r\n– Defender for Office 365\r\n– PowerShell advanced automation (Graph, Xaml Gui)\r\n\r\nNow as part of Microsoft, I help companies to get the best of last AI Solution like Agent 365 or Copilot Cowork.",
+    "tagLine": "Global Solution Architect AI",
+    "profilePicture": "https://cdn.sessionize.com/image/db37-400o400o1-hZWQX3yT3hDZheynB4uxAN.jpg",
+    "sessions": [
+      {
+        "id": 1320655,
+        "name": "Speed Agent Building : Scout + Copilot NLA"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/cl%C3%A9ment-serafin-97aa6968/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://msblog.fr/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://msblog.fr/",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/clement-serafin",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "0e1a5984-7896-44d0-a3b9-bcfdc0731063",
+    "firstName": "Come",
+    "lastName": "Redon",
+    "fullName": "Come Redon",
+    "bio": "Multiple years in Telco world from carriers to equipment providers, always focusing on enabling platforms teams and developers to enhance their collaborations. ",
+    "tagLine": "Sr Solution Engineer dev at Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/83b2-400o400o1-w4tBcW2PaGUgb9MtL7QW3f.jpg",
+    "sessions": [
+      {
+        "id": 1296025,
+        "name": "GitHub: The Agent-Native Engineering Platform"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/come-redon-03a06b22/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "110297b5-ec31-461e-a538-92beeeeff6ae",
+    "firstName": "Damien",
+    "lastName": "Cavaillès",
+    "fullName": "Damien Cavaillès",
+    "bio": "Damien Cavaillès est auteur, journaliste indépendant et créateur du podcast **Charbon & Wafer**. Il a fondé et dirigé **WeLoveDevs**, un média et une plateforme d’emploi pour les développeurs qui a dépassé les **100 000 inscrits**. Pendant près de dix ans, il y a observé les transformations du marché de l’emploi tech et donné la parole à celles et ceux qui construisent le logiciel. Cette double expérience d’entrepreneur et d’intervieweur nourrit aujourd’hui son travail avec Saleté Sincère : comprendre comment l’IA transforme les métiers, les équipes et la répartition des gains de productivité.",
+    "tagLine": "Auteur et journaliste",
+    "profilePicture": "https://cdn.sessionize.com/image/f7e1-400o400o1-NoD6Z2bfmHW7CbERftYTxT.jpg",
+    "sessions": [
+      {
+        "id": 1387276,
+        "name": "Le code accélère. La suite reste à construire."
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/damiencavailles/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Saleté Sincère",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "4490c811-c3d2-4022-96dc-d5e51959ec20",
+    "firstName": "David",
+    "lastName": "Rousset",
+    "fullName": "David Rousset",
+    "bio": "David Rousset is a Principal Program Manager at Microsoft, focused on AI engineering and developer experience. Inside the CoreAI - Developer division, he works on building next-gen agentic tooling like the Foundry Toolkit and MCP. His  work combines OSS, GenAI, and production-grade workflows. He’s also the co-author of Babylon.js, a WebGL 3D engine used by several Microsoft applications in Office as well as various external partners such as Adobe. As a former evangelist, he’s used to public in various conferences, mainly about web development but also about quantum computing as he's passionate about it. He’s based in Paris, France which will explain is weird but lovely accent.",
+    "tagLine": "Principal Program Manager at Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/4a97-400o400o1-UCpA2KL1NnBUYRuQDG598c.jpg",
+    "sessions": [
+      {
+        "id": 1282979,
+        "name": "AIstrophysics : propulser les LLM en orbite"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/davrous",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/davrous/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://www.davrous.com",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.microsoft.com",
+        "linkType": "Company_Website"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "58b7e053-0d87-4bbc-a0c5-fb03e0b34166",
+    "firstName": "Denis",
+    "lastName": "Voituron",
+    "fullName": "Denis Voituron",
+    "bio": "Programmer, Speaker, Teacher & Podcaster \r\n\r\nFor more than 20 years, I have been sharing my passion as a developer through sessions, training or podcasts. Since 2008, I have been the main NET architect for the projects I coordinate for my clients. My work consists in designing IT applications and technically and methodologically monitoring the developers. All our projects are based on Agile SCRUM methodologies. I am SCRUM Master and Microsoft MVP Reconnect.\r\n\r\nFor several years, I have been the founder and co-facilitator of the podcast DevApps.be dedicated to news, developments and architectures of.NET technologies.",
+    "tagLine": "Microsoft - Principal Software Engineer",
+    "profilePicture": "https://cdn.sessionize.com/image/ba8c-400o400o1-3wJG6FzM1i3bVuhmSfV5o3.jpg",
+    "sessions": [
+      {
+        "id": 1325526,
+        "name": "Fluent UI Blazor v5 : les exigences d’un projet Microsoft"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/denisvoituron",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/denisvoituron/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://dvoituron.com",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/denis-voituron",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "aa11f8fa-8012-4add-bbbd-796588b2f9f1",
+    "firstName": "Dilnoza",
+    "lastName": "Shaumarova",
+    "fullName": "Dilnoza Shaumarova",
+    "bio": "Dilnoza Shaumarova is an engineer, entrepreneur and AI transformation leader fascinated by a simple question: as machines become more capable, how do we make humans more capable too?\r\n\r\nAfter six years building her own technology and innovation company, she now if founding and leading Experience More at delaware BeLux, where she explores how organisations can redesign work around collaboration between people and AI.\r\n\r\nHer path has crossed scientific research, engineering, entrepreneurship, innovation, AI implementation and organisational transformation, giving her an unusual perspective on technology: not simply as something we deploy, but as something that changes how people think, decide, learn and create.\r\n\r\nA Belgium’s 40 under 40, she focuses today on human agency, the future of work and creating the emerging operating models of human-AI organisations.",
+    "tagLine": "Founding director experience more @ delaware belux",
+    "profilePicture": "https://cdn.sessionize.com/image/b209-400o400o1-MBBDuVM9sk8288iW5RHWFK.png",
+    "sessions": [
+      {
+        "id": 1398060,
+        "name": "DevDay Summit - Panel for Executives"
+      },
+      {
+        "id": 1379862,
+        "name": "When AI Does the Work, What Happens to the Human?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/dilnoza-shaumarova/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/dilnoza-shaumarova",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "delaware BeLux",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "1e8cc1d2-750e-4d53-91a7-5ff2a834dbde",
+    "firstName": "Fabian",
+    "lastName": "Vilers",
+    "fullName": "Fabian Vilers",
+    "bio": "Développeur indépendant vivant en Belgique, je me qualifie comme un artisan du logiciel car j'aime concevoir des applications qui fonctionnent, qui soient bien conçues, qui répondent au changement, et qui apportent une valeur ajoutée constante, tout en contribuant à la communauté.",
+    "tagLine": "Software Craftsman",
+    "profilePicture": "https://cdn.sessionize.com/image/7020-400o400o1-d2-750e-4d53-91a7-5ff2a834dbde.ba1684b6-8a51-4602-80fe-dd57f475cd68.jpg",
+    "sessions": [
+      {
+        "id": 1267431,
+        "name": "Développer un jeu rétro sur une console imaginaire"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/fvilers",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/fvilers",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/fvilers",
+        "linkType": "Instagram"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.dev-one.com",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/fvilers",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Dev One",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "1d9d8007-2f4d-45f0-8742-931ff781a01f",
+    "firstName": "Fairouz",
+    "lastName": "Elhalmadi",
+    "fullName": "Fairouz Elhalmadi",
+    "bio": "Fairouz Elhalmadi est consultante chez Forecast Consulting, cabinet belge spécialisé en optimisation fiscale et en financement de l'innovation. Titulaire d'un master en droit, elle a commencé sa carrière en fiscalité internationale et en prix de transfert au sein du Big 4 et de grands cabinets internationaux. Elle conseille aujourd'hui des entreprises IT, des ESN et des éditeurs de logiciels sur le régime des droits d'auteur, la dispense de précompte professionnel pour la R&D et la déduction pour revenus d'innovation.",
+    "tagLine": "Forecast Consulting - Tax & Legal Advisor - Innovation & IP",
+    "profilePicture": "https://cdn.sessionize.com/image/90c7-400o400o1-MFqApmGt8oGpxMktTCK4oY.jpg",
+    "sessions": [
+      {
+        "id": 1397161,
+        "name": "Le mécanisme fiscal des droits d'auteur - La réouverture aux programmes d'ordinateur"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Forecast COnsulting",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "1b64de30-f198-4947-a8dd-dd0c3aabf9e2",
+    "firstName": "Federico",
+    "lastName": "Fregosi",
+    "fullName": "Federico Fregosi",
+    "bio": "Chef de file en ingénierie expérimenté avec un fort intérêt pour les systèmes distribués, hautement évolutifs et basés sur le cloud.\r\nA travaillé pendant des années dans des rôles de direction technique, axé sur la gestion de l'infrastructure et le cloud sur les 3 principaux fournisseurs de cloud public. Expérimenté dans le secteur financier, en particulier sur les plateformes de paiement à haute performance et la conformité des systèmes.\r\nIntervenant régulier lors de conférences et de meetup.\r\nFederico est titulaire d'un master en Software Engineering de la City University de Londres",
+    "tagLine": "Staff Software Engineer - SRE at Wise",
+    "profilePicture": "https://cdn.sessionize.com/image/f331-400o400o1-Ebs99uKpmE5k8GCrQ38u8L.jpg",
+    "sessions": [
+      {
+        "id": 1224405,
+        "name": "Protégez votre projet contre les menaces de sécurité de la chaîne d'approvisionnement logicielle"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/federico-fregosi/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://wise.com",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/federico",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Wise",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "fbbc3c82-9776-46ee-9432-193dffefa987",
+    "firstName": "Frederic",
+    "lastName": "Carbonnelle",
+    "fullName": "Frederic Carbonnelle",
+    "bio": "Directeur de l'innovation chez Sparkle.tech, Frédéric Carbonnelle pilote des projets numériques pour des clients aux profils très variés, de la start-up au grand groupe. Son terrain de jeu : comprendre un besoin, le traduire en produit et embarquer les équipes autour de lui.\r\n\r\nAvant Sparkle, il a passé plusieurs années au Microsoft Innovation Center de Mons, au contact de start-ups et d'entreprises en pleine transformation numérique. C'est là qu'il a pris goût à l'innovation et à l'IA.\r\n\r\nIl est aussi le fondateur de Permis-B.be : une casquette d'entrepreneur tech qui lui offre un véritable terrain d'expérimentation pour l'IA, sur un produit qu'il fait vivre au quotidien.\r\n\r\nAujourd'hui, il explore ce que l'IA change au métier de Product Manager : analyser, spécifier, prototyper, puis détourner le prototype pour en faire le véritable outil de communication autour du produit. Une approche qu'il partage à travers ses retours d'expérience.",
+    "tagLine": "Directeur de l'innovation chez Sparkle.tech, fondateur de Permis-B.be",
+    "profilePicture": "https://cdn.sessionize.com/image/9f3a-400o400o1-MTdZCFnuztE5G7ErUVngcA.png",
+    "sessions": [
+      {
+        "id": 1367460,
+        "name": "Vibe coding : l'art de voir au-delà du code"
+      },
+      {
+        "id": 1403582,
+        "name": "Une mémoire pour vos agents : la base de connaissances en Markdown"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Sparkle.tech",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "660199e8-6b76-4bdf-8966-9f338e7b0fbf",
+    "firstName": "Hugues",
+    "lastName": "Mertens",
+    "fullName": "Hugues Mertens",
+    "bio": "Hugues Mertens dirige about IT, un MSP belge qui gère l'IT et la sécurité de PME en Belgique, au Luxembourg et en France, principalement dans des secteurs régulés : finance, santé, juridique et associatif. Il passe d'un rôle à l'autre entre vente, gestion de projet et technique.",
+    "tagLine": "Dirigeant d'about IT, MSP spécialisé en cybersécurité pour PME",
+    "profilePicture": "https://cdn.sessionize.com/image/e48c-400o400o1-L8jwEBk4fnvNWDRPuFh42J.jpg",
+    "sessions": [
+      {
+        "id": 1386610,
+        "name": "Pas de devs, mais un harnais IA en production : retour d'expérience d'un MSP cyber"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/hme-aboutit/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "about IT",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "b645b7c0-1f37-4b07-b5ce-49c12a21bdcf",
+    "firstName": "Jean-Dominique",
+    "lastName": "Quinet",
+    "fullName": "Jean-Dominique Quinet",
+    "bio": "Je suis ingénieur civil physicien et professionnel de l’IT depuis plus de 25 ans. Passionné par l’innovation, je me suis spécialisé ces dix dernières années dans l’intelligence artificielle, de la conception de solutions à leur mise en œuvre concrète au sein des organisations. Architecte, consultant et vulgarisateur, j'accompagne entreprises et services publics dans l’identification de cas d’usage pertinents et l’adoption pragmatique, maîtrisée et responsable de l’IA.",
+    "tagLine": "Innovation Manager @ 5th Floor",
+    "profilePicture": "https://cdn.sessionize.com/image/6951-400o400o1-XgVGgMd6f1mAtWcztB7gUG.png",
+    "sessions": [
+      {
+        "id": 1309259,
+        "name": "IA responsable : les 5 décisions à prendre avant qu’il ne soit trop tard"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jean-dominique-quinet-800a00/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "5th Floor",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "b9fd66e6-cac1-4f90-add2-f49fad179fa9",
+    "firstName": "Jean-François",
+    "lastName": "Le Foll",
+    "fullName": "Jean-François Le Foll",
+    "bio": null,
+    "tagLine": "Managing Partner",
+    "profilePicture": "https://cdn.sessionize.com/image/66c3-400o400o1-a4DVHaZZJSrvzW8AuUugeL.png",
+    "sessions": [
+      {
+        "id": 1398060,
+        "name": "DevDay Summit - Panel for Executives"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Forecast Consulting",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "e95fb4f0-d5f1-48a0-bb07-e0b9aa5bc820",
+    "firstName": "Jérôme",
+    "lastName": "Derboven",
+    "fullName": "Jérôme Derboven",
+    "bio": "Jérôme Derboven évolue dans le développement logiciel depuis plus de 16 ans. Il débute sa carrière en tant que développeur Java avant de se tourner progressivement vers le Web, en découvrant ses joies avec jQuery, puis Angular et enfin React. Un parcours qui l’a amené à travailler sur des problématiques toujours plus complexes, aussi bien côté back-end que front-end. Passionné par les nouvelles technologies, il aime expérimenter, comprendre et partager autour des évolutions de son métier. Et lorsqu’il quitte son clavier, c’est souvent pour enfiler ses baskets et faire un peu de sport.",
+    "tagLine": "Senior Fullstack Developer",
+    "profilePicture": "https://cdn.sessionize.com/image/9e89-400o400o1-RDSB8FVhBzXL8g1GPEorPp.png",
+    "sessions": [
+      {
+        "id": 1306755,
+        "name": "Server-Driven UI : un contrat, une infinité de clients."
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jeromederboven/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "DVTech",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "7e1b3f0b-ff3e-4401-8cfd-3d35d008aff9",
+    "firstName": "Jonathan",
+    "lastName": "Barette",
+    "fullName": "Jonathan Barette",
+    "bio": "Architecte avec plus de 15 ans d'expérience dans la conception de solutions web et mobiles à grande échelle. Jonathan dirige aujourd'hui la stratégie digitale au niveau architecture pour un grand groupe, où il pilote la modernisation de l'écosystème applicatif et l'alignement technique entre équipes produit, data et infrastructure.\r\n\r\nPassé par le conseil et l'architecture d'entreprise, il a notamment mené des projets de replatforming pour des enseignes internationales. Certifié en architecture logicielle, il s'intéresse particulièrement aux architectures découplées, aux stratégies de plateforme multi-clients et à la gouvernance technique à l'échelle d'une organisation.\r\n\r\nBasé à Bruxelles, il partage son temps entre la direction technique de projets de grande envergure et le mentorat d'équipes d'architectes et de développeurs.",
+    "tagLine": "Solution Architect",
+    "profilePicture": "https://cdn.sessionize.com/image/8558-400o400o1-sUWDNuzpb8kZtR8wqSH5wG.png",
+    "sessions": [
+      {
+        "id": 1323016,
+        "name": "Mapper moins, référencer plus : l'alchimie des données partagées"
+      },
+      {
+        "id": 1306755,
+        "name": "Server-Driven UI : un contrat, une infinité de clients."
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jonathanbarette",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Rossel",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "d6cbc1e9-91dc-4fff-996c-5167be061a0a",
+    "firstName": "Julien",
+    "lastName": "Huang",
+    "fullName": "Julien Huang",
+    "bio": "Julien is a Software Engineer at Chromatic and a core member of the Storybook team. He's also part of the Nuxt core team, contributing to the Nuxt and Vue ecosystems in his spare time. \r\n\r\nAway from the keyboard, you'll find him gaming, powerlifting, cooking, or playing music.",
+    "tagLine": "Software engineer at Chromatic - Storybook Core Team and Nuxt Core team",
+    "profilePicture": "https://cdn.sessionize.com/image/e453-400o400o1-Vwe5ERFZS8u2baaJR3cVGZ.jpg",
+    "sessions": [
+      {
+        "id": 1290205,
+        "name": "Storybook 11: splitting the inner and outer loop"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/JulienHuang_dev",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/julien-huang/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/julien-huang",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Chromatic",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "526d716b-dfba-49ba-88c5-104805dad1c9",
+    "firstName": "Kevin",
+    "lastName": "Trelohan",
+    "fullName": "Kevin Trelohan",
+    "bio": "Since 2007, I have been working on Microsoft collaborative solutions and I became passionate about SharePoint, then Teams. I support my clients in the deployment of Microsoft 365, including those who are on Lotus Notes and want to switch to Microsoft.",
+    "tagLine": "Modernize, Consultant Freelance SharePoint and Office 365",
+    "profilePicture": "https://cdn.sessionize.com/image/09ae-400o400o1-wFSp1RSjg5juAveQbhP4tw.jpg",
+    "sessions": [
+      {
+        "id": 1215845,
+        "name": "Absurdito : et si apprendre passait par un agent qui vous ment ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/ktrelohan",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/kevintrelohan/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/ktrelohan/",
+        "linkType": "Instagram"
+      },
+      {
+        "title": "Blog",
+        "url": "https://www.linkedin.com/in/kevintrelohan/recent-activity/posts/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.modernize.fr",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/kevintrelohan",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Modernize",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "f65ba841-c138-4124-bed5-fdb778ddc7aa",
+    "firstName": "Kilian",
+    "lastName": "Valkhof",
+    "fullName": "Kilian Valkhof",
+    "bio": "Kilian is a front-end developer with over 20 years of experience that switched from building websites to building apps to build websites with. He is interested in modern web development, desktop app development and new technologies, and regularly speaks about topics like responsive websites, accessibility, design systems and Electron. Kilian is a frequent open source contributor.",
+    "tagLine": "Founder at Polypane browser for developers",
+    "profilePicture": "https://cdn.sessionize.com/image/ed2f-400o400o1-4RQbMrsuFRyivDvf1biptR.jpg",
+    "sessions": [
+      {
+        "id": 1298455,
+        "name": "Stop using JavaScript for that: moving features from JS to CSS and HTML"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/kilianvalkhof",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://linkedin.com/in/kilianvalkhof",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://kilianvalkhof.com",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://polypane.app",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "BlueSky",
+        "url": "https://bsky.app/profile/kilianvalkhof.com",
+        "linkType": "Other"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/kilian-valkhof",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Polypane",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "a4ef7f45-2b37-43b8-afef-ed3816f8cab8",
+    "firstName": "Kurt",
+    "lastName": "Callewaert",
+    "fullName": "Kurt Callewaert",
+    "bio": null,
+    "tagLine": "CEO - Wallonie / Luxembourg",
+    "profilePicture": "https://cdn.sessionize.com/image/1b08-400o400o1-XMij5nkvHKSABD4uyoGcCZ.png",
+    "sessions": [
+      {
+        "id": 1398060,
+        "name": "DevDay Summit - Panel for Executives"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Capyx",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "c5cf0a05-6ba1-4239-bfd9-7f9bacfda8ac",
+    "firstName": "Loïc",
+    "lastName": "Magnette",
+    "fullName": "Loïc Magnette",
+    "bio": "Loïc Magnette is a seasoned software developer with a strong background in consulting. Currently a senior developer at Oniryx, he specializes in Java and Angular, delivering innovative solutions and sharing his knowledge as a speaker. As a co-organizer of the Belgian Java User Group (BeJUG), he fosters connections within the developer community. Outside of tech, Loïc’s passion for wildlife inspires his work and creativity.",
+    "tagLine": "Senior Developer @ Oniryx",
+    "profilePicture": "https://cdn.sessionize.com/image/af34-400o400o1-sFPzunzPa6UU5vFzuBiKdM.jpg",
+    "sessions": [
+      {
+        "id": 1274398,
+        "name": "Angular sans Zone : quand le futur devient la valeur par défaut"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/LoMagnette",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/lomagnette/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://lomagnette.github.io",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://oniryx.be",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "🦋 Bluesky",
+        "url": "https://bsky.app/profile/lomagnette.bsky.social",
+        "linkType": "Other"
+      },
+      {
+        "title": "Github",
+        "url": "https://github.com/LoMagnette",
+        "linkType": "Other"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/loic-magnette",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Oniryx",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "236d68a0-0fc3-478c-b1ed-8577dca0ed46",
+    "firstName": "Manuel",
+    "lastName": "Doncel Martos",
+    "fullName": "Manuel Doncel Martos",
+    "bio": "I am a Technical Lead with experience in building distributed systems. I have commercial experience in Java and Go but I'm passionate about learning new programming languages, which is why you'll also find me exploring other languages like Python and Rust. I enjoy tackling challenges, experimenting with different tech stacks, and growing as a developer.\r\n\r\nI always look how to improve the code quality, and for that I created several linters that I use in many of my projects.",
+    "tagLine": "Trying to make software that people use",
+    "profilePicture": "https://cdn.sessionize.com/image/d2a0-400o400o1-fBNtHqR7APWdF44seHtCN8.jpg",
+    "sessions": [
+      {
+        "id": 1305948,
+        "name": "Create Your First Linter in Rust"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/manueldoncel",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/manueldoncelmartos/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://manuelarte.github.io/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.ing.nl/",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "GitHub",
+        "url": "https://github.com/manuelarte",
+        "linkType": "Other"
+      },
+      {
+        "title": "dev.to",
+        "url": "https://dev.to/manuelarte",
+        "linkType": "Other"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/manuelarte",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "ING",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "4a08fb77-564d-4974-88e8-728f71435bcf",
+    "firstName": "Mario",
+    "lastName": "Acebes",
+    "fullName": "Mario Acebes",
+    "bio": "Mario Acebes est expert en cybersécurité depuis plus de 15 ans, dont 12 ans de consulting auprès de grands groupes européens. Lead Cyber Defense au sein d'entités critiques NIS2, il combine défense proactive et réactive : de la mise en place de SIEM & SOC à l'optimisation des détections et à la réponse à incident. Fondateur de MACC, cabinet de conseil en cybersécurité basé à Bruxelles, il se concentre aujourd'hui sur l'AI Security : sécuriser les systèmes d'IA et utiliser l'IA pour renforcer la défense des organisations.",
+    "tagLine": "Lead Cyber Defense & AI Security | Fondateur de MACC",
+    "profilePicture": "https://cdn.sessionize.com/image/be33-400o400o1-a1QELFFMghvoeJQpFhBzWJ.jpg",
+    "sessions": [
+      {
+        "id": 1335142,
+        "name": "60 minutes chrono : on ship une app IA à trois - et le public sabote"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/macebes/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/mario-acebes",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "MACC",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "474f6b4d-ec30-42c3-9b33-b05e63c0a54d",
+    "firstName": "Martin ",
+    "lastName": "Lisen",
+    "fullName": "Martin Lisen",
+    "bio": "Consultant, builder et formateur en intelligence artificielle, Martin Lisen explore les technologies qui transforment nos façons de travailler, de créer et de développer des produits.\r\n\r\nIssu du monde du design et de la création visuelle, il utilise aujourd'hui l'IA pour aller bien au-delà de son métier initial, notamment dans le développement d'applications, la création d'agents et l'automatisation de processus.\r\n\r\nSon approche repose sur l'expérimentation : tester les outils, comprendre leurs limites, identifier ce qui fonctionne réellement et transformer ces découvertes en méthodes et solutions concrètes, reproductibles et accessibles aux entreprises.\r\n\r\nFormateur indépendant, il accompagne différents publics dans leur appropriation de ces technologies. Il est notamment partenaire de LinkedIn Learning, de ROD Formation à Mons et intervient à l’école Rubika Design, à Valenciennes. Il collabore également, de façon plus ponctuelle, avec GalaxyIA et CaptainAI. À travers sa newsletter et son podcast *Strates Digitales*, il partage ses expérimentations, ses retours d’expérience et ses analyses.\r\n\r\nSon ambition : permettre à chacun de s'approprier les nouvelles technologies pour dépasser les limites de son métier, gagner en autonomie et concrétiser ses idées.",
+    "tagLine": "Formateur & consultant IA | Strates Digitales : Des usages IA aux actifs stratégiques de l’entreprise",
+    "profilePicture": "https://cdn.sessionize.com/image/044f-400o400o1-sxd8tYYTab5awRRTJQ6tPK.jpg",
+    "sessions": [
+      {
+        "id": 1367488,
+        "name": "Échapper aux interfaces génériques : donner une identité à vos produits avec l'IA"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/nftmooods",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/martinlisen/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/martin-lisen",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Strates Digitales",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "d5057208-2beb-4d2c-b1d9-5c95a45f04ff",
+    "firstName": "Massimo",
+    "lastName": "Crippa",
+    "fullName": "Massimo Crippa",
+    "bio": "Massimo Crippa is a cloud enthusiast with 20+ years of experience shaping enterprise solutions on Microsoft technologies, with a tech-intensive mindset and a strong passion for exploring emerging technologies.\r\n\r\nHe began his career in the Italian ICT sector as a web developer before moving into messaging and cloud projects. Since 2011, he has lived and worked across Belgium and France, and today he is a Lead Architect at Codit.\r\nMassimo’s expertise spans the full cloud journey: from defining strategy and demonstrating the value of Azure PaaS, AI, and container-based solutions to delivering hands-on implementations with customers.\r\n\r\nOutside of work, he’s a proud dad of two, passionate about motorbikes, and always eager to explore the latest in cloud technology.",
+    "tagLine": "Lead Architect @ Codit | Azure Cloud-Native MVP",
+    "profilePicture": "https://cdn.sessionize.com/image/eb74-400o400o1-JWSqx7CmZtJWCkuifGmiqD.png",
+    "sessions": [
+      {
+        "id": 1287975,
+        "name": "Healthy apps, happy users: smarter monitoring with Azure Health Models"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/mas_que_crippa",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/massimocrippa/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://massimocrippa.com/blog",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://codit.eu/",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Company Blog",
+        "url": "https://codit.eu/blog",
+        "linkType": "Other"
+      },
+      {
+        "title": "APIM Hotrod",
+        "url": "https://youtube.com/@apIMHotrod",
+        "linkType": "Other"
+      },
+      {
+        "title": "Community",
+        "url": "https://apimhotrod.cloud",
+        "linkType": "Other"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/massimo-crippa",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Codit",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "33745a15-493c-4a0f-9702-b86029b25adb",
+    "firstName": "Melanie",
+    "lastName": "Guittet",
+    "fullName": "Melanie Guittet",
+    "bio": "Melanie is a Technical Program Manager at Microsoft. She leads complex AI co-engineering engagements in Microsoft Frontier Company (FDE), bringing customers and engineers together to turn challenging ideas into real-world solutions with measurable business impact. After studying astrophysics, you can call her Doctor, she found herself happily lost in the world of software development and project management. Curious by nature and always eager to learn.",
+    "tagLine": "Technical Program Manager, Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/bc73-400o400o1-7cL2HBUbj7v7kDYHw3yUMS.jpg",
+    "sessions": [
+      {
+        "id": 1282979,
+        "name": "AIstrophysics : propulser les LLM en orbite"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/melanie-guittet/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "489b1a64-23f3-4c56-b528-86e5e68e6657",
+    "firstName": "Mitsuru",
+    "lastName": "Furuta",
+    "fullName": "Mitsuru Furuta",
+    "bio": "Expert .NET et ancien Technical Evangelist chez Microsoft France, Mitsuru Furuta a été entrepreneur, CTO et directeur de recherche. Il intègre aujourd’hui les LLM, le RAG et les agents IA aux applications métier. Conférencier passionné, il privilégie les démonstrations concrètes pour éclairer le fonctionnement, les apports et les limites de ces technologies.",
+    "tagLine": "Freelancer",
+    "profilePicture": "https://cdn.sessionize.com/image/1363-400o400o1-HS9xKJQfa8r64i3fVrJXet.jpg",
+    "sessions": [
+      {
+        "id": 1303736,
+        "name": "AI engineering: A world of Prompts"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/mitsufu",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mitsurufuruta/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://mitsufu.wordpress.com/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/mitsuru-furuta",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Freelancer",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "7ce67ac1-ab83-4f8d-a213-d404e2b64f3b",
+    "firstName": "Nathan",
+    "lastName": "Puozzo",
+    "fullName": "Nathan Puozzo",
+    "bio": "Je suis chargé de projet au CLICK, où j'accompagne des porteurs de projets sur le prototypage digital. Je travaille sur la réalité virtuelle depuis 2018. Après avoir créé MetaMorphos VR, une appli de biologie utilisée à l'UMons, J'ai fondé Addmire : des expériences immersives qui rendent la science manipulable, pour les écoles, les musées et les parcs scientifiques. ",
+    "tagLine": "XR developer",
+    "profilePicture": "https://cdn.sessionize.com/image/c19d-400o400o1-GaKFicuxEQLdapoYPWKvRM.png",
+    "sessions": [
+      {
+        "id": 1397934,
+        "name": "De la salle de classe au musée : rendre la science manipulable en VR"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Addmire / UMONS",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "b6efd4b5-0a4b-4597-bc3c-ecbd6297e136",
+    "firstName": "Nicolas",
+    "lastName": "Robert",
+    "fullName": "Nicolas Robert",
+    "bio": "Tombé dans l'écosystème Microsoft lors de mes premières expériences professionnelles (avec Windows Mobile à l'époque - c'est pour vous dire), j'ai ensuite pris le virage du Cloud et de l'IA avec mes premiers projets autour du Bot Framework. Aujourd'hui, je travaille principalement sur des projets sur Azure et des thématiques IA. Mes DM sur twitter ou LinkedIn sont ouverts pour discuter solutions !",
+    "tagLine": "Microsoft Azure & Foundry MVP / Principal Cloud Architect @ CHANEL",
+    "profilePicture": "https://cdn.sessionize.com/image/1700-400o400o1-LSBFHke24Mn5t4F1ztRFWp.jpg",
+    "sessions": [
+      {
+        "id": 1282707,
+        "name": "Zéro à Prod en 45 minutes : quand l'IA devient votre architecte Azure"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/NicoRobPro",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/robertnicolas/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/nicolas-robert",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "CHANEL",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "6c2163fd-04ca-4f63-ab32-cc38016653c4",
+    "firstName": "Nils",
+    "lastName": "Hamel",
+    "fullName": "Nils Hamel",
+    "bio": "Microsoft 365 Consultant with over 30 years of experience in IT, I’ve done a bit of everything — from hardware assembly and networking to user support, and complex Microsoft 365 data migrations. My core focus is user enablement: delivering tools that truly meet business needs — and if they’re fun to use, even better!",
+    "tagLine": "Microsoft 365 consultant at Modernize - Helping users thrive with smart, tailored tools",
+    "profilePicture": "https://cdn.sessionize.com/image/b884-400o400o1-pa9t8UR24cGZfjR5E5AtLE.jpg",
+    "sessions": [
+      {
+        "id": 1215845,
+        "name": "Absurdito : et si apprendre passait par un agent qui vous ment ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/nilshamel/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://modernize.fr/",
+        "linkType": "Company_Website"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Modernize",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "e3071338-11da-4a00-886f-7888cab54e62",
+    "firstName": "Nolan",
+    "lastName": "Closterman",
+    "fullName": "Nolan Closterman",
+    "bio": "Sociologue de formation, je suis devenu animateur d'écosystème et je travaille sur la question de l'impact de l'IA sur les métiers du software development et les métiers créatifs.",
+    "tagLine": "Gestionnaire de projet, The Pod",
+    "profilePicture": "https://cdn.sessionize.com/image/6ebb-400o400o1-7nLy4kiu7wgLZjrdBfSSRz.jpg",
+    "sessions": [
+      {
+        "id": 1375467,
+        "name": "Une année pour découvrir comment l'IA a bouleversé le software development"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/nolan-closterman-6b3511234/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "The Pod",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "9f52afd4-fe6b-479b-aa88-0ece05a4f21f",
+    "firstName": "Philippe",
+    "lastName": "Didiergeorges",
+    "fullName": "Philippe Didiergeorges",
+    "bio": "Focused on Developer Productivity at Microsoft, Philippe supports his customers on a daily basis in their Platform Engineering implementation with GitHub and Microsoft tools.\r\nBased in Strasbourg, and with 20 years experience in development, he is active community contributor, speaker and meetup organizer. Apart from tech, Philippe is always happy to talk about outdoor sports, CrossFit with a drink.",
+    "tagLine": "Global Black Belt @ Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/c305-400o400o1-SAH5nc2gAcxmSHdBez3KbW.jpg",
+    "sessions": [
+      {
+        "id": 1279876,
+        "name": "Le kit de survie du dev en 2027 - GitHub Copilot sous stéroïdes"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/DePhiless",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/philippedidiergeorges/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.microsoft.com",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/philippe-didiergeorges",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "e93a1c68-b8cd-42bd-9928-d39dd08028e0",
+    "firstName": "Philippe",
+    "lastName": "Vlérick",
+    "fullName": "Philippe Vlérick",
+    "bio": "Close to 20 years in software development. Interested in long term code quality and testing, programming languages in general and deep dive in the tools I use.",
+    "tagLine": "Cloud & Software Architect at Worldline",
+    "profilePicture": "https://cdn.sessionize.com/image/317d-400o400o1-NmnBTvfBHcQ798SkxH4cpR.jpg",
+    "sessions": [
+      {
+        "id": 1279413,
+        "name": "Écrire son propre LLM: ce que j'ai appris"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/pvlerick",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/pvlerick/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://pvlerick.github.io/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.worldline.com",
+        "linkType": "Company_Website"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Worldline",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "3e927779-9c24-4510-88b2-798714f09f57",
+    "firstName": "Pierre",
+    "lastName": "Devillers",
+    "fullName": "Pierre Devillers",
+    "bio": "Diplômé d'un bachelier en communication j'ai débuté ma carrière comme journaliste, dans cette carrière j'ai eu l'opportunité d'accompagner un média de proximité dans son développement sur le web et les réseaux sociaux.\r\nJ'ai lancé Uniq en 2024 avec l'objectif de rendre la communication vidéo de qualité accessible à toutes les entreprises.\r\nAujourd'hui, Uniq c'est une équipe de 6 personnes qui accompagne différentes entreprises en jouant un rôle de CCO externalisé et propose également la production de contenus qui peuvent performer sur de nombreux supports sans jamais rogner sur la qualité.",
+    "tagLine": "CEO - Uniq",
+    "profilePicture": "https://cdn.sessionize.com/image/21a3-400o400o1-SD5Ferrmf4YxbdPbtQmTWe.png",
+    "sessions": [
+      {
+        "id": 1398060,
+        "name": "DevDay Summit - Panel for Executives"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/pierre-devillers-video-marketing/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "UNIQ",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "5b9965f3-30fa-44cd-89a3-f3210946c424",
+    "firstName": "Pierre",
+    "lastName": "Poliakoff ",
+    "fullName": "Pierre Poliakoff",
+    "bio": "Electronic engineer, I have worked on the ADSL (High speed Internet ) modem development, on the Galileo project (the European GPS) and on the Ariane 6 launcher. Currently I am working for Thales Alenia Space where I develop a test system for the next generation satellites",
+    "tagLine": "Everyday is a good day to invent something new",
+    "profilePicture": "https://cdn.sessionize.com/image/a5bf-400o400o1-NzpKryEBrcm5rWxAnWdumq.jpg",
+    "sessions": [
+      {
+        "id": 1306183,
+        "name": "From Hex to Exe: creating an executable from scratch"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/ON4LPF",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/pierrepoliakoff/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "http://thinkingin16bits.blogspot.com/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/pierre-poliakoff",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Thales Alenia Space",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "36078862-3949-443a-83ad-f7ce2ddea8a4",
+    "firstName": "Quentin",
+    "lastName": "Delière",
+    "fullName": "Quentin Delière",
+    "bio": "Quentin est physicien de formation (UNamur) avec des débuts en R&D sur des projets de l'Agence Spatiale Européenne, avant de bifurquer vers la gestion de projet IT il y a plus de dix ans. Depuis, il a mené des transformations digitales dans des secteurs aussi différents que le bancaire, la construction ou l'assurance. Il est aujourd'hui Service Manager IT au SPF Finances, Douanes et Accises, où il pilote diverses équipes d'une trentaine de personnes sur des services critiques. Certifié en gestion de projet, agilité Scrum et Black Belt en Lean Six Sigma, il aborde chaque projet avec la même rigueur que ses années de recherche : résoudre les problèmes avec précision et délivrer de la valeur pour ses clients.",
+    "tagLine": "Project Manager @ DTSC | IT Service Manager at the Belgian Customs and Excises ",
+    "profilePicture": "https://cdn.sessionize.com/image/81a4-400o400o1-4zmb3TVBeEqWudDJXo48Di.jpg",
+    "sessions": [
+      {
+        "id": 1298927,
+        "name": "Exploiter l'or caché dans huit ans de code legacy"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/delierequentin/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/quentin-deliere",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "DT Services and Consulting",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "1bae7437-2ec1-4a32-8e30-c41d6554dfa2",
+    "firstName": "Renaud",
+    "lastName": "Dumont",
+    "fullName": "Renaud Dumont",
+    "bio": "Fondateur et CEO de Sparkle.tech, Renaud Dumont accompagne depuis plus de dix ans des PME et des start-ups dans la création de leurs produits numériques, du premier prototype au logiciel en production.\r\n\r\nDéveloppeur de formation, il garde un pied dans le code et l'autre dans la stratégie : son rôle est de s'assurer que chaque ligne développée crée de la valeur pour le client. Avec son équipe, il expérimente au quotidien les outils d'IA pour le développement, et transforme ces expérimentations en méthodes concrètes.\r\n\r\nIl est aussi l'organisateur du DevDay, la plus grande conférence dédiée au développement logiciel en Belgique, qu'il fait grandir depuis ses débuts.",
+    "tagLine": "Founder of Sparkle.tech, Organizer of DevDay.be",
+    "profilePicture": "https://cdn.sessionize.com/image/ee9d-400o400o1-EectoKuJ4z4Z9XstWCEZFq.jpg",
+    "sessions": [
+      {
+        "id": 1367450,
+        "name": "Git et le multivers de vos projets : voyagez dans le temps avec vos agents IA"
+      },
+      {
+        "id": 1403581,
+        "name": "Un morceau de musique par jour : quand un agent devient compositeur, le produit se développe seul"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "Company Website",
+        "url": "https://www.sparkle.tech",
+        "linkType": "Company_Website"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Sparkle.tech",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "ad6c4e20-7870-4c41-9df5-526529b97d1e",
+    "firstName": "Renaud",
+    "lastName": "Hoyoux",
+    "fullName": "Renaud Hoyoux",
+    "bio": "Militant pour l'accessibilité à l'information et à l'éducation (OpenJustice, Kodo Wallonie) et ex-cofondateur d'une deep-tech entièrement open source, Renaud tente de garder une vision holistique sur les impacts des innovations technologiques sur nos façon de vivre et de travailler.",
+    "tagLine": "Engineering Director @ SFEIR Belgium",
+    "profilePicture": "https://cdn.sessionize.com/image/625e-400o400o1-MqLgrP1wY2scYj1iRtDYhb.jpg",
+    "sessions": [
+      {
+        "id": 1307657,
+        "name": "Ce que l'IA dévoile dans nos organisations"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/renaud-hoyoux/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "SFEIR Belgium",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "886cea69-8fd9-4e1e-a093-96d0febbf4ea",
+    "firstName": "Saikou",
+    "lastName": "Barry",
+    "fullName": "Saikou Barry",
+    "bio": "Saïkou Ahmadou Barry is a Frontend Tech Lead and Full-Stack Software Engineer based in Brussels. He specializes in designing scalable frontend architectures, multi-tenant platforms, design systems, and content-driven digital experiences.\r\nSaïkou is also the creator of RenderIO, a cloud-based FFmpeg API that makes automated video processing more accessible to developers. He enjoys sharing practical lessons about frontend architecture, platform engineering, developer experience, Contentful, and turning complex technical challenges into maintainable products.",
+    "tagLine": "Building software using boring stack",
+    "profilePicture": "https://cdn.sessionize.com/image/5a4a-400o400o1-3P6hC5R2pSS5AfEEz3snST.jpg",
+    "sessions": [
+      {
+        "id": 1308179,
+        "name": "Inertia.js, la pierre philosophale du monolithe moderne ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://x.com/bluebeela",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/saikouah/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Hodho",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "1b7aeb6b-0c97-49f8-b19a-6ffbcb9a44c7",
+    "firstName": "Salah",
+    "lastName": "Fouraq",
+    "fullName": "Salah Fouraq",
+    "bio": "Software engineer turned architect, I focus on helping developers build smarter systems in an era increasingly shaped by AI. My work sits at the intersection of modern software architecture, agentic AI, and developer productivity, exploring how we can move beyond traditional patterns to design more autonomous, reliable, and maintainable systems.\r\n",
+    "tagLine": "Cloud Solution Architect @Hager",
+    "profilePicture": "https://cdn.sessionize.com/image/d64d-400o400o1-YX2X5TWTqCKVm5aVJhVEZb.jpg",
+    "sessions": [
+      {
+        "id": 1192827,
+        "name": "The Alchemy of Aspire: .NET, Python & JavaScript Walk into the Cloud"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/salaheddinefouraq/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://fouraq.com",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/salahfouraq",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Hager",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "6d980d6c-2356-4537-8c45-c168f08f8789",
+    "firstName": "Sam",
+    "lastName": "Vanhoutte",
+    "fullName": "Sam Vanhoutte",
+    "bio": "Sam is a Microsoft Azure MVP.  As a technical advisor and investor at several cloud start-ups, he is involved in cloud-native architectures and focuses on Serverless technologies, the Internet of Things, and Artificial Intelligence.  \r\nWhile he is currently as co-founder on a mission at libelo to make people rediscover nature again, he has been working as CTO at Codit, one of the leading European Microsoft cloud partners.  In working together with Microsoft, Sam has extensive experience in building data-driven, integrated cloud-based solutions.  \r\n\r\nSam has been involved in many enterprise cloud projects but now really likes to combine entrepreneurship and technology.  He is a frequent speaker at international events and is active in the Belgian and European Microsoft communities.",
+    "tagLine": "Startup founder & investor, focus on Cloud & Innovation",
+    "profilePicture": "https://cdn.sessionize.com/image/6dd8-400o400o1-6c-2356-4537-8c45-c168f08f8789.3bf8c906-c553-4cab-97a8-b1431b1e446e.jpg",
+    "sessions": [
+      {
+        "id": 1281358,
+        "name": "How on Earth? Mastering modern mapping and Spatial Data with Microsoft Azure"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "http://twitter.com/samvanhoutte",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/samvanhoutte/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/cyclingtechie",
+        "linkType": "Instagram"
+      },
+      {
+        "title": "Blog",
+        "url": "https://dev.to/samvanhoutte",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "Https://www.sfinxinside.com",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/sam-vanhoutte",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Libelo - selfemployed",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "9356fb73-454c-4f2e-9d33-6797e30f1706",
+    "firstName": "Sandra",
+    "lastName": "Bousquet",
+    "fullName": "Sandra Bousquet",
+    "bio": "Consultante cyber en GRC (Gouvernance, Risque, Conformité) et formatrice, j'aime garder un pied dans l'opérationnel pour relier les exigences de sécurité aux usages réels du terrain. J'ai commencé par la technique, avec Microsoft comme fil rouge depuis mes débuts. D'abord orientée Microsoft 365, SharePoint et Azure, j'ai progressivement évolué vers les solutions Microsoft Governance, Security & Compliance.",
+    "tagLine": "Consultante cyber GRC",
+    "profilePicture": "https://cdn.sessionize.com/image/c3e8-400o400o1-EXG9YqmR2QWLQ4kbKcqvHu.jpg",
+    "sessions": [
+      {
+        "id": 1379601,
+        "name": "Vibe, commit, comply"
+      },
+      {
+        "id": 1322767,
+        "name": "COMPLIANCE.EXE : Transmutation en cours…"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sandra-bousquet/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/sandra-bousquet",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "CHEOPS TECHNOLOGY",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "66284439-960f-44a7-bded-1f39dcd5df35",
+    "firstName": "Sébastien",
+    "lastName": "Pertus",
+    "fullName": "Sébastien Pertus",
+    "bio": "Software Engineer chez Microsoft France, Sébastien est en charge d'accompagner les communautés de développeurs autour des technologies innovantes de Microsoft.  \r\nEn charge de tout ce qui touche au développement autour d’Office 365, du développement web front end avec TypeScript, d’Azure côté Backend, et enfin la donnée autour de SQL Server.  \r\nGrand passionné de techno, Sébastien s’intéresse à la partie Microsoft Open Source, allant du monde Java chez Microsoft, .Net Core sur Mac ou encore Visual Studio Code et TypeScript !\r\n",
+    "tagLine": "Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/27fc-400o400o1-f7oowVFFZVcvr4kuy9GGZv.jpg",
+    "sessions": [
+      {
+        "id": 1302440,
+        "name": "Beyond async/await: Building Production-Ready NodeJS Backends with EFFECT (and Typescript)"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "http://www.twitter.com/sebpertus",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sebastienpertus/",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "ba9ba70a-8e30-4e41-82b0-db376be7166a",
+    "firstName": "Souhail",
+    "lastName": "Chafai",
+    "fullName": "Souhail Chafai",
+    "bio": "J’ai fait cinq années d’études de médecine à l’Université de Mons (bachelier en 2023) avant de passer, en avril 2026, à la conception de logiciels pilotés par des agents d’IA. Je développe Orthopy, un logiciel de cabinet pour logopèdes, aujourd’hui en bêta fermée. Son code est écrit par une chaîne d’agents, encadrée par des spécifications écrites, des revues indépendantes et des tests automatisés. Je suis certifié Google Cloud Professional Agentic Architect depuis le 13 novembre 2026. Mon fil conducteur : l’IA écrit le code, mais c’est l’expertise du terrain qui dit s’il est juste.",
+    "tagLine": "Google professional agentic architect",
+    "profilePicture": "https://cdn.sessionize.com/image/1d58-400o400o1-LVm2LWnGd3pbjkb5YtXeRW.png",
+    "sessions": [
+      {
+        "id": 1392085,
+        "name": "Orthopy : quand mes agents IA corrigeaient leur propre copie"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/souhail-chafai-8911b2403",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Orthopy",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "2532a3ba-4b44-4902-9262-1e9b3d979e16",
+    "firstName": "Stéphane",
+    "lastName": "Philippart",
+    "fullName": "Stéphane Philippart",
+    "bio": "During more than 20 years in the sofwate development profession, I was able to confront myself with many different technologies. \r\nAnd it is this diversity that makes me continue to love our job so much. \r\n\r\nFor 5 years now, I have had the chance to evolve within OVHcloud as a developer advocate. \r\nThis position allows me to discover new technologies or disciplines such as Artificial Intelligence or \"native cloud\" for example. \r\n\r\nBut my heart of old Java developer can not move too far from this technology which is the common thread of my many years as a developer. \r\nIt is with humility that I share this experience but also the novelties of our ecosystem through my conferences and the TADx meetup co-created in Tours.",
+    "tagLine": "DevRel@OVHcloud",
+    "profilePicture": "https://cdn.sessionize.com/image/9946-400o400o1-VQJr2B1YtNZkMYVbjrYZhL.jpg",
+    "sessions": [
+      {
+        "id": 1202070,
+        "name": "Les dev containers, la boîte à outils ultime pour les devs ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "X (Twitter)",
+        "url": "https://twitter.com/wildagsx",
+        "linkType": "Twitter"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/philippartstephane/",
+        "linkType": "LinkedIn"
+      },
+      {
+        "title": "Blog",
+        "url": "https://philippart-s.github.io/blog/",
+        "linkType": "Blog"
+      },
+      {
+        "title": "Company Website",
+        "url": "https://www.ovhcloud.com/",
+        "linkType": "Company_Website"
+      },
+      {
+        "title": "Given talks",
+        "url": "https://noti.st/philippart-s",
+        "linkType": "Other"
+      },
+      {
+        "title": "Sessionize",
+        "url": "https://sessionize.com/stephane-philippart",
+        "linkType": "Sessionize"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "OVHcloud",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "9659dc64-eda7-47d8-8e1a-b2dd6cc47eb3",
+    "firstName": "Thomas",
+    "lastName": "Sougné",
+    "fullName": "Thomas Sougné",
+    "bio": null,
+    "tagLine": "Fullstack Developer",
+    "profilePicture": "https://cdn.sessionize.com/image/f1a1-400o400o1-n36YxBkGeLjxLQhhE5USAK.jpg",
+    "sessions": [
+      {
+        "id": 1397131,
+        "name": "Panel IAKA | Vibe Coding: quelles bonnes pratiques pour 2027 ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "SBS",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "a0a8da62-e376-4c3a-a0c4-568c4c09ff52",
+    "firstName": "Xavier",
+    "lastName": "Noya",
+    "fullName": "Xavier Noya",
+    "bio": "Driving Agentic Development Lifecycle transformation, AI for dev Guild Lead @ Betclic\r\nMTG Bordeaux co-creator (Microsoft Tech Group)",
+    "tagLine": "Senior Software Engineer @ Betclic",
+    "profilePicture": "https://cdn.sessionize.com/image/2d37-400o400o1-RbFJ3Zfw5Cqh6ty1yaxN7x.jpg",
+    "sessions": [
+      {
+        "id": 1281521,
+        "name": "On a troqué nos IDE pour des ADE, qu'est ce que ça change pour nous les devs ?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [
+      {
+        "title": "LinkedIn",
+        "url": "https://fr.linkedin.com/in/xavier-noya",
+        "linkType": "LinkedIn"
+      }
+    ],
+    "questionAnswers": [
+      {
+        "id": 126642,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Betclic",
+        "sort": 23,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  }
+]

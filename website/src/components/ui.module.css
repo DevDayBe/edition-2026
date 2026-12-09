@@ -1,0 +1,461 @@
+/* Styles partagés des composants DevDay */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--dd-border);
+  color: var(--dd-muted);
+  background: transparent;
+  white-space: nowrap;
+}
+
+.chipParcours {
+  border-color: transparent;
+  color: var(--dd-dark-980);
+}
+
+.p-pleniere { background: var(--dd-gold-300); }
+.p-developpeurs { background: var(--dd-developer); color: #fff; }
+.p-ai-builders { background: var(--dd-builder); color: #fff; }
+.p-alliage { background: var(--dd-gold-100); }
+.p-executives { background: var(--dd-leader); color: #fff; }
+
+.chipFiles {
+  border-color: var(--dd-border-accent);
+  color: var(--dd-accent);
+  background: var(--dd-accent-soft);
+}
+
+/* ---- cartes talk ---- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.talkCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--dd-card);
+  border: 1px solid var(--dd-border);
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.talkCard:hover {
+  text-decoration: none;
+  color: inherit;
+  border-color: var(--dd-border-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px -18px var(--dd-glow), 0 0 0 1px var(--dd-border-accent);
+}
+
+.talkCardTitle {
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.talkCardMeta {
+  font-size: 0.85rem;
+  color: var(--dd-muted);
+  margin: 0;
+}
+
+.talkCardFoot {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--dd-muted);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin: 2.2rem 0 0.4rem;
+}
+
+.sectionTitle h2 {
+  margin: 0;
+}
+
+.sectionCount {
+  color: var(--dd-muted);
+  font-size: 0.85rem;
+}
+
+.sectionDesc {
+  color: var(--dd-muted);
+  margin: 0;
+}
+
+/* ---- page talk ---- */
+.talkHead {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.talkWhen {
+  color: var(--dd-muted);
+  font-size: 0.92rem;
+}
+
+.speakers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.speaker {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.5rem 0.9rem 0.5rem 0.5rem;
+  border: 1px solid var(--dd-border);
+  border-radius: 999px;
+  background: var(--dd-card);
+  color: inherit;
+  text-decoration: none;
+}
+
+.speaker:hover {
+  border-color: var(--dd-border-accent);
+  text-decoration: none;
+  color: inherit;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--dd-surface);
+  border: 2px solid var(--dd-gold-300);
+  flex: none;
+}
+
+.avatarFallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--dd-accent);
+  font-size: 0.9rem;
+}
+
+.speakerName {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.speakerTag {
+  font-size: 0.78rem;
+  color: var(--dd-muted);
+  line-height: 1.2;
+}
+
+.description {
+  white-space: pre-line;
+  max-width: 72ch;
+  margin-bottom: 1.5rem;
+}
+
+.files {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.file {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--dd-border);
+  border-radius: 10px;
+  background: var(--dd-card);
+}
+
+.fileIcon {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: var(--dd-accent-soft);
+  color: var(--dd-accent);
+}
+
+.fileName {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: 500;
+}
+
+.fileDir {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--dd-muted);
+  font-weight: 400;
+}
+
+.fileSize {
+  color: var(--dd-muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.fileActions {
+  display: flex;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.empty {
+  padding: 1.25rem 1.4rem;
+  border: 1px dashed var(--dd-border-accent);
+  border-radius: 12px;
+  background: var(--dd-accent-soft);
+}
+
+.empty p {
+  margin: 0 0 0.75rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+/* ---- speakers ---- */
+.speakerGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.speakerCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1.1rem;
+  background: var(--dd-card);
+  border: 1px solid var(--dd-border);
+  border-radius: 12px;
+  scroll-margin-top: 90px;
+}
+
+.speakerCard .avatar {
+  width: 72px;
+  height: 72px;
+}
+
+.speakerCard h3 {
+  margin: 0.25rem 0 0;
+  font-size: 1.02rem;
+}
+
+.speakerTalks {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.speakerLinks {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-size: 0.8rem;
+}
+
+/* ---- sponsors ---- */
+.tier {
+  margin: 2rem 0 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--dd-accent);
+}
+
+.sponsorGrid {
+  display: grid;
+  gap: 1rem;
+  margin: 0.5rem 0 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.sponsorGrid.big {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.sponsor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 5 / 2.6;
+  padding: 1.25rem 1.5rem;
+  background: #fff;
+  border: 1px solid var(--dd-border);
+  border-radius: 12px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.sponsor:hover {
+  border-color: var(--dd-accent);
+  transform: translateY(-2px);
+}
+
+.sponsor img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ---- organisateurs ---- */
+.orgGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.org {
+  text-align: center;
+}
+
+.org img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--dd-gold-300);
+  box-shadow: 0 0 0 6px var(--dd-accent-soft);
+  margin-bottom: 0.75rem;
+}
+
+.org h3 {
+  font-size: 1rem;
+  margin: 0 0 0.15rem;
+}
+
+.orgRole {
+  font-size: 0.82rem;
+  color: var(--dd-muted);
+  margin: 0;
+}
+
+/* ---- agenda ---- */
+.agenda {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.slot {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--dd-border);
+}
+
+.slotTime {
+  font-weight: 700;
+  color: var(--dd-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.slotItems {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.slotItem {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.slotRoom {
+  font-size: 0.78rem;
+  color: var(--dd-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.slotItem a {
+  font-weight: 500;
+}
+
+.slotSpeakers {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--dd-muted);
+}
+
+.service {
+  font-style: italic;
+  color: var(--dd-muted);
+}
+
+@media (max-width: 640px) {
+  .slotItem {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+  .slot {
+    grid-template-columns: 56px 1fr;
+  }
+}

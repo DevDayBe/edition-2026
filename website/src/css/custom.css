@@ -1,0 +1,252 @@
+/**
+ * Thème DevDay 2026 — Transmutation.
+ * Palette et typographie reprises de www.devday.be (or sur sombre).
+ */
+
+:root {
+  /* palette devday.be */
+  --dd-gold-100: #e8d49a;
+  --dd-gold-200: #d4b96a;
+  --dd-gold-300: #c9ae71;
+  --dd-gold-350: #a8852a;
+  --dd-gold-400: #8a6b1f;
+  --dd-gold-500: #7a5c15;
+  --dd-gold-600: #6b4f0f;
+  --dd-dark-50: #fafaf8;
+  --dd-dark-100: #e3e1dc;
+  --dd-dark-200: #dddbd4;
+  --dd-dark-300: #d2cec6;
+  --dd-dark-400: #b2afa8;
+  --dd-dark-700: #56585d;
+  --dd-dark-800: #2d2f34;
+  --dd-dark-900: #242529;
+  --dd-dark-960: #101013;
+  --dd-dark-980: #141517;
+  --dd-light-50: #f5f2ec;
+  --dd-light-100: #ece9e1;
+  --dd-light-150: #e2ded4;
+  --dd-light-200: #d0c9b8;
+  --dd-light-300: #b8b0a0;
+  --dd-light-500: #585248;
+  --dd-light-700: #38321f;
+  --dd-light-900: #171510;
+  --dd-developer: #e1643e;
+  --dd-builder: #2798de;
+  --dd-leader: #565a62;
+
+  /* mode clair */
+  --ifm-color-primary: var(--dd-gold-400);
+  --ifm-color-primary-dark: #7a5e1b;
+  --ifm-color-primary-darker: #705618;
+  --ifm-color-primary-darkest: #594412;
+  --ifm-color-primary-light: #9a7823;
+  --ifm-color-primary-lighter: #a48026;
+  --ifm-color-primary-lightest: #bb922c;
+
+  --ifm-background-color: var(--dd-light-50);
+  --ifm-background-surface-color: var(--dd-light-100);
+  --ifm-font-color-base: var(--dd-light-900);
+  --ifm-color-content-secondary: var(--dd-light-500);
+  --ifm-navbar-background-color: rgba(245, 242, 236, 0.85);
+  --ifm-footer-background-color: var(--dd-light-900);
+  --ifm-toc-border-color: var(--dd-light-150);
+  --ifm-color-emphasis-300: var(--dd-light-200);
+  --ifm-menu-color: var(--dd-light-700);
+
+  --dd-surface: var(--dd-light-100);
+  --dd-card: #ffffff;
+  --dd-border: var(--dd-light-150);
+  --dd-border-accent: rgba(138, 107, 31, 0.3);
+  --dd-accent: var(--dd-gold-400);
+  --dd-accent-soft: rgba(138, 107, 31, 0.1);
+  --dd-muted: var(--dd-light-500);
+  --dd-glow: rgba(201, 174, 113, 0.18);
+
+  --ifm-font-family-base: 'Sora', 'Segoe UI', Arial, sans-serif;
+  --ifm-heading-font-family: 'Sora', 'Segoe UI', Arial, sans-serif;
+  --ifm-heading-font-weight: 600;
+  --ifm-font-size-base: 15.5px;
+  --ifm-line-height-base: 1.65;
+  --ifm-code-font-size: 90%;
+  --ifm-global-radius: 10px;
+  --ifm-navbar-shadow: none;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: var(--dd-gold-300);
+  --ifm-color-primary-dark: #c1a25c;
+  --ifm-color-primary-darker: #bb9b4f;
+  --ifm-color-primary-darkest: #a38539;
+  --ifm-color-primary-light: #d1ba86;
+  --ifm-color-primary-lighter: #d6c193;
+  --ifm-color-primary-lightest: #e4d5b5;
+
+  --ifm-background-color: var(--dd-dark-980);
+  --ifm-background-surface-color: var(--dd-dark-960);
+  --ifm-font-color-base: var(--dd-dark-100);
+  --ifm-color-content-secondary: var(--dd-dark-300);
+  --ifm-navbar-background-color: rgba(20, 21, 23, 0.8);
+  --ifm-footer-background-color: var(--dd-dark-960);
+  --ifm-toc-border-color: var(--dd-dark-800);
+  --ifm-color-emphasis-300: var(--dd-dark-800);
+  --ifm-menu-color: var(--dd-dark-300);
+
+  --dd-surface: var(--dd-dark-960);
+  --dd-card: var(--dd-dark-900);
+  --dd-border: var(--dd-dark-800);
+  --dd-border-accent: rgba(201, 174, 113, 0.3);
+  --dd-accent: var(--dd-gold-300);
+  --dd-accent-soft: rgba(201, 174, 113, 0.1);
+  --dd-muted: var(--dd-dark-400);
+  --dd-glow: rgba(201, 174, 113, 0.12);
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+html {
+  font-feature-settings: 'ss01', 'cv11';
+}
+
+h1, h2, h3, .hero__title {
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.6rem);
+}
+
+/* --- navbar --- */
+.navbar {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--dd-border);
+}
+
+.navbar__logo {
+  height: 26px;
+}
+
+.navbar__link {
+  font-weight: 500;
+  font-size: 0.92rem;
+}
+
+.navbar__link--active {
+  color: var(--dd-accent);
+}
+
+.navbar__cta {
+  border: 1px solid var(--dd-accent);
+  color: var(--dd-accent) !important;
+  border-radius: 999px;
+  padding: 0.25rem 0.9rem;
+  margin-right: 0.4rem;
+  font-weight: 600;
+}
+
+.navbar__cta:hover {
+  background: var(--dd-accent);
+  color: var(--dd-dark-980) !important;
+}
+
+/* --- sidebar / menu --- */
+.menu__link--active:not(.menu__link--sublist) {
+  background: var(--dd-accent-soft);
+  color: var(--dd-accent);
+}
+
+.menu__list-item-collapsible--active {
+  background: transparent;
+}
+
+.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible > .menu__link {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  color: var(--dd-muted);
+}
+
+/* --- cartes génériques --- */
+.card {
+  background: var(--dd-card);
+  border: 1px solid var(--dd-border);
+  box-shadow: none;
+}
+
+/* --- boutons --- */
+.button--primary {
+  --ifm-button-background-color: var(--dd-accent);
+  --ifm-button-border-color: var(--dd-accent);
+  color: var(--dd-dark-980);
+  font-weight: 600;
+}
+
+.button--primary:hover {
+  --ifm-button-background-color: var(--dd-gold-200);
+  --ifm-button-border-color: var(--dd-gold-200);
+  color: var(--dd-dark-980);
+}
+
+.button--outline.button--secondary {
+  --ifm-button-border-color: var(--dd-border-accent);
+  color: var(--ifm-font-color-base);
+}
+
+.button--outline.button--secondary:hover {
+  --ifm-button-background-color: var(--dd-accent-soft);
+  color: var(--ifm-font-color-base);
+}
+
+/* --- footer --- */
+.footer--dark {
+  --ifm-footer-background-color: var(--dd-dark-960);
+  --ifm-footer-color: var(--dd-dark-300);
+  --ifm-footer-link-color: var(--dd-dark-200);
+  --ifm-footer-title-color: var(--dd-gold-300);
+  border-top: 1px solid var(--dd-dark-800);
+}
+
+.footer__title {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+}
+
+.footer__copyright {
+  font-size: 0.8rem;
+  color: var(--dd-dark-700);
+}
+
+/* --- pages de doc --- */
+.markdown > h2 {
+  margin-top: 2.5rem;
+}
+
+.markdown h2::after {
+  content: '';
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin-top: 0.5rem;
+  background: var(--dd-accent);
+  opacity: 0.8;
+}
+
+.pagination-nav__link {
+  border-color: var(--dd-border);
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--dd-accent);
+}
+
+.breadcrumbs__link {
+  font-size: 0.8rem;
+}
+
+/* --- sélection --- */
+::selection {
+  background: var(--dd-gold-300);
+  color: var(--dd-dark-980);
+}
