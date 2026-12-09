@@ -3,4 +3,5 @@
 **Speaker :** Philippe Vlérick  
 **Parcours :** Développeurs · **Langue :** FR
 
-Déposez ici votre présentation (PDF + fichier source `.pptx`/`.key`) et tout contenu partageable (liens, code, ressources).
+Présentation: https://codeberg.org/pvlerick/DevDay2026
+Code source: https://codeberg.org/pvlerick/build-a-llm-from-scratch - branche dd2026 pour ce qui a été montré lors de la session.
