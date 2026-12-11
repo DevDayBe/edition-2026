@@ -2,13 +2,14 @@ import React from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import presse from '@site/data/presse.json';
 import styles from './ui.module.css';
+import {track} from '@site/src/utils/track';
 
 const fmtDate = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('fr-BE', {day: 'numeric', month: 'long', year: 'numeric'});
 
 function PressCard({a}) {
   const logo = useBaseUrl(a.logo);
   return (
-    <a className={styles.press} href={a.url} rel="noopener" target="_blank">
+    <a className={styles.press} href={a.url} rel="noopener" target="_blank" onClick={() => track('press_click', {media: a.media, url: a.url})}>
       <span className={styles.pressLogo}>
         <img src={logo} alt={a.media} loading="lazy" />
       </span>

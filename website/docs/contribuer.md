@@ -62,3 +62,19 @@ Envoyez simplement vos fichiers (ou un lien de téléchargement) à **[speaker@d
 - Les participants retrouvent tout depuis la page [Talks](/docs/talks) ou l’[Agenda](/docs/agenda).
 
 Merci de faire vivre le DevDay après le 3 décembre — et rendez-vous le **jeudi 25 novembre 2027** à Mons.
+
+## Mesure d'audience
+
+Le site utilise le conteneur Google Tag Manager de devday.be (`GTM-54B8FDBD`, déclaré dans `website/docusaurus.config.js`). GitHub Pages ne fournit aucun journal serveur : tout se mesure côté navigateur. Le site pousse dans le `dataLayer` les événements suivants, à relier dans GTM à des balises « GA4 – Événement » (déclencheur « Événement personnalisé » du même nom, paramètres repris tels quels) :
+
+| Événement | Quand | Paramètres |
+|---|---|---|
+| `page_view` | navigation interne entre deux pages (le premier chargement est vu par GTM lui-même) | `page_location`, `page_path`, `page_title` |
+| `pdf_view` | ouverture de la visionneuse PDF sur une page de talk | `talk`, `file` |
+| `file_view` | clic « Voir » sur un fichier non PDF | `talk`, `file`, `kind` |
+| `file_download` | clic « Télécharger » | `talk`, `file`, `kind` |
+| `resource_click` | clic sur une ressource citée dans les slides | `talk`, `url`, `label` |
+| `speaker_link` | clic sur un réseau d'un speaker (LinkedIn, GitHub…) | `talk`, `speaker`, `label`, `url` |
+| `press_click` | clic sur un article de presse | `media`, `url` |
+
+Les recherches se lisent dans GA4 via les pages `/search?q=…`. Pour isoler ce site dans GA4, filtrer sur le nom d'hôte `2026.devday.be` ou lui dédier un flux de données. Le script GTM n'est injecté qu'en build de production (`npm run build`), pas en `npm start`.

@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import talks from '@site/src/data/talks.json';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './ui.module.css';
+import {track} from '@site/src/utils/track';
 import {Avatar, Chip, ParcoursChip, fileKind, formatLabel, formatSize} from './common';
 
 function CompanyChip({s}) {
@@ -57,7 +58,7 @@ export default function Talk({id}) {
               <span className={styles.speakerSocial}>
                 {s.companyLogo && <CompanyChip s={s} />}
                 {s.links.map((l) => (
-                  <a key={l.url} href={l.url} rel="noopener" title={`${s.name} sur ${l.label}`}>
+                  <a key={l.url} href={l.url} rel="noopener" title={`${s.name} sur ${l.label}`} onClick={() => track('speaker_link', {talk: t.slug, speaker: s.name, label: l.label, url: l.url})}>
                     {l.label}
                   </a>
                 ))}
@@ -103,15 +104,21 @@ export default function Talk({id}) {
                   <span className={styles.fileSize}>{formatSize(f.size)}</span>
                   <span className={styles.fileActions}>
                     {isPdf && f.localUrl ? (
-                      <button type="button" className={styles.viewBtn} onClick={() => setViewing(open ? null : f.path)}>
+                      <button
+                        type="button"
+                        className={styles.viewBtn}
+                        onClick={() => {
+                          if (!open) track('pdf_view', {talk: t.slug, file: f.name});
+                          setViewing(open ? null : f.path);
+                        }}>
                         {open ? 'Fermer' : 'Voir ici'}
                       </button>
                     ) : (
-                      <a href={f.localUrl ?? f.url} target="_blank" rel="noopener">
+                      <a href={f.localUrl ?? f.url} target="_blank" rel="noopener" onClick={() => track('file_view', {talk: t.slug, file: f.name, kind: fileKind(f.name)})}>
                         Voir
                       </a>
                     )}
-                    <a href={f.localUrl ?? f.rawUrl} download>
+                    <a href={f.localUrl ?? f.rawUrl} download onClick={() => track('file_download', {talk: t.slug, file: f.name, kind: fileKind(f.name)})}>
                       Télécharger
                     </a>
                   </span>
@@ -159,7 +166,7 @@ export default function Talk({id}) {
           <ul className={styles.resources}>
             {t.resources.map((r) => (
               <li key={r.url}>
-                <a href={r.url} rel="noopener">
+                <a href={r.url} rel="noopener" onClick={() => track('resource_click', {talk: t.slug, url: r.url, label: r.label})}>
                   {r.label || r.url.replace(/^https?:\/\/(www\.)?/, '')}
                 </a>
                 {r.where && <span className={styles.resourceWhere}>{r.where}</span>}

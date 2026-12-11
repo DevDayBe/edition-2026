@@ -43,6 +43,10 @@ const config = {
     ],
   ],
 
+  // Mesure d'audience : même conteneur Google Tag Manager que devday.be (filtrer par hostname dans GA4)
+  plugins: [['@docusaurus/plugin-google-tag-manager', {containerId: 'GTM-54B8FDBD'}]],
+  clientModules: ['./src/clientModules/analytics.js'],
+
   themes: [
     [
       '@easyops-cn/docusaurus-search-local',
