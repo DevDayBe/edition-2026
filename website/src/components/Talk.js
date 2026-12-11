@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useState} from 'react';
 import Link from '@docusaurus/Link';
 import talks from '@site/src/data/talks.json';
 import styles from './ui.module.css';
@@ -8,6 +8,8 @@ export default function Talk({id}) {
   const t = talks.find((x) => x.id === id);
   if (!t) return <p>Talk introuvable.</p>;
   const plural = t.speakers.length > 1;
+  const firstPdf = t.files.find((f) => f.localUrl && /\.pdf$/i.test(f.name));
+  const [viewing, setViewing] = useState(firstPdf ? firstPdf.path : null);
 
   return (
     <article>
@@ -61,14 +63,27 @@ export default function Talk({id}) {
         </>
       )}
 
+      {t.summary && (
+        <>
+          <h2>Résumé</h2>
+          <div className={styles.aiNotice}>
+            <span className={styles.aiBadge}>✨ Généré par IA</span>
+            Résumé produit automatiquement à partir des slides déposées. Il peut contenir des imprécisions : les slides font foi.
+          </div>
+          <div className={styles.summary} dangerouslySetInnerHTML={{__html: t.summary}} />
+        </>
+      )}
+
       <h2>Slides &amp; ressources</h2>
       {t.files.length ? (
         <>
           <ul className={styles.files}>
             {t.files.map((f) => {
               const dir = f.path.includes('/') ? f.path.slice(0, f.path.lastIndexOf('/')) : null;
+              const isPdf = /\.pdf$/i.test(f.name);
+              const open = viewing === f.path;
               return (
-                <li key={f.path} className={styles.file}>
+                <li key={f.path} className={`${styles.file} ${open ? styles.fileOpen : ''}`}>
                   <span className={styles.fileIcon}>{fileKind(f.name)}</span>
                   <span className={styles.fileName}>
                     {f.name}
@@ -76,11 +91,31 @@ export default function Talk({id}) {
                   </span>
                   <span className={styles.fileSize}>{formatSize(f.size)}</span>
                   <span className={styles.fileActions}>
-                    <a href={f.url}>Voir</a>
-                    <a href={f.rawUrl} download>
+                    {isPdf && f.localUrl ? (
+                      <button type="button" className={styles.viewBtn} onClick={() => setViewing(open ? null : f.path)}>
+                        {open ? 'Fermer' : 'Voir ici'}
+                      </button>
+                    ) : (
+                      <a href={f.localUrl ?? f.url} target="_blank" rel="noopener">
+                        Voir
+                      </a>
+                    )}
+                    <a href={f.localUrl ?? f.rawUrl} download>
                       Télécharger
                     </a>
                   </span>
+                  {open && (
+                    <div className={styles.viewer}>
+                      <iframe src={`${f.localUrl}#view=FitH`} title={f.name} loading="lazy" />
+                      <p className={styles.viewerNote}>
+                        La visionneuse ne s’affiche pas ?{' '}
+                        <a href={f.localUrl} target="_blank" rel="noopener">
+                          Ouvrir le PDF dans un nouvel onglet
+                        </a>
+                        .
+                      </p>
+                    </div>
+                  )}
                 </li>
               );
             })}

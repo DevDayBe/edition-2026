@@ -111,12 +111,58 @@ function sessionizeLinks(p) {
 // ---- sections maintenues à la main dans talks/<slug>/README.md ----
 // « ## Ressources citées dans les slides » / « ## Liens partagés par le speaker » : listes de liens
 // « ## Retrouver le(s) speaker(s) » : « - **Nom** — [LinkedIn](url) · [GitHub](url) »
+// Markdown minimal (paragraphes, listes, gras/italique/code, liens) -> HTML, pour le résumé
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function inlineMd(t) {
+  return esc(t)
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" rel="noopener">$1</a>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>');
+}
+function mdToHtml(md) {
+  const out = [];
+  let para = [], list = [];
+  const flush = () => {
+    if (para.length) out.push(`<p>${inlineMd(para.join(' '))}</p>`), (para = []);
+    if (list.length) out.push(`<ul>${list.map((l) => `<li>${inlineMd(l)}</li>`).join('')}</ul>`), (list = []);
+  };
+  for (const raw of md.split('\n')) {
+    const line = raw.trimEnd();
+    if (/^>/.test(line)) continue; // encart « généré par IA » : le site affiche le sien
+    const li = line.match(/^[-*] (.*)$/);
+    if (li) { if (para.length) flush(); list.push(li[1]); continue; }
+    if (!line.trim()) { flush(); continue; }
+    if (list.length) flush();
+    para.push(line.trim());
+  }
+  flush();
+  return out.join('\n');
+}
+
+// Fichiers servis directement par le site (visionneuse intégrée) : PDF, Markdown, images, HTML
+const VIEWABLE = /\.(pdf|md|txt|png|jpe?g|gif|svg|webp|html?)$/i;
+const staticTalks = path.join(site, 'static', 'talks');
+fs.rmSync(staticTalks, {recursive: true, force: true});
+// Nom de fichier ASCII pour l'URL servie par le site (les accents/espaces restent dans le dépôt)
+const asciiSafe = (seg) =>
+  seg.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9._-]+/g, '-').replace(/-+/g, '-').replace(/-+(?=\.)/g, '').replace(/^-|-$/g, '');
+function publishFile(slug, rel) {
+  if (!VIEWABLE.test(rel)) return null;
+  const safe = rel.split('/').map(asciiSafe).join('/');
+  const dst = path.join(staticTalks, slug, safe);
+  fs.mkdirSync(path.dirname(dst), {recursive: true});
+  fs.copyFileSync(path.join(talksDir, slug, rel), dst);
+  return `/talks/${slug}/${safe}`;
+}
+
 function readmeExtras(readme) {
-  const extras = {resources: [], speakerLinks: {}};
+  const extras = {resources: [], speakerLinks: {}, summary: ''};
   if (!fs.existsSync(readme)) return extras;
   const text = fs.readFileSync(readme, 'utf8').replace(/\r\n/g, '\n');
   for (const [, heading, body] of text.matchAll(/^## ([^\n]+)\n([\s\S]*?)(?=^## |$(?![\s\S]))/gm)) {
     const h = heading.trim();
+    if (/^Résumé/i.test(h)) { extras.summary = mdToHtml(body.trim()); continue; }
     for (const line of body.split('\n')) {
       const m = line.match(/^- (.*)$/);
       if (!m) continue;
@@ -168,7 +214,8 @@ const talks = sessionsRaw
         links: mergeLinks(sessionizeLinks(speakersById[sp.id]), extras.speakerLinks[sp.name] ?? []),
       })),
       resources: extras.resources,
-      files: files.map((f) => ({...f, url: fileUrl(slug, f.path), rawUrl: rawUrl(slug, f.path)})),
+      summary: extras.summary,
+      files: files.map((f) => ({...f, url: fileUrl(slug, f.path), rawUrl: rawUrl(slug, f.path), localUrl: publishFile(slug, f.path)})),
       folderUrl: folderUrl(slug),
       folderExists: fs.existsSync(readme),
       feedbackUrl: `https://openfeedback.io/devday2026/0/${id}`,
@@ -210,6 +257,7 @@ const stats = {
   talksWithFiles: talks.filter((t) => t.files.length).length,
   files: talks.reduce((n, t) => n + t.files.length, 0),
   resources: talks.reduce((n, t) => n + t.resources.length, 0),
+  summaries: talks.filter((t) => t.summary).length,
   generatedAt: new Date().toISOString(),
 };
 
@@ -290,6 +338,6 @@ import Talk from '@site/src/components/Talk';
   );
 }
 
-console.log(`✔ ${stats.talks} talks (${stats.talksWithFiles} avec fichiers, ${stats.files} fichiers), ${stats.speakers} speakers`);
+console.log(`✔ ${stats.talks} talks (${stats.talksWithFiles} avec fichiers, ${stats.files} fichiers), ${stats.speakers} speakers, ${stats.summaries} résumés`);
 const missing = talks.filter((t) => !t.folderExists);
 if (missing.length) console.warn(`⚠ dossiers talks/ manquants : ${missing.map((t) => t.slug).join(', ')}`);

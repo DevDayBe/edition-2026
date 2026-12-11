@@ -5,6 +5,22 @@
 
 Déposez ici votre présentation (PDF + fichier source `.pptx`/`.key`) et tout contenu partageable (liens, code, ressources).
 
+## Résumé
+
+> ✨ Résumé généré automatiquement par une IA à partir des slides déposées. Il peut contenir des imprécisions : les slides font foi.
+
+Sam Vanhoutte, cofondateur technique de Libelo, plateforme de découverte de la nature, considère la carte affichée comme les derniers 10 % du travail et parcourt les 90 % restants en cinq étapes. Source : OpenStreetMap est une base de données, pas une carte ; trois formes (node, way, relation) et des tags libres, interrogés via Overpass pour des recherches ciblées et via les extraits Geofabrik pour une région entière, importés par un job Container Apps.
+
+Store : Azure Cosmos DB suffit pour des lookups spatiaux, mais Libelo choisit PostgreSQL + PostGIS pour retravailler la géométrie et produire des tuiles. On stocke en EPSG:4326 et on dessine en EPSG:3857. Une war story illustre le piège geometry/geography : un filtre à 200 km interprété en degrés a renvoyé la planète entière. 52,8 millions de points tiennent sur un serveur à 146 € par mois, requête à 20 km en 493 ms.
+
+Grid : H3 découpe l'espace en hexagones (résolution 9, 359 176 cellules pour la Belgique) pour calculer un nature score partout. Serve : MapLibre et tuiles vectorielles MapTiler, le style comme contrat. Route : Valhalla via Stadia Maps, où la fonction de coût fait le produit.
+
+**À retenir**
+
+- Stocker en EPSG:4326, dessiner en EPSG:3857 ; le type de colonne geometry ou geography fixe l'unité des distances
+- Quand la question porte sur « partout », indexer l'espace avec des hexagones H3 plutôt que des objets
+- Les tuiles vectorielles portent formes et données, le style porte l'apparence, la fonction de coût fait le routage
+
 ## Ressources citées dans les slides
 
 Liens cités dans la présentation (page du PDF ou numéro de slide) :

@@ -5,6 +5,22 @@
 
 Déposez ici votre présentation (PDF + fichier source `.pptx`/`.key`) et tout contenu partageable (liens, code, ressources).
 
+## Résumé
+
+> ✨ Résumé généré automatiquement par une IA à partir des slides déposées. Il peut contenir des imprécisions : les slides font foi.
+
+Sandra Bousquet (cyber GRC) et Adrien Clerbois (software craftsman) suivent Léa, maker et non développeuse, qui crée en un week-end, avec Lovable et Supabase, une appli de gestion des congés. Quelques jours plus tard, un collègue voit les congés des autres équipes, une clé d'API traîne en dur dans le code et l'appli n'existe dans aucun inventaire. L'étude de Deng, Fan et Meng (2026) sur 200 applis vibe-codées éclaire le cas : 91 % ont au moins une vulnérabilité, 65,8 % des failles sont critiques ou hautes, et la CVE-2025-48757 (CVSS 9,3) vise la stack Lovable + Supabase.
+
+L'étape Commit synchronise Lovable vers GitHub : l'appli obtient un repo, un propriétaire (CODEOWNERS) et une ligne dans l'inventaire (ISO 27001 A.5.9). Trois garde-fous suivent : Copilot code review sur chaque pull request, secret scanning avec push protection, Dependabot et dependency review avec fail-on-severity: high. La règle vit dans le workflow plutôt que dans le chat, où la compaction du contexte l'efface.
+
+L'étape Comply distingue déclaratif et preuve : un log de workflow vaut information documentée (clause 7.5). Trois tâches restent humaines : classer les données, relire ce qui touche aux accès, former le maker à demander de l'aide.
+
+**À retenir**
+
+- 91 % des 200 applis vibe-codées auditées présentent au moins une vulnérabilité
+- Synchroniser vers GitHub rend l'appli visible : repo, CODEOWNERS, secret scanning, Dependabot, Copilot code review
+- Un log de workflow est une preuve ; un questionnaire coché n'est qu'une déclaration
+
 ## Ressources citées dans les slides
 
 Références de la slide « Références » :

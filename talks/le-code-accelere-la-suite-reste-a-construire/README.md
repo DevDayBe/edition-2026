@@ -5,6 +5,22 @@
 
 Déposez ici votre présentation (PDF + fichier source `.pptx`/`.key`) et tout contenu partageable (liens, code, ressources).
 
+## Résumé
+
+> ✨ Résumé généré automatiquement par une IA à partir des slides déposées. Il peut contenir des imprécisions : les slides font foi.
+
+Damien Cavaillès part d'une scène familière : mercredi, tous les tickets du sprint sont fermés grâce à un agent de code, et personne n'ose le dire au stand-up. Une roadmap d'un an livrée en trois mois, des développeurs six fois plus rapides : la keynote demande ce qui se passe ensuite. Les clients doivent absorber les changements, le support répond aux questions, et le management revoit la prochaine embauche. L'exemple d'Airbnb, qui livre en continu mais présente les nouveautés deux fois par an, et celui d'un SaaS où « croissance + marge EBITDA = 40 » montrent comment la productivité se transforme en pari sur des équipes réduites.
+
+Le talk observe ensuite pourquoi, avec le même agent, une équipe gagne du temps et une autre non : accès des agents aux APIs, docs à jour, CI sélective, déploiement continu fiable, revues IA de confiance. Garder cinq développeurs permet de construire les outils partagés que réclame la mesure d'un changement : feature flags, A/B testing, KPIs, sauvegardes testées.
+
+Il imagine enfin un logiciel sans interface statique, assemblée à la demande (Accor, Home Assistant, l'agent prévu par Airbnb en 2027), et interroge la fiabilité des données affichées.
+
+**À retenir**
+
+- Coder six fois plus vite déplace le problème vers les clients, le support et la mise en production
+- Le même agent fait gagner du temps ou rien selon l'outillage de l'équipe : APIs, docs, CI, déploiement, revues
+- Garder les développeurs pour bâtir les outils partagés et préparer des interfaces assemblées à la demande
+
 ## Ressources citées dans les slides
 
 Liens cités dans la présentation (page du PDF ou numéro de slide) :

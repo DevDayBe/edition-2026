@@ -13,9 +13,19 @@ Vous avez donné un talk au DevDay 2026 ? Merci ! Voici comment partager vos sli
 - du **code d’exemple**, un lien vers votre dépôt, des ressources complémentaires (articles, outils, lectures) ;
 - un `README.md` personnalisé dans votre dossier si vous voulez ajouter du contexte, des liens ou un résumé.
 
-### Ressources et liens dans le `README.md`
+### Résumé, ressources et liens dans le `README.md`
 
-Deux sections du `README.md` de votre dossier sont reprises telles quelles sur la page de votre talk :
+Trois sections du `README.md` de votre dossier sont reprises sur la page de votre talk :
+
+```markdown
+## Résumé
+
+> ✨ Résumé généré automatiquement par une IA à partir des slides déposées. Il peut contenir des imprécisions : les slides font foi.
+
+Deux ou trois paragraphes… (nous en générons un automatiquement à partir de vos slides ;
+corrigez-le ou remplacez-le librement — si vous retirez l'encart ci-dessus, pensez à le
+garder tant que le texte reste celui de l'IA.)
+```
 
 ```markdown
 ## Ressources citées dans les slides
