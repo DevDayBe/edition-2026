@@ -79,6 +79,28 @@ function listFiles(dir, base = '') {
 const speakerPhoto = (id) =>
   fs.existsSync(path.join(site, 'static', 'img', 'speakers', `${id}.jpg`)) ? `/img/speakers/${id}.jpg` : null;
 
+// Sessionize crée parfois deux profils pour la même personne (un par session) :
+// on fusionne par nom normalisé. Le profil « principal » est celui qui a un portrait devday.be,
+// sinon celui qui a le plus de liens ; les autres ids sont redirigés vers lui.
+const normName = (n) => n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
+const devdayPathEarly = path.join(site, 'data', 'devday-speakers.json');
+const devdayEarly = fs.existsSync(devdayPathEarly) ? JSON.parse(fs.readFileSync(devdayPathEarly, 'utf8')) : {};
+const aliasOf = {};
+{
+  const groups = {};
+  for (const p of speakersRaw) (groups[normName(p.fullName)] ??= []).push(p);
+  for (const g of Object.values(groups)) {
+    if (g.length < 2) continue;
+    const score = (p) => (devdayEarly[p.id]?.portrait ? 100 : 0) + (p.links?.length ?? 0);
+    const main = [...g].sort((a, b) => score(b) - score(a))[0];
+    for (const p of g) if (p !== main) {
+      aliasOf[p.id] = main.id;
+      // liens du doublon absents du principal
+      main.links = [...(main.links ?? []), ...(p.links ?? []).filter((l) => !(main.links ?? []).some((m) => m.url === l.url))];
+    }
+  }
+}
+const canonical = (id) => aliasOf[id] ?? id;
 const speakersById = Object.fromEntries(speakersRaw.map((p) => [p.id, p]));
 // Portraits « présentation », entreprise et logo repris de devday.be (data/devday-speakers.json, images dans static/img/portraits|companies)
 const devdayPath = path.join(site, 'data', 'devday-speakers.json');
@@ -214,12 +236,12 @@ const talks = sessionsRaw
       startsAt: localTime(s.startsAt),
       endsAt: localTime(s.endsAt),
       speakers: s.speakers.map((sp) => ({
-        id: sp.id,
-        name: sp.name,
-        tagline: speakersById[sp.id]?.tagLine ?? '',
-        photo: speakerPhoto(sp.id),
-        ...fromDevday(sp.id),
-        links: mergeLinks(sessionizeLinks(speakersById[sp.id]), extras.speakerLinks[sp.name] ?? []),
+        id: canonical(sp.id),
+        name: speakersById[canonical(sp.id)]?.fullName ?? sp.name,
+        tagline: speakersById[canonical(sp.id)]?.tagLine ?? '',
+        photo: speakerPhoto(canonical(sp.id)) ?? speakerPhoto(sp.id),
+        ...fromDevday(canonical(sp.id)),
+        links: mergeLinks(sessionizeLinks(speakersById[canonical(sp.id)]), extras.speakerLinks[sp.name] ?? []),
       })),
       resources: extras.resources,
       summary: extras.summary,
@@ -245,6 +267,7 @@ function sp0(s) {
 }
 
 const speakers = speakersRaw
+  .filter((p) => !aliasOf[p.id])
   .map((p) => ({
     id: p.id,
     name: p.fullName,
@@ -347,6 +370,6 @@ import Talk from '@site/src/components/Talk';
   );
 }
 
-console.log(`✔ ${stats.talks} talks (${stats.talksWithFiles} avec fichiers, ${stats.files} fichiers), ${stats.speakers} speakers, ${stats.summaries} résumés`);
+console.log(`✔ ${stats.talks} talks (${stats.talksWithFiles} avec fichiers, ${stats.files} fichiers), ${stats.speakers} speakers, ${stats.summaries} résumés${Object.keys(aliasOf).length ? `, ${Object.keys(aliasOf).length} profil(s) Sessionize fusionné(s)` : ''}`);
 const missing = talks.filter((t) => !t.folderExists);
 if (missing.length) console.warn(`⚠ dossiers talks/ manquants : ${missing.map((t) => t.slug).join(', ')}`);
