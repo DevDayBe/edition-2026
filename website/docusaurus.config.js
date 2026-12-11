@@ -76,6 +76,7 @@ const config = {
           {to: '/docs/agenda', label: 'Agenda', position: 'left'},
           {to: '/docs/speakers', label: 'Speakers', position: 'left'},
           {to: '/docs/sponsors', label: 'Sponsors', position: 'left'},
+          {to: '/docs/presse', label: 'Presse', position: 'left'},
           {to: '/docs/organisateurs', label: 'Organisateurs', position: 'left'},
           {to: '/docs/contribuer', label: 'Déposer vos slides', position: 'right', className: 'navbar__cta'},
           {href: 'https://github.com/DevDayBe/edition-2026', label: 'GitHub', position: 'right'},

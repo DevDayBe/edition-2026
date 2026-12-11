@@ -80,6 +80,13 @@ const speakerPhoto = (id) =>
   fs.existsSync(path.join(site, 'static', 'img', 'speakers', `${id}.jpg`)) ? `/img/speakers/${id}.jpg` : null;
 
 const speakersById = Object.fromEntries(speakersRaw.map((p) => [p.id, p]));
+// Portraits « présentation », entreprise et logo repris de devday.be (data/devday-speakers.json, images dans static/img/portraits|companies)
+const devdayPath = path.join(site, 'data', 'devday-speakers.json');
+const devday = fs.existsSync(devdayPath) ? JSON.parse(fs.readFileSync(devdayPath, 'utf8')) : {};
+const fromDevday = (id) => {
+  const d = devday[id] ?? {};
+  return {portrait: d.portrait ?? null, company: d.company ?? '', companyLogo: d.companyLogo ?? null, devdayUrl: d.devdayUrl ?? null};
+};
 
 // ---- liens « retrouver le speaker » (Sessionize) ----
 const LINK_LABEL = {LinkedIn: 'LinkedIn', Twitter: 'X', Blog: 'Blog', Company_Website: 'Entreprise'};
@@ -211,6 +218,7 @@ const talks = sessionsRaw
         name: sp.name,
         tagline: speakersById[sp.id]?.tagLine ?? '',
         photo: speakerPhoto(sp.id),
+        ...fromDevday(sp.id),
         links: mergeLinks(sessionizeLinks(speakersById[sp.id]), extras.speakerLinks[sp.name] ?? []),
       })),
       resources: extras.resources,
@@ -245,11 +253,12 @@ const speakers = speakersRaw
     tagline: p.tagLine ?? '',
     bio: p.bio ?? '',
     photo: speakerPhoto(p.id),
+    ...fromDevday(p.id),
     links: mergeLinks(sessionizeLinks(p), talks.flatMap((t) => t.speakers.filter((x) => x.id === p.id).flatMap((x) => x.links))),
     talks: talks.filter((t) => t.speakers.some((x) => x.id === p.id)).map((t) => ({id: t.id, slug: t.slug, title: t.title, parcours: t.parcours})),
   }))
   .filter((p) => p.talks.length)
-  .sort((a, b) => a.lastName.localeCompare(b.lastName, 'fr') || a.firstName.localeCompare(b.firstName, 'fr'));
+  .sort((a, b) => a.firstName.localeCompare(b.firstName, 'fr') || a.lastName.localeCompare(b.lastName, 'fr')); // tri par prénom, comme le line-up de devday.be
 
 const stats = {
   talks: talks.length,

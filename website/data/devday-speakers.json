@@ -1,0 +1,413 @@
+{
+ "670051be-c71b-4f44-b4d8-e46aa3365387": {
+  "name": "Adrien Clerbois",
+  "devdayUrl": "https://www.devday.be/speakers/adrien-clerbois",
+  "portrait": "/img/portraits/670051be-c71b-4f44-b4d8-e46aa3365387.avif",
+  "company": "Sense of Tech",
+  "companyLogo": "/img/companies/sense-of-tech.avif"
+ },
+ "f954e1df-a598-449a-a7ac-38f7d4562afb": {
+  "name": "Alexandra Zakharova",
+  "devdayUrl": "https://www.devday.be/speakers/alexandra-zakharova",
+  "portrait": "/img/portraits/f954e1df-a598-449a-a7ac-38f7d4562afb.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "8b288226-e5f2-42db-876d-c81bba6b1498": {
+  "name": "Alexandre Nédélec",
+  "devdayUrl": "https://www.devday.be/speakers/alexandre-nedelec",
+  "portrait": "/img/portraits/8b288226-e5f2-42db-876d-c81bba6b1498.avif",
+  "company": "Avanade",
+  "companyLogo": "/img/companies/avanade.avif"
+ },
+ "d779513e-034c-4279-be7b-1f224071cae4": {
+  "name": "Alexis Conia",
+  "devdayUrl": "https://www.devday.be/speakers/alexis-conia",
+  "portrait": "/img/portraits/d779513e-034c-4279-be7b-1f224071cae4.png",
+  "company": "Conexiiv",
+  "companyLogo": "/img/companies/conexiiv.png"
+ },
+ "a3ea377d-55c7-4b87-aa69-46b4e5f0baab": {
+  "name": "Arthur Decugniere",
+  "devdayUrl": "https://www.devday.be/speakers/arthur-decugniere",
+  "portrait": "/img/portraits/a3ea377d-55c7-4b87-aa69-46b4e5f0baab.png",
+  "company": "Superfastcoders",
+  "companyLogo": "/img/companies/superfastcoders.png"
+ },
+ "e7fcc9aa-e384-44be-b5c4-564fa5a81892": {
+  "name": "Asmae Yadaoui",
+  "devdayUrl": "https://www.devday.be/speakers/asmae-yadaoui",
+  "portrait": "/img/portraits/e7fcc9aa-e384-44be-b5c4-564fa5a81892.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "b1d0a206-55f8-4a14-87fb-a0e8d97c0323": {
+  "name": "Benjamin Talmard",
+  "devdayUrl": "https://www.devday.be/speakers/benjamin-talmard",
+  "portrait": "/img/portraits/b1d0a206-55f8-4a14-87fb-a0e8d97c0323.avif"
+ },
+ "1811ff33-f3cf-411f-a781-2df19fc4c233": {
+  "name": "Boubacar Barry",
+  "devdayUrl": "https://www.devday.be/speakers/boubacar-barry",
+  "portrait": "/img/portraits/1811ff33-f3cf-411f-a781-2df19fc4c233.avif"
+ },
+ "a0ca73d4-75b7-48d6-b040-741231a77c3a": {
+  "name": "Brecht De Ruyte",
+  "devdayUrl": "https://www.devday.be/speakers/brecht-de-ruyte",
+  "portrait": "/img/portraits/a0ca73d4-75b7-48d6-b040-741231a77c3a.avif",
+  "company": "iO",
+  "companyLogo": "/img/companies/io.avif"
+ },
+ "a5b9ca0d-aa38-42b9-8d8a-b3d03007c662": {
+  "name": "Carlos da Silva",
+  "devdayUrl": "https://www.devday.be/speakers/carlos-da-silva",
+  "portrait": "/img/portraits/a5b9ca0d-aa38-42b9-8d8a-b3d03007c662.avif",
+  "company": "itsme",
+  "companyLogo": "/img/companies/itsme.avif"
+ },
+ "00c76e43-e435-4ee5-997a-7f20ec10442b": {
+  "name": "Christophe Camerlynck",
+  "devdayUrl": "https://www.devday.be/speakers/christophe-camerlynck",
+  "portrait": "/img/portraits/00c76e43-e435-4ee5-997a-7f20ec10442b.png",
+  "company": "OpSee",
+  "companyLogo": "/img/companies/opsee.png"
+ },
+ "6bd79ef2-920e-47b2-97bd-2854d7769adc": {
+  "name": "Christophe Gigax",
+  "devdayUrl": "https://www.devday.be/speakers/christophe-gigax",
+  "portrait": "/img/portraits/6bd79ef2-920e-47b2-97bd-2854d7769adc.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "10cc1b84-8fe3-47a9-8234-d38d673f9fcc": {
+  "name": "Christophe Montoisy",
+  "devdayUrl": "https://www.devday.be/speakers/christophe-montoisy",
+  "portrait": "/img/portraits/10cc1b84-8fe3-47a9-8234-d38d673f9fcc.png",
+  "company": "Mecatech",
+  "companyLogo": "/img/companies/mecatech.svg"
+ },
+ "62706aaf-aadc-4538-9f39-70f5afb4cf0b": {
+  "name": "Christophe Nasarre",
+  "devdayUrl": "https://www.devday.be/speakers/christophe-nasarre",
+  "portrait": "/img/portraits/62706aaf-aadc-4538-9f39-70f5afb4cf0b.avif",
+  "company": "Datadog",
+  "companyLogo": "/img/companies/datadog.avif"
+ },
+ "857a13ec-38d8-41b9-b071-4a70ac551213": {
+  "name": "Christophe Troessaert",
+  "devdayUrl": "https://www.devday.be/speakers/christophe-troessaert",
+  "portrait": "/img/portraits/857a13ec-38d8-41b9-b071-4a70ac551213.avif",
+  "company": "Sparkx IT",
+  "companyLogo": "/img/companies/sparkx-it.avif"
+ },
+ "9763f193-8d05-4fe9-9f81-be6b97c4a3a0": {
+  "name": "Claudio Argento",
+  "devdayUrl": "https://www.devday.be/speakers/claudio-argento",
+  "portrait": "/img/portraits/9763f193-8d05-4fe9-9f81-be6b97c4a3a0.png",
+  "company": "LaFirme.Finance",
+  "companyLogo": "/img/companies/lafirme-finance.png"
+ },
+ "75bac9bc-d845-4125-97e6-af22222218f9": {
+  "name": "Clément Serafin",
+  "devdayUrl": "https://www.devday.be/speakers/clement-serafin",
+  "portrait": "/img/portraits/75bac9bc-d845-4125-97e6-af22222218f9.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.png"
+ },
+ "0e1a5984-7896-44d0-a3b9-bcfdc0731063": {
+  "name": "Come Redon",
+  "devdayUrl": "https://www.devday.be/speakers/come-redon",
+  "portrait": "/img/portraits/0e1a5984-7896-44d0-a3b9-bcfdc0731063.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "110297b5-ec31-461e-a538-92beeeeff6ae": {
+  "name": "Damien Cavaillès",
+  "devdayUrl": "https://www.devday.be/speakers/damien-cavailles",
+  "portrait": "/img/portraits/110297b5-ec31-461e-a538-92beeeeff6ae.avif",
+  "company": "Saleté Sincère",
+  "companyLogo": "/img/companies/salete-sincere.avif"
+ },
+ "4490c811-c3d2-4022-96dc-d5e51959ec20": {
+  "name": "David Rousset",
+  "devdayUrl": "https://www.devday.be/speakers/david-rousset",
+  "portrait": "/img/portraits/4490c811-c3d2-4022-96dc-d5e51959ec20.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "58b7e053-0d87-4bbc-a0c5-fb03e0b34166": {
+  "name": "Denis Voituron",
+  "devdayUrl": "https://www.devday.be/speakers/denis-voituron",
+  "portrait": "/img/portraits/58b7e053-0d87-4bbc-a0c5-fb03e0b34166.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "aa11f8fa-8012-4add-bbbd-796588b2f9f1": {
+  "name": "Dilnoza Shaumarova",
+  "devdayUrl": "https://www.devday.be/speakers/dilnoza-shaumarova",
+  "portrait": "/img/portraits/aa11f8fa-8012-4add-bbbd-796588b2f9f1.avif",
+  "company": "delaware BeLux",
+  "companyLogo": "/img/companies/delaware-belux.avif"
+ },
+ "1e8cc1d2-750e-4d53-91a7-5ff2a834dbde": {
+  "name": "Fabian Vilers",
+  "devdayUrl": "https://www.devday.be/speakers/fabian-vilers",
+  "portrait": "/img/portraits/1e8cc1d2-750e-4d53-91a7-5ff2a834dbde.avif"
+ },
+ "1d9d8007-2f4d-45f0-8742-931ff781a01f": {
+  "name": "Fairouz Elhalmadi",
+  "devdayUrl": "https://www.devday.be/speakers/fairouz-elhalmadi",
+  "portrait": "/img/portraits/1d9d8007-2f4d-45f0-8742-931ff781a01f.png",
+  "company": "Forecast COnsulting",
+  "companyLogo": "/img/companies/forecast-consulting.png"
+ },
+ "1b64de30-f198-4947-a8dd-dd0c3aabf9e2": {
+  "name": "Federico Fregosi",
+  "devdayUrl": "https://www.devday.be/speakers/federico-fregosi",
+  "portrait": "/img/portraits/1b64de30-f198-4947-a8dd-dd0c3aabf9e2.avif",
+  "company": "Wise",
+  "companyLogo": "/img/companies/wise.avif"
+ },
+ "fbbc3c82-9776-46ee-9432-193dffefa987": {
+  "name": "Frederic Carbonnelle",
+  "devdayUrl": "https://www.devday.be/speakers/frederic-carbonnelle",
+  "portrait": "/img/portraits/fbbc3c82-9776-46ee-9432-193dffefa987.avif",
+  "company": "Sparkle.tech",
+  "companyLogo": "/img/companies/sparkle-tech.avif"
+ },
+ "660199e8-6b76-4bdf-8966-9f338e7b0fbf": {
+  "name": "Hugues Mertens",
+  "devdayUrl": "https://www.devday.be/speakers/hugues-mertens",
+  "portrait": "/img/portraits/660199e8-6b76-4bdf-8966-9f338e7b0fbf.avif",
+  "company": "about IT",
+  "companyLogo": "/img/companies/about-it.avif"
+ },
+ "b645b7c0-1f37-4b07-b5ce-49c12a21bdcf": {
+  "name": "Jean-Dominique Quinet",
+  "devdayUrl": "https://www.devday.be/speakers/jean-dominique-quinet",
+  "portrait": "/img/portraits/b645b7c0-1f37-4b07-b5ce-49c12a21bdcf.png",
+  "company": "5th Floor",
+  "companyLogo": "/img/companies/5th-floor.png"
+ },
+ "b9fd66e6-cac1-4f90-add2-f49fad179fa9": {
+  "name": "Jean-François Le Foll",
+  "devdayUrl": "https://www.devday.be/speakers/jean-francois-le-foll",
+  "portrait": "/img/portraits/b9fd66e6-cac1-4f90-add2-f49fad179fa9.png",
+  "company": "Forecast Consulting",
+  "companyLogo": "/img/companies/forecast-consulting.png"
+ },
+ "e95fb4f0-d5f1-48a0-bb07-e0b9aa5bc820": {
+  "name": "Jérôme Derboven",
+  "devdayUrl": "https://www.devday.be/speakers/jerome-derboven",
+  "portrait": "/img/portraits/e95fb4f0-d5f1-48a0-bb07-e0b9aa5bc820.avif"
+ },
+ "7e1b3f0b-ff3e-4401-8cfd-3d35d008aff9": {
+  "name": "Jonathan Barette",
+  "devdayUrl": "https://www.devday.be/speakers/jonathan-barette",
+  "portrait": "/img/portraits/7e1b3f0b-ff3e-4401-8cfd-3d35d008aff9.avif",
+  "company": "Rossel",
+  "companyLogo": "/img/companies/rossel.avif"
+ },
+ "d6cbc1e9-91dc-4fff-996c-5167be061a0a": {
+  "name": "Julien Huang",
+  "devdayUrl": "https://www.devday.be/speakers/julien-huang",
+  "portrait": "/img/portraits/d6cbc1e9-91dc-4fff-996c-5167be061a0a.avif",
+  "company": "Chromatic",
+  "companyLogo": "/img/companies/chromatic.avif"
+ },
+ "526d716b-dfba-49ba-88c5-104805dad1c9": {
+  "name": "Kevin Trelohan",
+  "devdayUrl": "https://www.devday.be/speakers/kevin-trelohan",
+  "portrait": "/img/portraits/526d716b-dfba-49ba-88c5-104805dad1c9.avif",
+  "company": "Modernize",
+  "companyLogo": "/img/companies/modernize.avif"
+ },
+ "f65ba841-c138-4124-bed5-fdb778ddc7aa": {
+  "name": "Kilian Valkhof",
+  "devdayUrl": "https://www.devday.be/speakers/kilian-valkhof",
+  "portrait": "/img/portraits/f65ba841-c138-4124-bed5-fdb778ddc7aa.avif",
+  "company": "Polypane",
+  "companyLogo": "/img/companies/polypane.avif"
+ },
+ "a4ef7f45-2b37-43b8-afef-ed3816f8cab8": {
+  "name": "Kurt Callewaert",
+  "devdayUrl": "https://www.devday.be/speakers/kurt-callewaert",
+  "portrait": "/img/portraits/a4ef7f45-2b37-43b8-afef-ed3816f8cab8.png",
+  "company": "Capyx",
+  "companyLogo": "/img/companies/capyx.png"
+ },
+ "c5cf0a05-6ba1-4239-bfd9-7f9bacfda8ac": {
+  "name": "Loïc Magnette",
+  "devdayUrl": "https://www.devday.be/speakers/loic-magnette",
+  "portrait": "/img/portraits/c5cf0a05-6ba1-4239-bfd9-7f9bacfda8ac.avif",
+  "company": "Oniryx",
+  "companyLogo": "/img/companies/oniryx.svg"
+ },
+ "236d68a0-0fc3-478c-b1ed-8577dca0ed46": {
+  "name": "Manuel Doncel Martos",
+  "devdayUrl": "https://www.devday.be/speakers/manuel-doncel-martos",
+  "portrait": "/img/portraits/236d68a0-0fc3-478c-b1ed-8577dca0ed46.avif",
+  "company": "ING",
+  "companyLogo": "/img/companies/ing.avif"
+ },
+ "4a08fb77-564d-4974-88e8-728f71435bcf": {
+  "name": "Mario Acebes",
+  "devdayUrl": "https://www.devday.be/speakers/mario-acebes",
+  "portrait": "/img/portraits/4a08fb77-564d-4974-88e8-728f71435bcf.avif",
+  "company": "MACC",
+  "companyLogo": "/img/companies/macc.svg"
+ },
+ "474f6b4d-ec30-42c3-9b33-b05e63c0a54d": {
+  "name": "Martin Lisen",
+  "devdayUrl": "https://www.devday.be/speakers/martin-lisen",
+  "portrait": "/img/portraits/474f6b4d-ec30-42c3-9b33-b05e63c0a54d.avif"
+ },
+ "d5057208-2beb-4d2c-b1d9-5c95a45f04ff": {
+  "name": "Massimo Crippa",
+  "devdayUrl": "https://www.devday.be/speakers/massimo-crippa",
+  "portrait": "/img/portraits/d5057208-2beb-4d2c-b1d9-5c95a45f04ff.avif",
+  "company": "Codit",
+  "companyLogo": "/img/companies/codit.avif"
+ },
+ "33745a15-493c-4a0f-9702-b86029b25adb": {
+  "name": "Melanie Guittet",
+  "devdayUrl": "https://www.devday.be/speakers/melanie-guittet",
+  "portrait": "/img/portraits/33745a15-493c-4a0f-9702-b86029b25adb.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "489b1a64-23f3-4c56-b528-86e5e68e6657": {
+  "name": "Mitsuru Furuta",
+  "devdayUrl": "https://www.devday.be/speakers/mitsuru-furuta",
+  "portrait": "/img/portraits/489b1a64-23f3-4c56-b528-86e5e68e6657.avif"
+ },
+ "7ce67ac1-ab83-4f8d-a213-d404e2b64f3b": {
+  "name": "Nathan Puozzo",
+  "devdayUrl": "https://www.devday.be/speakers/nathan-puozzo",
+  "portrait": "/img/portraits/7ce67ac1-ab83-4f8d-a213-d404e2b64f3b.png",
+  "company": "Addmire / UMONS",
+  "companyLogo": "/img/companies/addmire-umons.png"
+ },
+ "b6efd4b5-0a4b-4597-bc3c-ecbd6297e136": {
+  "name": "Nicolas Robert",
+  "devdayUrl": "https://www.devday.be/speakers/nicolas-robert",
+  "portrait": "/img/portraits/b6efd4b5-0a4b-4597-bc3c-ecbd6297e136.avif",
+  "company": "CHANEL",
+  "companyLogo": "/img/companies/chanel.svg"
+ },
+ "6c2163fd-04ca-4f63-ab32-cc38016653c4": {
+  "name": "Nils Hamel",
+  "devdayUrl": "https://www.devday.be/speakers/nils-hamel",
+  "portrait": "/img/portraits/6c2163fd-04ca-4f63-ab32-cc38016653c4.avif",
+  "company": "Modernize",
+  "companyLogo": "/img/companies/modernize.avif"
+ },
+ "e3071338-11da-4a00-886f-7888cab54e62": {
+  "name": "Nolan Closterman",
+  "devdayUrl": "https://www.devday.be/speakers/nolan-closterman",
+  "portrait": "/img/portraits/e3071338-11da-4a00-886f-7888cab54e62.avif",
+  "company": "The Pod",
+  "companyLogo": "/img/companies/the-pod.png"
+ },
+ "9f52afd4-fe6b-479b-aa88-0ece05a4f21f": {
+  "name": "Philippe Didiergeorges",
+  "devdayUrl": "https://www.devday.be/speakers/philippe-didiergeorges",
+  "portrait": "/img/portraits/9f52afd4-fe6b-479b-aa88-0ece05a4f21f.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "e93a1c68-b8cd-42bd-9928-d39dd08028e0": {
+  "name": "Philippe Vlérick",
+  "devdayUrl": "https://www.devday.be/speakers/philippe-vlerick",
+  "portrait": "/img/portraits/e93a1c68-b8cd-42bd-9928-d39dd08028e0.avif",
+  "company": "Worldline",
+  "companyLogo": "/img/companies/worldline.avif"
+ },
+ "3e927779-9c24-4510-88b2-798714f09f57": {
+  "name": "Pierre Devillers",
+  "devdayUrl": "https://www.devday.be/speakers/pierre-devillers",
+  "portrait": "/img/portraits/3e927779-9c24-4510-88b2-798714f09f57.png"
+ },
+ "5b9965f3-30fa-44cd-89a3-f3210946c424": {
+  "name": "Pierre Poliakoff",
+  "devdayUrl": "https://www.devday.be/speakers/pierre-poliakoff",
+  "portrait": "/img/portraits/5b9965f3-30fa-44cd-89a3-f3210946c424.avif",
+  "company": "Thales Alenia Space",
+  "companyLogo": "/img/companies/thales-alenia-space.avif"
+ },
+ "36078862-3949-443a-83ad-f7ce2ddea8a4": {
+  "name": "Quentin Delière",
+  "devdayUrl": "https://www.devday.be/speakers/quentin-deliere",
+  "portrait": "/img/portraits/36078862-3949-443a-83ad-f7ce2ddea8a4.avif",
+  "company": "DT Services and Consulting",
+  "companyLogo": "/img/companies/dt-services-and-consulting.avif"
+ },
+ "1bae7437-2ec1-4a32-8e30-c41d6554dfa2": {
+  "name": "Renaud Dumont",
+  "devdayUrl": "https://www.devday.be/speakers/renaud-dumont",
+  "portrait": "/img/portraits/1bae7437-2ec1-4a32-8e30-c41d6554dfa2.avif",
+  "company": "Sparkle.tech",
+  "companyLogo": "/img/companies/sparkle-tech.avif"
+ },
+ "ad6c4e20-7870-4c41-9df5-526529b97d1e": {
+  "name": "Renaud Hoyoux",
+  "devdayUrl": "https://www.devday.be/speakers/renaud-hoyoux",
+  "portrait": "/img/portraits/ad6c4e20-7870-4c41-9df5-526529b97d1e.png",
+  "company": "SFEIR Belgium",
+  "companyLogo": "/img/companies/sfeir-belgium.png"
+ },
+ "886cea69-8fd9-4e1e-a093-96d0febbf4ea": {
+  "name": "Saikou Barry",
+  "devdayUrl": "https://www.devday.be/speakers/saikou-barry",
+  "portrait": "/img/portraits/886cea69-8fd9-4e1e-a093-96d0febbf4ea.avif"
+ },
+ "1b7aeb6b-0c97-49f8-b19a-6ffbcb9a44c7": {
+  "name": "Salah Fouraq",
+  "devdayUrl": "https://www.devday.be/speakers/salah-fouraq",
+  "portrait": "/img/portraits/1b7aeb6b-0c97-49f8-b19a-6ffbcb9a44c7.avif",
+  "company": "Hager",
+  "companyLogo": "/img/companies/hager.avif"
+ },
+ "6d980d6c-2356-4537-8c45-c168f08f8789": {
+  "name": "Sam Vanhoutte",
+  "devdayUrl": "https://www.devday.be/speakers/sam-vanhoutte",
+  "portrait": "/img/portraits/6d980d6c-2356-4537-8c45-c168f08f8789.avif",
+  "company": "Libelo - selfemployed",
+  "companyLogo": "/img/companies/libelo-selfemployed.avif"
+ },
+ "9356fb73-454c-4f2e-9d33-6797e30f1706": {
+  "name": "Sandra Bousquet",
+  "devdayUrl": "https://www.devday.be/speakers/sandra-bousquet",
+  "portrait": "/img/portraits/9356fb73-454c-4f2e-9d33-6797e30f1706.avif",
+  "company": "CHEOPS TECHNOLOGY",
+  "companyLogo": "/img/companies/cheops-technology.avif"
+ },
+ "66284439-960f-44a7-bded-1f39dcd5df35": {
+  "name": "Sébastien Pertus",
+  "devdayUrl": "https://www.devday.be/speakers/sebastien-pertus",
+  "portrait": "/img/portraits/66284439-960f-44a7-bded-1f39dcd5df35.avif",
+  "company": "Microsoft",
+  "companyLogo": "/img/companies/microsoft.svg"
+ },
+ "2532a3ba-4b44-4902-9262-1e9b3d979e16": {
+  "name": "Stéphane Philippart",
+  "devdayUrl": "https://www.devday.be/speakers/stephane-philippart",
+  "portrait": "/img/portraits/2532a3ba-4b44-4902-9262-1e9b3d979e16.avif",
+  "company": "OVHcloud",
+  "companyLogo": "/img/companies/ovhcloud.avif"
+ },
+ "9659dc64-eda7-47d8-8e1a-b2dd6cc47eb3": {
+  "name": "Thomas Sougné",
+  "devdayUrl": "https://www.devday.be/speakers/thomas-sougne",
+  "portrait": "/img/portraits/9659dc64-eda7-47d8-8e1a-b2dd6cc47eb3.png",
+  "company": "SBS",
+  "companyLogo": "/img/companies/sbs.png"
+ },
+ "a0a8da62-e376-4c3a-a0c4-568c4c09ff52": {
+  "name": "Xavier Noya",
+  "devdayUrl": "https://www.devday.be/speakers/xavier-noya",
+  "portrait": "/img/portraits/a0a8da62-e376-4c3a-a0c4-568c4c09ff52.avif",
+  "company": "Betclic",
+  "companyLogo": "/img/companies/betclic.avif"
+ }
+}

@@ -1,6 +1,6 @@
 ---
 title: Déposer vos slides
-sidebar_position: 6
+sidebar_position: 7
 description: Comment ajouter vos slides, votre code et vos ressources au dépôt de l’édition 2026.
 ---
 

@@ -9,6 +9,7 @@ import parcours from '@site/src/data/parcours.json';
 import talks from '@site/src/data/talks.json';
 import SponsorGrid from '@site/src/components/SponsorGrid';
 import OrganizerGrid from '@site/src/components/OrganizerGrid';
+import PressList from '@site/src/components/PressList';
 import {TalkCard} from '@site/src/components/TalkList';
 import ui from '@site/src/components/ui.module.css';
 import styles from './index.module.css';
@@ -128,6 +129,17 @@ export default function Home() {
           </Link>
         }>
         <SponsorGrid tiers={['Platinum', 'Gold', 'Silver']} />
+      </Section>
+
+      <Section
+        kicker="Ils parlent du DevDay"
+        title="Dans la presse"
+        action={
+          <Link className="button button--outline button--secondary" to="/docs/presse">
+            Tous les articles
+          </Link>
+        }>
+        <PressList limit={3} />
       </Section>
 
       <Section kicker="Un collectif d’acteurs de la tech belge" title="Les organisateurs">

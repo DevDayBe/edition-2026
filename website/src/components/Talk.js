@@ -1,8 +1,18 @@
 import React, {useState} from 'react';
 import Link from '@docusaurus/Link';
 import talks from '@site/src/data/talks.json';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './ui.module.css';
 import {Avatar, Chip, ParcoursChip, fileKind, formatLabel, formatSize} from './common';
+
+function CompanyChip({s}) {
+  const logo = useBaseUrl(s.companyLogo);
+  return (
+    <span className={styles.companyChip} title={s.company}>
+      <img src={logo} alt={s.company} loading="lazy" />
+    </span>
+  );
+}
 
 export default function Talk({id}) {
   const t = talks.find((x) => x.id === id);
@@ -32,7 +42,7 @@ export default function Talk({id}) {
         {t.speakers.map((s) => (
           <div key={s.id} className={styles.speaker}>
             <Link to={`/docs/speakers#${s.id}`} className={styles.speakerMain}>
-              <Avatar photo={s.photo} name={s.name} />
+              <Avatar photo={s.portrait ?? s.photo} name={s.name} />
               <span>
                 <span className={styles.speakerName}>{s.name}</span>
                 {s.tagline && (
@@ -43,8 +53,9 @@ export default function Talk({id}) {
                 )}
               </span>
             </Link>
-            {s.links?.length > 0 && (
+            {(s.company || s.links?.length > 0) && (
               <span className={styles.speakerSocial}>
+                {s.companyLogo && <CompanyChip s={s} />}
                 {s.links.map((l) => (
                   <a key={l.url} href={l.url} rel="noopener" title={`${s.name} sur ${l.label}`}>
                     {l.label}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "trends",
+    "media": "Trends-Tendances",
+    "logo": "/img/press/trends.svg",
+    "date": "2026-10-29",
+    "author": "",
+    "title": "Le DevDay attend 1000 participants à Mons et s’ouvre aux dirigeants",
+    "teaser": "Trends-Tendances annonce la 13e édition du DevDay au Palais des Congrès de Mons le 3 décembre 2026 : près de 1 000 participants attendus et, pour la première fois, un parcours dédié aux dirigeants d’entreprise (Executives).",
+    "url": "https://trends.levif.be/a-la-une/tech/le-devday-attend-1000-participants-a-mons-et-souvre-aux-dirigeants/"
+  },
+  {
+    "id": "lavenir",
+    "media": "L’Avenir",
+    "logo": "/img/press/lavenir.svg",
+    "date": "2026-10-30",
+    "author": "Emeline Berlier",
+    "title": "Pour sa 13e édition, le DevDay s’apprête à accueillir 1000 participants et s’ouvre pour la première fois aux dirigeants d’entreprise",
+    "teaser": "« L’événement se tiendra le 3 décembre prochain au Palais des Congrès. Le DevDay revient au Palais des Congrès de Mons le 3 décembre, avec près de 1 000… »",
+    "url": "https://www.lavenir.net/regions/mons-centre/mons/2026/10/30/pour-sa-13e-edition-le-devday-sapprete-a-accueillir-1000-participants-et-souvre-pour-la-premiere-fois-aux-dirigeants-dentreprise-VEOVNNAJJ5CJBE4IJPMJKP2RKQ/"
+  },
+  {
+    "id": "dh",
+    "media": "La DH",
+    "logo": "/img/press/dh.svg",
+    "date": "2026-10-29",
+    "author": "Emeline Berlier",
+    "title": "Mons : la prochaine édition du DevDay attirera près d’un millier de participants et s’ouvrira pour la première fois aux dirigeants d’entreprise",
+    "teaser": "« L’événement se tiendra le 3 décembre prochain au Palais des Congrès. Le DevDay revient au Palais des Congrès de Mons le 3 décembre, avec près de 1 000… »",
+    "url": "https://www.dhnet.be/regions/mons/2026/10/29/mons-la-prochaine-edition-du-devday-attirera-pres-dun-millier-de-participants-et-souvrira-pour-la-premiere-fois-aux-dirigeants-dentreprise-R6C3L62R3JGP5CHSTZNFXILDBA/"
+  }
+]
