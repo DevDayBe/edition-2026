@@ -9,8 +9,8 @@ const config = {
 
   future: {v4: true},
 
-  url: 'https://devdaybe.github.io',
-  baseUrl: '/edition-2026/',
+  url: 'https://2026.devday.be',
+  baseUrl: '/',
   organizationName: 'DevDayBe',
   projectName: 'edition-2026',
   trailingSlash: false,

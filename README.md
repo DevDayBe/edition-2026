@@ -4,7 +4,7 @@
 
 Ce dépôt rassemble les présentations et contenus partageables des speakers de l'édition 2026.
 
-**🌐 Site : https://devdaybe.github.io/edition-2026/** — talks, agenda, speakers, sponsors et organisateurs, avec les slides déposées ici. Le site (Docusaurus, dossier [`website/`](website/)) est reconstruit automatiquement à chaque push sur `main`.
+**🌐 Site : https://2026.devday.be/** — talks, agenda, speakers, sponsors et organisateurs, avec les slides déposées ici. Le site (Docusaurus, dossier [`website/`](website/)) est reconstruit automatiquement à chaque push sur `main`.
 
 ## Comment déposer vos slides
 
