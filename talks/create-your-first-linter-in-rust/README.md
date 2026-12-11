@@ -15,3 +15,14 @@ There is a project in which you can run the AST and HIR in [astexample](./astexa
 just ast
 just hir
 ```
+
+## Ressources citées dans les slides
+
+Liens cités dans la présentation (page du PDF ou numéro de slide) :
+
+- <https://rust-lang.github.io/rfcs/0344-conventions-galore.html> — slide 15
+- [dylint](https://github.com/trailofbits/dylint) — slide 15
+
+## Retrouver le speaker
+
+- **Manuel Doncel Martos** — [LinkedIn](https://www.linkedin.com/in/manueldoncelmartos) · [GitHub](https://github.com/manuelarte) · [X](https://x.com/manueldoncel) · [Blog](https://manuelarte.github.io) · [dev.to](https://dev.to/manuelarte) · [Entreprise](https://www.ing.nl)

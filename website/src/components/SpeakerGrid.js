@@ -4,8 +4,6 @@ import speakers from '@site/src/data/speakers.json';
 import styles from './ui.module.css';
 import {Avatar} from './common';
 
-const LINK_LABEL = {LinkedIn: 'LinkedIn', Twitter: 'X', Blog: 'Blog', Company_Website: 'Site', Instagram: 'Instagram', Facebook: 'Facebook', Other: 'Lien'};
-
 export default function SpeakerGrid() {
   return (
     <div className={styles.speakerGrid}>
@@ -25,7 +23,7 @@ export default function SpeakerGrid() {
             <div className={styles.speakerLinks}>
               {p.links.map((l) => (
                 <a key={l.url} href={l.url} rel="noopener">
-                  {LINK_LABEL[l.type] ?? l.title}
+                  {l.label}
                 </a>
               ))}
             </div>

@@ -136,20 +136,72 @@
 
 .speaker {
   display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  padding: 0.5rem 0.9rem 0.5rem 0.5rem;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem 0.6rem 0.5rem;
   border: 1px solid var(--dd-border);
-  border-radius: 999px;
+  border-radius: 1.4rem;
   background: var(--dd-card);
-  color: inherit;
-  text-decoration: none;
+  min-width: 15rem;
 }
 
 .speaker:hover {
   border-color: var(--dd-border-accent);
-  text-decoration: none;
+}
+
+.speakerMain {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
   color: inherit;
+  text-decoration: none;
+}
+
+.speakerMain:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.speakerSocial {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding-left: 0.3rem;
+  font-size: 0.74rem;
+}
+
+.speakerSocial a {
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--dd-border);
+  border-radius: 999px;
+  color: var(--dd-muted);
+  text-decoration: none;
+}
+
+.speakerSocial a:hover {
+  border-color: var(--dd-border-accent);
+  color: var(--dd-accent);
+}
+
+.filesNote {
+  margin: 0 0 1.75rem;
+}
+
+.resources {
+  padding-left: 1.2rem;
+  margin: 0.75rem 0 1.5rem;
+  max-width: 80ch;
+}
+
+.resources li {
+  margin-bottom: 0.3rem;
+  overflow-wrap: anywhere;
+}
+
+.resourceWhere {
+  margin-left: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--dd-muted);
 }
 
 .avatar {

@@ -81,6 +81,63 @@ const speakerPhoto = (id) =>
 
 const speakersById = Object.fromEntries(speakersRaw.map((p) => [p.id, p]));
 
+// ---- liens « retrouver le speaker » (Sessionize) ----
+const LINK_LABEL = {LinkedIn: 'LinkedIn', Twitter: 'X', Blog: 'Blog', Company_Website: 'Entreprise'};
+const SKIP_LINK_TYPES = new Set(['Sessionize', 'Facebook', 'Instagram']);
+const LINK_ORDER = ['LinkedIn', 'GitHub', 'X', 'Bluesky', 'Blog', 'dev.to', 'Site', 'Entreprise'];
+function hostLabel(url) {
+  const h = (() => { try { return new URL(url).hostname.toLowerCase(); } catch { return ''; } })();
+  if (h.includes('github.com')) return 'GitHub';
+  if (h.includes('bsky.app')) return 'Bluesky';
+  if (h.includes('dev.to')) return 'dev.to';
+  if (h.includes('linkedin')) return 'LinkedIn';
+  if (h.includes('twitter.com') || h === 'x.com' || h === 'www.x.com') return 'X';
+  if (h.includes('medium.com')) return 'Blog';
+  return 'Site';
+}
+const rank = (l) => (LINK_ORDER.includes(l.label) ? LINK_ORDER.indexOf(l.label) : 99);
+const sortLinks = (links) => links.sort((a, b) => rank(a) - rank(b));
+function sessionizeLinks(p) {
+  const out = [];
+  for (const l of p?.links ?? []) {
+    if (SKIP_LINK_TYPES.has(l.linkType)) continue;
+    const url = l.url.trim().replace(/^Https/, 'https').replace(/^http:\/\/(www\.)?(twitter|linkedin|x)\.com/, 'https://$1$2.com');
+    const label = LINK_LABEL[l.linkType] ?? hostLabel(url);
+    if (!out.some((x) => x.label === label)) out.push({label, url});
+  }
+  return sortLinks(out);
+}
+
+// ---- sections maintenues à la main dans talks/<slug>/README.md ----
+// « ## Ressources citées dans les slides » / « ## Liens partagés par le speaker » : listes de liens
+// « ## Retrouver le(s) speaker(s) » : « - **Nom** — [LinkedIn](url) · [GitHub](url) »
+function readmeExtras(readme) {
+  const extras = {resources: [], speakerLinks: {}};
+  if (!fs.existsSync(readme)) return extras;
+  const text = fs.readFileSync(readme, 'utf8').replace(/\r\n/g, '\n');
+  for (const [, heading, body] of text.matchAll(/^## ([^\n]+)\n([\s\S]*?)(?=^## |$(?![\s\S]))/gm)) {
+    const h = heading.trim();
+    for (const line of body.split('\n')) {
+      const m = line.match(/^- (.*)$/);
+      if (!m) continue;
+      const item = m[1].trim();
+      if (/^Ressources|^Liens partagés/i.test(h)) {
+        let r = item.match(/^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)(?:\s+—\s+(.+))?$/);
+        if (r) { extras.resources.push({label: r[1], url: r[2], where: r[3] ?? ''}); continue; }
+        r = item.match(/^<(https?:\/\/[^>]+)>(?:\s+—\s+(.+))?$/);
+        if (r) { extras.resources.push({label: '', url: r[1], where: r[2] ?? ''}); continue; }
+        r = item.match(/^(?:(.*?)\s*:\s*)?(https?:\/\/\S+)$/);
+        if (r) extras.resources.push({label: r[1] ?? '', url: r[2], where: ''});
+      } else if (/^Retrouver/i.test(h)) {
+        const r = item.match(/^\*\*(.+?)\*\*(?:\s+—\s+(.*))?$/);
+        if (!r) continue;
+        extras.speakerLinks[r[1].trim()] = [...(r[2] ?? '').matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)].map((x) => ({label: x[1], url: x[2]}));
+      }
+    }
+  }
+  return extras;
+}
+
 const talks = sessionsRaw
   .filter((s) => !s.isServiceSession && s.speakers.length)
   .map((s) => {
@@ -89,6 +146,7 @@ const talks = sessionsRaw
     const parcours = parcoursById[id] ?? 'Développeurs';
     const files = listFiles(path.join(talksDir, slug));
     const readme = path.join(talksDir, slug, 'README.md');
+    const extras = readmeExtras(readme);
     return {
       id,
       slug,
@@ -107,7 +165,9 @@ const talks = sessionsRaw
         name: sp.name,
         tagline: speakersById[sp.id]?.tagLine ?? '',
         photo: speakerPhoto(sp.id),
+        links: mergeLinks(sessionizeLinks(speakersById[sp.id]), extras.speakerLinks[sp.name] ?? []),
       })),
+      resources: extras.resources,
       files: files.map((f) => ({...f, url: fileUrl(slug, f.path), rawUrl: rawUrl(slug, f.path)})),
       folderUrl: folderUrl(slug),
       folderExists: fs.existsSync(readme),
@@ -116,6 +176,13 @@ const talks = sessionsRaw
     };
   })
   .sort((a, b) => (a.startsAt ?? '').localeCompare(b.startsAt ?? '') || a.title.localeCompare(b.title, 'fr'));
+
+// Liens Sessionize + liens ajoutés dans le README (le README complète, sans dupliquer un libellé)
+function mergeLinks(base, fromReadme) {
+  const out = [...base];
+  for (const l of fromReadme) if (!out.some((x) => x.label === l.label || x.url.toLowerCase() === l.url.toLowerCase())) out.push(l);
+  return sortLinks(out);
+}
 
 function sp0(s) {
   const p = speakersById[s.speakers[0]?.id];
@@ -131,7 +198,7 @@ const speakers = speakersRaw
     tagline: p.tagLine ?? '',
     bio: p.bio ?? '',
     photo: speakerPhoto(p.id),
-    links: (p.links ?? []).filter((l) => l.linkType !== 'Sessionize').map((l) => ({title: l.title, url: l.url, type: l.linkType})),
+    links: mergeLinks(sessionizeLinks(p), talks.flatMap((t) => t.speakers.filter((x) => x.id === p.id).flatMap((x) => x.links))),
     talks: talks.filter((t) => t.speakers.some((x) => x.id === p.id)).map((t) => ({id: t.id, slug: t.slug, title: t.title, parcours: t.parcours})),
   }))
   .filter((p) => p.talks.length)
@@ -142,6 +209,7 @@ const stats = {
   speakers: speakers.length,
   talksWithFiles: talks.filter((t) => t.files.length).length,
   files: talks.reduce((n, t) => n + t.files.length, 0),
+  resources: talks.reduce((n, t) => n + t.resources.length, 0),
   generatedAt: new Date().toISOString(),
 };
 

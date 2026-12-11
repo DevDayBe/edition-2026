@@ -28,18 +28,29 @@ export default function Talk({id}) {
       <h2>{plural ? 'Speakers' : 'Speaker'}</h2>
       <div className={styles.speakers}>
         {t.speakers.map((s) => (
-          <Link key={s.id} to={`/docs/speakers#${s.id}`} className={styles.speaker}>
-            <Avatar photo={s.photo} name={s.name} />
-            <span>
-              <span className={styles.speakerName}>{s.name}</span>
-              {s.tagline && (
-                <>
-                  <br />
-                  <span className={styles.speakerTag}>{s.tagline}</span>
-                </>
-              )}
-            </span>
-          </Link>
+          <div key={s.id} className={styles.speaker}>
+            <Link to={`/docs/speakers#${s.id}`} className={styles.speakerMain}>
+              <Avatar photo={s.photo} name={s.name} />
+              <span>
+                <span className={styles.speakerName}>{s.name}</span>
+                {s.tagline && (
+                  <>
+                    <br />
+                    <span className={styles.speakerTag}>{s.tagline}</span>
+                  </>
+                )}
+              </span>
+            </Link>
+            {s.links?.length > 0 && (
+              <span className={styles.speakerSocial}>
+                {s.links.map((l) => (
+                  <a key={l.url} href={l.url} rel="noopener" title={`${s.name} sur ${l.label}`}>
+                    {l.label}
+                  </a>
+                ))}
+              </span>
+            )}
+          </div>
         ))}
       </div>
 
@@ -74,7 +85,7 @@ export default function Talk({id}) {
               );
             })}
           </ul>
-          <p className={styles.talkCardMeta}>
+          <p className={`${styles.talkCardMeta} ${styles.filesNote}`}>
             Ces fichiers sont ceux déposés par {plural ? 'les speakers' : 'le speaker'} dans{' '}
             <a href={t.folderUrl}>le dossier du talk sur GitHub</a>.
           </p>
@@ -94,6 +105,22 @@ export default function Talk({id}) {
             </Link>
           </div>
         </div>
+      )}
+
+      {t.resources.length > 0 && (
+        <>
+          <h2>Ressources citées dans les slides</h2>
+          <ul className={styles.resources}>
+            {t.resources.map((r) => (
+              <li key={r.url}>
+                <a href={r.url} rel="noopener">
+                  {r.label || r.url.replace(/^https?:\/\/(www\.)?/, '')}
+                </a>
+                {r.where && <span className={styles.resourceWhere}>{r.where}</span>}
+              </li>
+            ))}
+          </ul>
+        </>
       )}
 
       <div className={styles.links}>

@@ -13,6 +13,23 @@ Vous avez donné un talk au DevDay 2026 ? Merci ! Voici comment partager vos sli
 - du **code d’exemple**, un lien vers votre dépôt, des ressources complémentaires (articles, outils, lectures) ;
 - un `README.md` personnalisé dans votre dossier si vous voulez ajouter du contexte, des liens ou un résumé.
 
+### Ressources et liens dans le `README.md`
+
+Deux sections du `README.md` de votre dossier sont reprises telles quelles sur la page de votre talk :
+
+```markdown
+## Ressources citées dans les slides
+
+- [Titre du lien](https://exemple.org/article) — slide 12
+- <https://exemple.org/outil> — p.8
+
+## Retrouver le speaker
+
+- **Votre nom** — [LinkedIn](https://www.linkedin.com/in/…) · [GitHub](https://github.com/…) · [Blog](https://…)
+```
+
+La mention après le tiret (« slide 12 », « p.8 ») est facultative. Pour un talk à plusieurs, une ligne par speaker sous `## Retrouver les speakers`. Les liens LinkedIn, X, blog… de votre profil Sessionize sont déjà affichés ; cette section sert à les compléter (GitHub, Bluesky, site perso…).
+
 Évitez les fichiers très volumineux (vidéos de plusieurs centaines de Mo) : préférez un lien vers YouTube, Vimeo ou votre hébergement.
 
 ## Option 1 — Pull request (recommandé)
