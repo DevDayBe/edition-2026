@@ -1,0 +1,11 @@
+bin/
+obj/
+.venv/
+__pycache__/
+node_modules/
+dist/
+.env
+*.user
+.vs/
+*.tsbuildinfo
+apphost.local.json

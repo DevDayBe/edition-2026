@@ -25,3 +25,7 @@ La suite détaille la CLI (aspire run puis aspire deploy, ou passage de relais a
 
 - **Salah Fouraq** — [LinkedIn](https://www.linkedin.com/in/salaheddinefouraq)
 - **Christophe Gigax** — [LinkedIn](https://www.linkedin.com/in/christophegigax)
+
+## Code de la démo
+
+Le parc IoT polyglotte montré pendant la session (API ASP.NET Core + Postgres, détecteur d'anomalies Python/FastAPI, dashboard React + Vite, orchestrés par un AppHost Aspire et déployés sur Azure Container Apps) est dans le dossier [`code/`](./code/). Son [README](./code/README.md) détaille les étapes de la démo et le lancement avec et sans Aspire.

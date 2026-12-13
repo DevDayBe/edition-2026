@@ -1,0 +1,21 @@
+[project]
+name = "anomaly-detector"
+version = "1.0.0"
+description = "Moteur de détection d'anomalies du parc IoT (démo DevDay 2026)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<0.166",
+    "uvicorn[standard]>=0.32,<0.55",
+    "httpx>=0.28,<0.29",
+    # Observabilité : inactive tant que OTEL_EXPORTER_OTLP_ENDPOINT n'est pas défini (Aspire le fournit)
+    "opentelemetry-sdk>=1.29,<2",
+    "opentelemetry-exporter-otlp>=1.29,<2",
+    "opentelemetry-instrumentation-fastapi>=0.50b0,<0.67",
+    "opentelemetry-instrumentation-httpx>=0.50b0,<0.67",
+]
+
+[tool.uv]
+constraint-dependencies = [
+    "certifi==2026.10.23",
+    "pyyaml==6.0.3",
+]
